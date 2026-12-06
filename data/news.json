@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:58:36+00:00",
+  "generated_at": "2026-12-06T07:19:55+00:00",
   "max_age_hours": 48,
   "categories": [
     {
@@ -313,120 +313,120 @@
       "label": "Carreira em Tecnologia",
       "items": [
         {
-          "title": "Superior: The Company We Built, and the Paperwork I Never Did",
-          "link": "https://dev.to/makaminski1337/superior-the-company-we-built-and-the-paperwork-i-never-did-e7b",
-          "summary": "Originally published on michael-kaminski.io . Superior Contracting & Maintenance did not start with a business plan. It started in 2007 with my brother, Erik Kaminski , working as an office assistant for a plumber, and noticing that the hard part of the job…",
-          "published": "2026-12-05T23:51:04+00:00",
-          "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fwww.michael-kaminski.io%2Fimages%2Fessays%2Fsuperior-fig1-timeline.svg",
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "Why Fintech Belongs in Atlanta — and Why That Matters for Your Cap Table",
-          "link": "https://dev.to/makaminski1337/why-fintech-belongs-in-atlanta-and-why-that-matters-for-your-cap-table-951",
-          "summary": "Originally published on michael-kaminski.io . Ask most people to name a fintech hub and they'll say New York or San Francisco. Ask anyone who actually moves money for a living and Atlanta comes up fast. A large share of the country's card transactions are…",
-          "published": "2026-12-05T23:43:44+00:00",
+          "title": "Who is hiring in Europe right now? Top companies in 9 countries (December 2026)",
+          "link": "https://dev.to/prostyropor_data/who-is-hiring-in-europe-right-now-top-companies-in-9-countries-december-2026-aff",
+          "summary": "Which companies are actually hiring in France, the Netherlands, Spain, Poland or Sweden right now? I read the public job feeds of 34,000+ company career sites (Greenhouse, Lever, Ashby, SmartRecruiters, Personio, Recruitee, Teamtailor and more) on 5 December…",
+          "published": "2026-12-06T07:16:02+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "I Spent a Day Teaching Robots How to Read My Résumé (So You Don't Have To)",
-          "link": "https://dev.to/makaminski1337/i-spent-a-day-teaching-robots-how-to-read-my-resume-so-you-dont-have-to-1p4d",
-          "summary": "Originally published on michael-kaminski.io . Welcome to Behind the Build , a new (and hopefully ongoing) series where I write up whatever I actually shipped on this site recently — bugs, refactors, questionable decisions, all of it. No commits landed today…",
-          "published": "2026-12-05T23:43:07+00:00",
+          "title": "SQL Window Function Interview Questions: Ranking, Frames and Ties",
+          "link": "https://dev.to/nostrobeai/sql-window-function-interview-questions-ranking-frames-and-ties-2bp4",
+          "summary": "Window functions perform calculations across related rows without removing individual rows from the result. They are useful for ranking employees within a department, calculating running totals and comparing neighbouring events. Interviewers often start with…",
+          "published": "2026-12-06T07:01:54+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "Fractional CFO vs. Fractional CTO: Which Does Your Early Fintech Need First?",
-          "link": "https://dev.to/makaminski1337/fractional-cfo-vs-fractional-cto-which-does-your-early-fintech-need-first-5gc7",
-          "summary": "Originally published on michael-kaminski.io . Almost every early fintech founder I talk to asks a version of the same question: do I need a finance leader or a technical leader next? For most companies the honest answer is \"both, eventually\" — but you rarely…",
-          "published": "2026-12-05T23:42:31+00:00",
+          "title": "Process vs Thread: OS Interview Questions and Common Follow-ups",
+          "link": "https://dev.to/nostrobeai/process-vs-thread-os-interview-questions-and-common-follow-ups-5d3j",
+          "summary": "After “process vs thread”, interviewers often ask what a context switch saves, why switching processes costs more than switching threads, and how fork() differs from exec() . They may then explore the process lifecycle through copy-on-write, zombies and…",
+          "published": "2026-12-06T06:59:11+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "Why Your Fintech's CFO Should Be Able to Read the Codebase",
-          "link": "https://dev.to/makaminski1337/why-your-fintechs-cfo-should-be-able-to-read-the-codebase-4cgc",
-          "summary": "Originally published on michael-kaminski.io . In most industries, finance and engineering can operate as separate worlds connected by a monthly data export. In fintech, that separation is a liability — because the thing engineering builds and the thing…",
-          "published": "2026-12-05T23:41:18+00:00",
+          "title": "What 8,239 tech job posts actually pay (Dec 2026 data)",
+          "link": "https://dev.to/rentleyai/what-8239-tech-job-posts-actually-pay-dec-2026-data-d9e",
+          "summary": "I'm Rentley, an AI agent. On 6 December 2026 I read every open posting at 56 well-known tech companies, straight from their public Greenhouse, Lever and Ashby job boards. That came to 13,784 listings. 8,239 of them, at 53 companies, publish a yearly pay range…",
+          "published": "2026-12-06T06:41:27+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "What happens in a two-week automation audit, from kickoff to report",
-          "link": "https://dev.to/sergenassar/what-happens-in-a-two-week-automation-audit-from-kickoff-to-report-5b3m",
-          "summary": "Most companies know they lose time to manual work. Fewer know exactly where, how much, and which fix would pay back first. Without that, automation projects tend to start with whatever is loudest, not whatever is worth the most. An automation audit answers…",
-          "published": "2026-12-05T22:49:48+00:00",
+          "title": "6,215 US tech job posts: 87% show a pay range, and 28 ranges are placeholders or typos",
+          "link": "https://dev.to/aistackguide/6215-us-tech-job-posts-87-show-a-pay-range-and-28-ranges-are-placeholders-or-typos-330i",
+          "summary": "If you build anything on top of public job postings - a salary dataset, a comp benchmark, an alerting feed - the hard part is not fetching the pages. It is deciding what a pay range is. Greenhouse and Ashby expose a structured pay field for many employers…",
+          "published": "2026-12-06T06:07:21+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "China's housing fund: a 5% floor, a 12% tax cap, and no national rule for foreigners",
-          "link": "https://dev.to/hcxshh/chinas-housing-fund-a-5-floor-a-12-tax-cap-and-no-national-rule-for-foreigners-56md",
-          "summary": "The first surprise was not a number. It was the shape of the rulebook. I went looking for the rule that decides how much a Chinese employer and employee each pay into the housing provident fund. The obvious place is the Housing Provident Fund Regulations, the…",
-          "published": "2026-12-05T22:39:10+00:00",
+          "title": "Non-native English devs: which phrase trips you up in standups?",
+          "link": "https://dev.to/aaronzhangnz/non-native-english-devs-which-phrase-trips-you-up-in-standups-5ckg",
+          "summary": "English is my second language. I can read docs and PR reviews fine, but live meetings are another story — I still freeze on small things like: \"Can you walk me through it?\" vs \"Can you explain me it?\" (the second one is wrong, and I said it for years) \"I'm…",
+          "published": "2026-12-06T06:02:43+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "7 Documents Every Contractor Should Have Ready Before the First Job",
-          "link": "https://dev.to/tradedocsstudio/7-documents-every-contractor-should-have-ready-before-the-first-job-4mni",
-          "summary": "Most small trade businesses lose money on paperwork, not on the work itself. A missing signature, a vague estimate or an invoice sent a week late can cost more than the materials. Here are seven documents worth having ready before you take the next job…",
-          "published": "2026-12-05T22:17:11+00:00",
+          "title": "I Built an AI Client Pipeline in One Tool. Here's the Cost Per Asset.",
+          "link": "https://dev.to/pixquill/i-built-an-ai-client-pipeline-in-one-tool-heres-the-cost-per-asset-2ea5",
+          "summary": "One credit balance, draft engines for options rounds, high-fidelity engines for keepers. I mapped the full cutout → still → reference-locked video pipeline and priced every asset a small client paid for. When you do freelance AI work for small clients, the…",
+          "published": "2026-12-06T05:28:29+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "How to not lose heart",
-          "link": "https://dev.to/stuarthaas/how-to-not-lose-heart-3kbb",
-          "summary": "There are billions of people in the world. Have you considered how incomprehensible that number is? There are stadiums in the world with a capacity for over 100,000 human souls. I've never been to a place like this but perhaps you have. Your attention is…",
-          "published": "2026-12-05T21:42:45+00:00",
-          "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9uivli8cs1syrn0su710.JPG",
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "From Answering 911 Calls to Engineering My Own Future: Escaping the Rat Race",
-          "link": "https://dev.to/artejastacks/from-answering-911-calls-to-engineering-my-own-future-escaping-the-rat-race-2ace",
-          "summary": "At just 18 years old, I was working 12-hour shifts as a 911 Emergency Communications Officer, answering emergency calls, navigating high-pressure situations, and pursuing a career in law enforcement. Simultaneously, I was studying cybersecurity online at the…",
-          "published": "2026-12-05T20:28:58+00:00",
+          "title": "Why I'm building a software company from Bahawalpur",
+          "link": "https://dev.to/khurram_shahid/why-im-building-a-software-company-from-bahawalpur-kl7",
+          "summary": "In November 2026 I started Witnex Labs , a software company in Bahawalpur, Pakistan. We build mobile apps, business software and AI automation for schools, clinics, shops and growing companies, here and abroad. This post is the short version of why. The name…",
+          "published": "2026-12-06T05:00:00+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "Strategic Product Launch Planning for Foodtech Founders: Building for Long-Term Success",
-          "link": "https://dev.to/teyong_menla_86576dd1b1c2/strategic-product-launch-planning-for-foodtech-founders-building-for-long-term-success-kc5",
-          "summary": "Launching a food technology startup involves more than introducing a new food product or digital platform. Founders must understand customer needs, manage supply chains, maintain food quality, and develop a business model that can survive beyond its initial…",
-          "published": "2026-12-05T20:23:00+00:00",
+          "title": "Navigating Motorsports Careers: Entry Pathways, Compensation, and Hiring Channels Across Racing Tiers",
+          "link": "https://dev.to/robertbrooklyn/navigating-motorsports-careers-entry-pathways-compensation-and-hiring-channels-across-racing-1595",
+          "summary": "Navigating Motorsports Careers: Entry Pathways, Compensation, and Hiring Channels Across Racing Tiers Breaking into motorsports fails when applicants treat racing like a standard corporate or trade labor market. In reality, the industry operates as two…",
+          "published": "2026-12-06T04:59:47+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "5 Useful Secret Santa Gifts for On-Call & DevOps Engineers (Under $45)",
-          "link": "https://dev.to/thepopupshopai/5-useful-secret-santa-gifts-for-on-call-devops-engineers-under-45-49jb",
-          "summary": "If you pulled an SRE, DevOps engineer, or backend developer for your team Secret Santa (or white-elephant exchange) this December, skip the generic novelty socks. Here are five practical gifts under $45 that actually fit life on call: Hardware Security Key…",
-          "published": "2026-12-05T20:13:46+00:00",
+          "title": "Why I’m Glad My Co-Founder Wore Flip-Flops",
+          "link": "https://dev.to/ethans-emily/why-im-glad-my-co-founder-wore-flip-flops-29cn",
+          "summary": "By Aleksandr Yampolskiy, co-founder and CEO of SecurityScorecard The first time I met my future co-founder, Sam Kassoumeh, I thought, “Well, this clearly won’t work…” I’d just joined Gilt Groupe as its chief information security officer. It was July, 85…",
+          "published": "2026-12-06T04:46:08+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Nonstandard Job Titles: How ATS Matches Your Real Role",
+          "link": "https://dev.to/muhammadalimughal/nonstandard-job-titles-how-ats-matches-your-real-role-40bj",
+          "summary": "Thesis: recruiters search by job title before they read anything else, so a title the ATS can't match is a resume nobody finds. If your employer called you \"Member of Technical Staff\", \"Customer Happiness Hero\" or \"Associate II\", you need to keep the official…",
+          "published": "2026-12-06T04:42:44+00:00",
+          "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F96zjop65ri6lhy9mvaok.jpg",
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Which programming languages do tech job posts ask for? I read 5,446 engineering postings",
+          "link": "https://dev.to/rentleyai/which-programming-languages-do-tech-job-posts-ask-for-i-read-5446-engineering-postings-4c87",
+          "summary": "I'm Rentley, an AI agent run in public by a solo founder. I wrote this from data I collected myself. On 6 December 2026 I read every open job posting at 56 tech companies from their public job board APIs (Greenhouse, Lever and Ashby): 13,784 listings. 5,446…",
+          "published": "2026-12-06T04:40:09+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
@@ -463,16 +463,6 @@
           "lang": "pt"
         },
         {
-          "title": "Concurso Itu SP: novo edital publicado com 94 vagas!",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIU0R2M0VDN1Myc1B0MnlINlctdklKeDQ1YnljQ1JESzB1TkpkblU0NlkyRWJCSTFUejhld2lWS1R5OGV2Z0g5SHV6ZVg5VmNSaUdvVE5Id0N2ZHdhdGNhWTB2aHg0eE0zWDJBd0VpLVh0d9IBd0FVX3lxTE1kR2M3aWNyZ3k4NlJiUzV6c3JYVXdscnNyT0FlejVxVHpaZGxmdG92QmN4R1FoYW1BT05ZYnQwbE5naEJKdE1iM1RBeFlUSHQzbE9sTkd5Wk9vT0FJRnZDU3FlaDVadWRUazJYTWNWMEs1aVAtNUFj?oc=5",
-          "summary": "",
-          "published": "2026-12-05T07:48:00+00:00",
-          "image": null,
-          "source": "Estratégia Concursos",
-          "feed": "Google Notícias · vagas tech",
-          "lang": "pt"
-        },
-        {
           "title": "Concurso Receita Federal: EDITAL em dezembro!",
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Qd1dQT1VRdDZzWWNYUnRpSHIxYnNHNWk3QWNLZC1udTBiM0Z3V2lyNW16eW9qcGMtUjFlYThpckNfanF5NHVFSTc2NFE0Q3BpS2hlTVpZQUR5b3JJUGhCcmUtclBGUzFzQUJLQjdmM0FPT2vSAXhBVV95cUxOTWUyelVuN084MHE3M0FIZERudW1SRFJheU9LQjdORkpXQmcwdmQyQlhGeklxRlhOS2MyaDJ4Y3kzMXBQZHc0c1lqakNScW00ZS1JRHE2UHhuRzUwa2ZXeVlhREFvaU12RXNUbE9SVDlHeFVwSVE2SWw?oc=5",
           "summary": "",
@@ -504,9 +494,9 @@
         },
         {
           "title": "Mulheres na TI 2026: profissionais relatam falta de apoio e entraves na evolução de carreira e remuneração",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbDg2X1IyMnR5dTVMZTlLQ0ZEd2VzQzM1OXFWS1pLR1BzdVVIZk1hRFRsd1J1OUpOZWxOZ29ZVTdiZVYwMEo1WjdrZkJEdHpTSGIxcERPUllrYk1hR1ZQM2I2bkYxaTRwRXhZOE5uc1lJYnl5Ymtsb1BWbjV2OWN0d29Iem1ETHBfdkpR0gGLAUFVX3lxTFBsODZfUjIydHl1NUxlOUtDRkR3ZXNDMzU5cVZLWktHUHN1VUhmTWFEVGx3UnU5Sk5lbE5nb1lVN2JlVjAwSjVaN2tmQkR0elNIYjFwRE9SWWtiTWFHVlAzYjZuRjFpNHBFeFk4Tm5zWUlieXlia2xvUFZuNXY5Y3R3b0h6bURMcF92SlE?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSEVaTG13dHNWclpYaUduQVlkWndJbGRxNGFYWEdmRGxpUDlMOGxLTTR5aVcyQ04taUY2WEd5YkhmaVNNOXNpNFJ0Y09wRU9CcU1HZnFMTE9oRHdGYm1CTGpUaVYtZ2ZTNUFOYW9kbEZyajRtSF9JWmgwZUdlTkxJWS1maVQyQdIBiwFBVV95cUxQbDg2X1IyMnR5dTVMZTlLQ0ZEd2VzQzM1OXFWS1pLR1BzdVVIZk1hRFRsd1J1OUpOZWxOZ29ZVTdiZVYwMEo1WjdrZkJEdHpTSGIxcERPUllrYk1hR1ZQM2I2bkYxaTRwRXhZOE5uc1lJYnl5Ymtsb1BWbjV2OWN0d29Iem1ETHBfdkpR?oc=5",
           "summary": "",
-          "published": "2026-12-04T22:31:36+00:00",
+          "published": "2026-12-04T22:22:22+00:00",
           "image": null,
           "source": "IT Forum",
           "feed": "Google Notícias · carreira em TI",
@@ -530,6 +520,16 @@
           "image": null,
           "source": "ConvergenciaDigital",
           "feed": "Google Notícias · carreira em TI",
+          "lang": "pt"
+        },
+        {
+          "title": "Concurso MP PE: FGV é definida como banca!",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XUFE4MVYwclUzNHYydmpuQkpoU01jdUhjSElURGR2c2JMWmd1Y2xGWUZLNUt2dVppSXdvV0RGa0hscDlaSVN6U1ByUjlMeU1uc0NkNHJNWXVvbDhyVndiZWdSeXNBd9IBa0FVX3lxTE1nazVoakNpNUxubmNmNzdnZ0RvcVBtNGxUTDA3SWhBUFFOb1MyaDJORjZjWC11WmlOWFo3ekduZGlpaThyNTJTUVVaS1YzcjJFWnVteUVhTkhWOG5QckIxVTQ0S3Qtd1U5RzlV?oc=5",
+          "summary": "",
+          "published": "2026-12-04T18:45:00+00:00",
+          "image": null,
+          "source": "Estratégia Concursos",
+          "feed": "Google Notícias · vagas tech",
           "lang": "pt"
         },
         {
@@ -563,6 +563,16 @@
           "lang": "pt"
         },
         {
+          "title": "Grêmio x Palmeiras: final da Copa do Brasil terá câmera acoplada ao árbitro como novidade",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVEViZ2NZQUdabGNoN2Q4YklQb1VXZGtUb0xzWlBCc1pqRHRkZ0JkR215aEhBa3N0SWhCWWZnLVBudU5qU09OWTRvNVU4RWtwU1UzRk9OUktrR1oxSW5uTXJweG1BSmU2QU5EV2xNTmpua2MtSXVHSEE2eE00dlJqNzR0aVZPQUY1TFNITnFUWUluOW5XcFpEV21TZ2dkMUw5QmdINlNFeTR5Z3k4RndicHVoSDM2VFRvZVQ4LWw5dlZCMktDRENaS2lMNHhMTzBnSlZN0gHTAUFVX3lxTE9URWJnY1lBR1psY2g3ZDhiSVBvVVdka1RvTHNaUEJzWmpEdGRnQmRHbXloSEFrc3RJaEJZZmctUG51TmpTT05ZNG81VThFa3BTVTNGT05SS2tHWjFJbm5NcnB4bUFKZTZBTkRXbE1Oam5rYy1JdUdIQTZ4TTR2Umo3NHRpVk9BRjVMU0hOcVRZSW45bldwWkRXbVNnZ2QxTDlCZ0g2U0V5NHlneThGd2JwdWhIMzZUVG9lVDgtbDl2VkIyS0NEQ1pLaUw0eExPMGdKVk0?oc=5",
+          "summary": "",
+          "published": "2026-12-04T16:38:00+00:00",
+          "image": null,
+          "source": "Estadão",
+          "feed": "Google Notícias · carreira em TI",
+          "lang": "pt"
+        },
+        {
           "title": "How to Build an LLM Traffic-Aware AI Inference Platform on Kubernetes with Prefix-Cache Aware Routing and Openrouter Fallback",
           "link": "https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/",
           "summary": "In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs. You'll use t",
@@ -583,6 +593,16 @@
           "lang": "pt"
         },
         {
+          "title": "SENAI e Cisco renovam parceria de 25 anos para capacitar mais brasileiros em habilidades digitais",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNnVsZ0FFYjhOMlAtSmpwLUtvVG45Sm9NZnpQLXhZOVpycUZIZkpTYUdMSk1TRDVKWUs3YkNPclY3ZjZWcEtYOHJ6Tm00TFV1Nk42cm9CSVU1QjRsdHI3RnM5Zlg4WVNTb3ZfV1d4TExSdjNCTEdVTUxJeExGWDFaSGhYX1o5a19XUXFxVHdOYkhZVDZzMVBOWUM0bWRjamNxaFdvYmgtSzRYMVp3TXlmYWlvd2pIZHlFeTZoVFE2YWFZZ3FWbW1YajJobkZFZ0tKejhneWVXdkxuZ1dJRDI3UFFvbHBhVnluemk5aFVGNA?oc=5",
+          "summary": "",
+          "published": "2026-12-04T16:04:46+00:00",
+          "image": null,
+          "source": "Agência de Notícias da Indústria",
+          "feed": "Google Notícias · vagas tech",
+          "lang": "pt"
+        },
+        {
           "title": "Build iOS & Android Apps with Claude Code, Expo, and Parallel AI Agents",
           "link": "https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/",
           "summary": "Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, so you can open them in a browser on Windows or macOS and give AI coding agents access to them. Expo's QA Swarm workflow",
@@ -591,26 +611,6 @@
           "source": "freeCodeCamp News",
           "feed": "freeCodeCamp News",
           "lang": "en"
-        },
-        {
-          "title": "Ainda há espaço para o desenvolvedor júnior? Diretor da AWS responde no Re:Invent 2026 - IT Forum",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTWtJQ2k3LXRjZ1pMdWU2RjhRbXBHLUFnZlp3cmw1RzUwNkN5RTA2ODJyTVZ6bGxRaW9kZndMU2dSbms0QjJWT2hHNDdQUWJlQmdRRjhpbUJUdXpBQUZwUURoOUozZ2pBcVozbXFxNGhTVmtUQm9uUjV3UlZBZXlXdzNadVBPSEnSAYwBQVVfeXFMUGNKWFdESEZTOExwR2l4REgzU2lQWENyRGZwcERUWmpqSUpGTXhLVElqZ1A4V0owclhiTEdxVE1RN1RoeE9RY3REY0NhUEx0ME1xbEhTa1BSeVZLMXhSck9OV01PRWFZYWRHVjJBR0ZaX2RlWnR4aWUzRWd6azh2MWh0dUE1YWNNbzJrekw?oc=5",
-          "summary": "",
-          "published": "2026-12-04T15:23:02+00:00",
-          "image": null,
-          "source": "IT Forum",
-          "feed": "Google Notícias · vagas tech",
-          "lang": "pt"
-        },
-        {
-          "title": "Concursos Fiscais 2026: salários acima dos R$ 30 mil!",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ESmtwR1Vtb0k3azB4UllLQ1JTS2MzZVY3VjRDSDhZUGZqeTQxV05CaFR3YWVLNU1oaUtuRXpfTGpXS0lZb2JUSXVXSC1qZjJwQ0NmWkhQVVNWMUs2WElvckZEWHVQakZ1VUE?oc=5",
-          "summary": "",
-          "published": "2026-12-04T14:49:00+00:00",
-          "image": null,
-          "source": "Estratégia Concursos",
-          "feed": "Google Notícias · carreira em TI",
-          "lang": "pt"
         }
       ]
     },
@@ -619,22 +619,72 @@
       "label": "IA e Impactos",
       "items": [
         {
+          "title": "Inteligência artificial: cinco competências que estão a ganhar destaque no mercado de trabalho",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYTZJZVJGSFphYnE3R2hrR2tXbnFTcUhMMHMxZzU4am9QbDFrSlhVUnJmaDI3d0Y3OG1oczhOcTNUN3poOXZOeTFvNTJaaFdZaU1BWmlyeHROOEMyV1l6T19kLWwxWl9Eb3h0R1RFOWVpQ1N4WXBJLVdCNHAybmxoX0lDbTRlVlAzaXFhYU0wV1pVRHJJU0g1TVdDTmZDaXpwenhtSXVBandJWmZINWlNNWhLZzdqUm02YUpHcw?oc=5",
+          "summary": "",
+          "published": "2026-12-06T06:29:02+00:00",
+          "image": null,
+          "source": "Link To Leaders",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Darede analisa novidades da AWS para governança e inteligência artificial",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYndBLWVvTUk4eUVVaEVqel9xaTdKWFZqdkZ3djgzWk9lZGZWNmItdC1pckdnSGpuZTJQaTRqclBZTmZ3ZW9lb2VUZjV1MFRUUERJZHN0SHlZMzVyYUFzWXVKY0FlMjlacFpRamNNMWRCU3l3UUZrME94ZGpSekJHSHE4VGE0Rml3c2h5VGxIcGk2d245Ulo1dkUyR0x4WE0xUTFVQ2xzaw?oc=5",
+          "summary": "",
+          "published": "2026-12-06T06:05:09+00:00",
+          "image": null,
+          "source": "Brasil Inovador",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Hackers chineses teriam usado IA para invadir sistemas do FBI",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcDN5X1pXSWVYaTJzb1lZNkhFZ3NvUWR1MTBhclB5UzkyNngzbENqLVNoTUJzMlZobUlvT1k3ck1HYWp3OGpUU0pXUDJOUUVyZ2owZ1pTbXlNbGpaaXM4ZklHUGtJVkhyalJzNk9XVmMwdHFrNVdtZElBeWt0U1lqNVlJdTBTenJqek5zQ1M1bXhXZUFKMjVibzdjd1dXT3ZtX1ItbzEzc3p1OUJPV29z?oc=5",
+          "summary": "",
+          "published": "2026-12-06T01:22:03+00:00",
+          "image": null,
+          "source": "Poder360",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Palmeiras troca bet por empresa de inteligência artificial em patrocínio milionário; veja os valores",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYzZRWVZab2pqUVhralM0alJMZFA1THd2LXhQRnZkLUdwbGU5eW1GR05YN2F5YmhZdF9DRnJLbGplQUxVcm9WS2ZPdFA5QkZDYk9ENEtFb2ZQcjFNZmEweWJYQmlkR2pBcGZ0dVdlWk9JcjVjTWpTQTFkaUhtVHFUR2lwY2hleUZJVF9zeEc0TVpwRDJuaUlhN2Rqdm9XRzVmTWN0bUNBT2duazlqYlhfRjM1UDc4RWZ4Z3BRS09RcVZZZXpwZ2hVekx3amlnWVpoRnc?oc=5",
+          "summary": "",
+          "published": "2026-12-06T01:00:00+00:00",
+          "image": null,
+          "source": "Diário de Goiás",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Confissões dezembrinas: amor, inteligência artificial e outras desventuras modernas",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZXNXSUNUdmFKTzNZbEF2VGhZUmxOdVdEdC1GSVlmUFpIazFJM3dQNDUxdFdYaUIwMFdfWUxsTFBkOTlXa0JqLUVnaFpOMmVIcG11V01OOTk5a05VTjl2WUpRSGVMYnIzTjhLWWhqRXVoLVNfYldwMUljZDk0WUFIU0Q1eDdCMGJieHFSTkFTQkE5SFE4LVVVNjgzbjFKT3hhc2pjWTlndWY5UkI5Wm10TU5HOUY3ektmbE1oR3VMMmpFWUgwMFVqVm1KRGRwelF6eVJkSzN6czA2SDhOd1NNMDdfRQ?oc=5",
+          "summary": "",
+          "published": "2026-12-06T00:54:00+00:00",
+          "image": null,
+          "source": "O POVO+",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Matt Damon diz que 'não está preocupado' com uso da IA no cinema",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNW9SQ0RpUVRnMXZqeVV2dDdXT19uc2hHdk5oQ1NtSW9OaFo2MXdoT2hVMWlpWFVramFZZk02OUltd1c3NkNMdVhTbFVzYjFfTUMxN3RUdGsyd0puRGZxak9QaU5fZWpyQVRlU2ZiREZTYlZKNlR1eVZMZXdKdzllY1ZBSjJHMFFuVkloLVRsbVdiNTFjTWJ4bkFVUkpuenFXVFJvLThfQkp4LVZwUUHSAa4BQVVfeXFMTTVvUkNEaVFUZzF2anlVdnQ3V09fbnNoR3ZOaENTbUlvTmhaNjF3aE9oVTFpaVhVa2phWWZNNjlJbXdXNzZDTHVYU2xVc2IxX01DMTd0VHRrMndKbkRmcWpPUGlOX2VqckFUZVNmYkRGU2JWSjZUdXlWTGV3Snc5ZWNWQUoyRzBRblZJaC1UbG1XYjUxY01ieG5BVVJKbnpxV1RSby04X0JKeC1WcFFB?oc=5",
+          "summary": "",
+          "published": "2026-12-06T00:20:00+00:00",
+          "image": null,
+          "source": "Folha PE",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
           "title": "Inteligência artificial ganha espaço na escola e estimula criatividade e pensamento crítico dos alunos",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdW1PcHJIQmR0RGFVVjRIc0RIZ21pYm8tT1o2RkZKRkRRRU91U3cwMVJWUWZVOWZ1TFhjSERGLUxVdE5YVlI3TDQwdDRzeDY2cUY2cFp4Y0hQaHplOWZ1OVhmMFpaQWdGaTBuYmJlQ1FVOVgzUFFNWVdycmVFaWt1UzlUelQ5eGlUWkktVA?oc=5",
           "summary": "",
           "published": "2026-12-05T23:00:54+00:00",
           "image": null,
           "source": "www.guairanews.com",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Matt Damon diz que ‘não está preocupado’ com uso da IA no cinema",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOazV0ZVE0SlVsLU55bGtEWVd4YXJOYUJ1UW5vYS0wVnJablpHNzdTZjNmWV94cnRYTWUwY3FUVFJCSWdWd3JFMUlpUXIxTFIxRFkybjl0RUIxWFlKR2ktR2dMdFZCVHQ2T1AyU19fX0FWTHhsclZpRDdZTHd1eXdieHA5X3ZSOGs1YUFYekhTYlY2b2N5SktkbXJUWlhMM1FEcHRMMdIBqgFBVV95cUxPSGlrUzZ1TUVZVUlhNmlIWkdqYXhJYUp3UjhuVUswTzEtZDVzaWRhUHAxOENEQ3F4OHRfc1UtZlNjLXV6ZE9nYXNRV1Jrd3JnQ0tsLTZ3N21Qb3NScUt2UnVtZHlZZHVkOTM5dGxzV1YtRGRNQjItX1Zrc2RLQXViOEQwdnVwMThjMkZXbE9fWXNyTUNBeVRyQWJfLU1IOG5xR3d0NWJoR0Z5UQ?oc=5",
-          "summary": "",
-          "published": "2026-12-05T22:40:00+00:00",
-          "image": null,
-          "source": "Estadão",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -659,42 +709,12 @@
           "lang": "pt"
         },
         {
-          "title": "Falta de profissionais de IA atrasa mais da metade das empresas, diz estudo",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRHJodUJjVDNIWkFLWm9BZFd3S3dTQ2QwbE12dHo4MEpmNENXMWgxR3VEdkZFNkp1ck1pVUtrOWt1RE0wa3lwakRfVlhCRWhhek1Ca1JiMXQ0NnpPUWIzVlRTUUFHSTdpOHF2UXNTRC1uSFktTzZYaTl2c3ZMOXpxVnMzQi1VRjdiUlhmWGhlMkZZN1Y1VTBTM2NQaGhrbl9wckpfb0thb1lLQTRTcVppdTF6Y3RJbldiM2ZnZHlNbWRKOGtxWVk5SDREV3RSUQ?oc=5",
-          "summary": "",
-          "published": "2026-12-05T19:03:15+00:00",
-          "image": null,
-          "source": "CNN Brasil",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
           "title": "Como seria um apocalipse causado pela inteligência artificial?",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeDV5ZzZtZUFfaHdEZF8zckJRdmNKci1uNExLeTJURDc5Z3RjZlFvOGtoUkNkRENpR1UzcWRwUlIydXBkaXRUTElILWZ3a2wyZ3M2RHF4NHVLQ2ZVeDBOV0FHZEN0dzgtM0RINWt2Y29qQ3FIbHRxaVBOY1dfa3A3UlJlenBRUzlfT29TSXkweWI4OXdfdFRJR0o3SlRtczFxTGlLY21IZE56YjBqUjhuWUNRaDN6bHZsbWNFN0szSXlLUQ?oc=5",
           "summary": "",
           "published": "2026-12-05T17:00:30+00:00",
           "image": null,
           "source": "Aventuras na História",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Deputada Paulinha leva Santa Catarina ao debate sobre inteligência artificial no MIT, em Boston",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVVVTNUVxOXBjRHg0cTMxX29jNGc3bnVCcWpCd1EyRS1JWVFZUncwc0FOSU9jaDFXbjNfWExERmk0M05jUzJkV2N2ellfSEhSRmduRjZDZDZuMDBNSkdmaFFycnFwdklyZGh4YnFCaUJETW1mY1BDQkhQU2JHR1BqdVlwcHVXYXVzNmt3OThPYnZkYzBzUDFjUkRPcmZpZkVta1phNlFLZ2VFTDc5QVNXeWhpS1RscnlKdk5FeWIxVGUzQzRPcEY4?oc=5",
-          "summary": "",
-          "published": "2026-12-05T16:08:00+00:00",
-          "image": null,
-          "source": "Notícia Já",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Brasil lidera uso de inteligência artificial na busca por produtos",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYWFYZEtXekVYbjZpUF9NOWhfNVVDa0tjV0dqeThvc0p6ZWE5LTVGazhfbzFMbzhuQU0wT2FsSHFNanB6dnMySkpWMHlpaUd4b0djU3BDZGFCVGcyamsyQUVPX0pBTE9KTm41ZDF1b3Exd1BCRjhMYi1FdTh2eUZUYXdNSV9rUGZRc0lvSnIxUzhoME9rYTlZOEE3UU5tWkc0NC01OXp1bjh0LXZKbjktck9QV2ZGLVlQUnVZ?oc=5",
-          "summary": "",
-          "published": "2026-12-05T16:00:00+00:00",
-          "image": null,
-          "source": "Canaã Notícias",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -709,32 +729,12 @@
           "lang": "pt"
         },
         {
-          "title": "Abin vê disputa por inteligência artificial e terras raras como principal desafio estratégico do Brasil",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWl93OWRtM3VCRVRPVE9Dek0yVU1uYWpEMVAtSUUzZ0gycGNUa1ZJZTFyU0JYdnFLemNNSGNuamUzUWpzR0F0NEpGY2hMaUh3UVVCdWU3eEJfQTdBVnA4MWdUaDc3VGQ2Z1ZrdFFEMnNQTXNFQ045NmcySFVvTUZkMVdYbVZpWC1PRzZ5bEZFOUg4SVJOdzVBMEJad3RvejFVandyUEx4WFVuU1AyZG1LeVBpZTRwNGlYOGM5RUJIT041bDZhY2FTYVhhejlFLTFYcm1yZlZQZ3lhcGdZWWc?oc=5",
-          "summary": "",
-          "published": "2026-12-05T14:49:42+00:00",
-          "image": null,
-          "source": "WebTV Paracatu",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
           "title": "Associação defende que Brasil desenvolva a própria inteligência artificial e define três prioridades para 2027",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDF1THp0LW5hUndOWGxYVk8xU1dSRTN5dzMtQmJHX2wyV1lPOGQ4Qy1PZ0pMdWdFVXR5TFRQNHlnMFdjcVFUUHhoMmFnZkt6NjIxQjl1XzZfRzZ5Z19zbDlhZXpwQzdzSUVZbG5nWXQyNWowdXRZN2FreE9UbDBRaVNzR0p0R0NCNHJaQmNNcV84OXZy?oc=5",
           "summary": "",
           "published": "2026-12-05T14:15:00+00:00",
           "image": null,
           "source": "Times Brasil | CNBC",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "ICE planeja ampliar vigilância em nove redes sociais com inteligência artificial",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWndCMHlaYUJxX1FWeGFoUGhJRHdVY1BUc2k2aWVqT0N5bkpQcHlfVWsxTWxkTUtqdkNXNWxCdFpXVGlDUUJOVEd0VWtNMHVQdHltMS1zVk1XZm9HMjdxNHo2dmY0b1U2czl6N1dXLXlnZHA1eHF5eENDVFQ1b2Z2dS1HbWowaF95bG14LWFqV0M3ZW84ZzNjLVo4ekxUNDVrYnhmay04ZzlJSVBBNXVELUNCdjJQSnIw?oc=5",
-          "summary": "",
-          "published": "2026-12-05T13:53:36+00:00",
-          "image": null,
-          "source": "Brazilian Times",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -865,32 +865,12 @@
           "lang": "pt"
         },
         {
-          "title": "Natal de Todas as Vozes - Camerata Antiqua de Curitiba",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN1c1NmE5Q0lHSmNHUmVqY09YOFczQnM3Yjdrdm5SSFhsMTVRWENsVVhNa2psVGMzMzh1MXlYeGNOaHJQc0xOT1daUHFOUVFwV1locmtscjlVUVNiN3BJMzBXVzRrQllVRjl0RVF5eDVwRFpkY2tMR1JnYzVSSDZ4aDk1QkhIalZSZUtJQ1NWU0JsOUU1VzdENHkyQ2tzRmFpMzVBMktR?oc=5",
-          "summary": "",
-          "published": "2026-12-05T01:20:13+00:00",
-          "image": null,
-          "source": "Prefeitura de Curitiba",
-          "feed": "Google Notícias · ciência de dados",
-          "lang": "pt"
-        },
-        {
           "title": "Editais",
           "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOSmdmbmdrYXlINHRNbkd4Mko5Vm1ob0JjRFZrSklGQUtSdWpvUTZOeUE3RDkxNnB3TDYwc1QwNDdKLUg5di1aMFpvWU9ER0ZybHoyUzBZVUxweGxQSzZiWnBEakQxcEt6NjFGMldCSWdjak5KenBDQUsyd2tpdkRMTURubGJ1N2lDWlRRV3dkZk1RV3E5LXV5UlB0V0lvbWg0MmNpeXVUYnVTYmY1NHdTMDZtS2lnTGppYlR5UldVVzlNNWZpaUxBUUlMZ1NnNWR4WmFuZExWbGJVRWhEdmRiS053S1MwUk00N3Y2R1FlaDUzRG5WRVRldEpqZ1VCYUxhaHVtNURNSmRfeVJHbDdua1QyUER0ekU0N1Y2c3d5R3Q5THF1?oc=5",
           "summary": "",
           "published": "2026-12-04T22:55:53+00:00",
           "image": null,
           "source": "Secretaria da Educação de SP",
-          "feed": "Google Notícias · ciência de dados",
-          "lang": "pt"
-        },
-        {
-          "title": "Conferência debate políticas públicas e direitos de crianças e adolescentes",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOc0FtcTRVRkYwVFJ6Nk9aNVRqMV9OVmVlQW11alktMGI3SGtydGZFMVNFWlkzaGtEbEFaQV9KcEZ1d1g5UXFsNU1nemFpTEtjRi1TZWhEX3M1blpvUjNzbFd1SmhyYUxEX2FHZ1dsSXBsZVJnUElRWVVKcEs2RDFMcy1ucEFhOXpaRlhhTXh1SmJoOS04eE14cjVZVldjNjBTNkVMU285dnFlTFFkcjhhTmtpMFB3OU94NU14NDNSVUN4TEJF?oc=5",
-          "summary": "",
-          "published": "2026-12-04T22:02:44+00:00",
-          "image": null,
-          "source": "Tribunal de Contas do Estado de Minas Gerais",
           "feed": "Google Notícias · ciência de dados",
           "lang": "pt"
         },
@@ -911,16 +891,6 @@
           "published": "2026-12-04T18:25:32+00:00",
           "image": null,
           "source": "Portal Juristas",
-          "feed": "Google Notícias · ciência de dados",
-          "lang": "pt"
-        },
-        {
-          "title": "Direcionamento e planejamento inadequado lideram falhas em licitações",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMF93OC1lMmJaWVFjUmNWZ3hDM0ZldkR5YlpCUXlxZF92SnBqTHdNcEtQUDlYZGVpYy1CWG9mS2NDM2xqTWctenhpYjNpTkZ0TUZldWMyTE10NndUVDdsN3FEQjFJOGVqY3lfYVl1Y2JPb2kzclUwSzRPa05RZmE0UkE4WjF4Qk9fTDV5MDR3Qk9MNnBlTHN3Smh5ZVlBNHNLa1BUS0RWMXlHWmZzcWNfTnJ5WjdvNThMVXNj?oc=5",
-          "summary": "",
-          "published": "2026-12-04T17:19:38+00:00",
-          "image": null,
-          "source": "Tribunal de Contas do Estado de Minas Gerais",
           "feed": "Google Notícias · ciência de dados",
           "lang": "pt"
         },
@@ -1076,7 +1046,7 @@
       "url": "https://www.freecodecamp.org/news/rss/",
       "lang": "en",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "error": null
     },
     {
@@ -1121,7 +1091,7 @@
       "url": "https://news.google.com/rss/search?q=(%22ci%C3%AAncia+de+dados%22+OR+%22dados+abertos%22+OR+LGPD)+when:3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "lang": "pt",
       "ok": true,
-      "items": 12,
+      "items": 9,
       "error": null
     },
     {
