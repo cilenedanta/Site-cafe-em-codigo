@@ -27,6 +27,8 @@ data/sources.json  ──►  scripts/fetch_news.py  ──►  data/news.json  
 
 A página `portfolio/index.html` apresenta o Café em Código (encontros, Reels, painel de notícias e parcerias). Ela usa `portfolio/style.css`, `portfolio/app.js` e as imagens em `portfolio/img/`, e lê o `data/news.json` para imprimir a "comanda" com uma manchete por seção. Abre em `/portfolio/` no mesmo site do painel. As fontes Fraunces ficam em `portfolio/fonts/` (licença OFL).
 
+Há também uma versão em PDF (5 páginas A4 paisagem): `portfolio/cafe-em-codigo-portfolio.pdf`, gerada a partir de `portfolio/pdf.html`. Para refazer o PDF, abra `pdf.html` por um servidor local (`python -m http.server`) e imprima em PDF com margens zero e gráficos de fundo ligados.
+
 ## Botão "Atualizar agora"
 
 O botão no topo do dashboard dispara a coleta no GitHub Actions na hora, espera terminar e recarrega as notícias (leva de 1 a 3 minutos, contando a publicação no GitHub Pages).
