@@ -23,6 +23,10 @@ data/sources.json  ──►  scripts/fetch_news.py  ──►  data/news.json  
 - `index.html` + `assets/` é um site estático: filtros por seção, busca, filtro de idioma (PT/EN), selo "novo" para os últimos 30 min e tema claro/escuro automático.
 - Por padrão o dashboard mostra só as notícias dos **últimos 30 minutos**; o seletor de período amplia para 2h, 6h, 24h ou 48h. A página recarrega os dados sozinha a cada 5 minutos.
 
+## Portfólio
+
+A página `portfolio/index.html` apresenta o Café em Código (encontros, Reels, painel de notícias e parcerias). Ela usa `portfolio/style.css`, `portfolio/app.js` e as imagens em `portfolio/img/`, e lê o `data/news.json` para imprimir a "comanda" com uma manchete por seção. Abre em `/portfolio/` no mesmo site do painel. As fontes Fraunces ficam em `portfolio/fonts/` (licença OFL).
+
 ## Botão "Atualizar agora"
 
 O botão no topo do dashboard dispara a coleta no GitHub Actions na hora, espera terminar e recarrega as notícias (leva de 1 a 3 minutos, contando a publicação no GitHub Pages).

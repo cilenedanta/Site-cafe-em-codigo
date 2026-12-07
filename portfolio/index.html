@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café em Código · Portfólio</title>
+  <meta name="description" content="Café em Código ensina tecnologia e IA pessoalmente, de graça, com professor de verdade. Encontros presenciais, Reels educativos e um painel diário de notícias.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f2ea">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#17110d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Café em Código · Portfólio">
+  <meta property="og:description" content="Tecnologia é conversa de gente. Encontros presenciais, Reels educativos e um painel diário de notícias.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b5562b'/%3E%3Cpath d='M14 26h30v14a12 12 0 0 1-12 12h-6a12 12 0 0 1-12-12z' fill='%23fffdf9'/%3E%3Cpath d='M44 29h3a7 7 0 0 1 0 14h-3' fill='none' stroke='%23fffdf9' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="top">
+    <div class="wrap top__inner">
+      <a class="brand" href="#topo" aria-label="Café em Código, início">
+        <svg class="brand__mug" viewBox="0 0 48 48" width="34" height="34" aria-hidden="true">
+          <path d="M16 6c-3 3 3 5 0 9M24 4c-3 3 3 6 0 11M32 6c-3 3 3 5 0 9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/>
+          <path d="M8 19h27v11a10 10 0 0 1-10 10h-7A10 10 0 0 1 8 30z" fill="currentColor"/>
+          <path d="M35 22h3a6 6 0 0 1 0 12h-3" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M17 26.5l-3.2 3.2 3.2 3.2M26 26.5l3.2 3.2-3.2 3.2" fill="none" stroke="var(--papel)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand__name">Café em Código</span>
+      </a>
+      <nav class="nav" aria-label="Seções da página">
+        <a href="#encontros">Encontros</a>
+        <a href="#trabalhos">Trabalhos</a>
+        <a href="#parcerias">Parcerias</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero wrap" id="topo" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <h1 class="hero__title" id="hero-title">
+          <span>Tecnologia</span>
+          <span>é conversa</span>
+          <span>de gente.<i class="cursor" aria-hidden="true"></i></span>
+        </h1>
+        <p class="hero__lede">O Café em Código ensina tecnologia e IA pessoalmente, de graça, com professor de verdade.</p>
+        <p class="hero__actions">
+          <a class="btn" href="https://www.instagram.com/cafeemcodigo/" target="_blank" rel="noopener noreferrer">Abrir o Instagram</a>
+          <a class="link" href="#trabalhos">Ver trabalhos</a>
+        </p>
+      </div>
+
+      <aside class="ticket" id="ticket" aria-label="Manchetes de hoje no painel Notícias do Dia">
+        <div class="ticket__paper">
+          <p class="ticket__brand">CAFÉ EM CÓDIGO</p>
+          <p class="ticket__sub">Notícias do Dia</p>
+          <div class="ticket__body" id="ticket-body" aria-live="polite">
+            <p class="ticket__msg">Carregando as manchetes…</p>
+            <noscript><p class="ticket__msg">Ative o JavaScript para ver as manchetes de hoje.</p></noscript>
+          </div>
+          <p class="ticket__foot"><a href="../index.html">Abrir o painel completo</a></p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="sec wrap" id="encontros" aria-labelledby="enc-title">
+      <h2 class="sec__title" id="enc-title">Encontros presenciais</h2>
+      <p class="destaque"><span>30 encontros em 2026.</span> <span>Mais de 2 mil pessoas formadas.</span></p>
+      <dl class="pilares">
+        <div class="pilares__item">
+          <dt>Professor humano</dt>
+          <dd>Quem ensina é uma pessoa, na sua frente, e não uma tela.</dd>
+        </div>
+        <div class="pilares__item">
+          <dt>De graça</dt>
+          <dd>Participar não custa nada.</dd>
+        </div>
+        <div class="pilares__item">
+          <dt>Presencial</dt>
+          <dd>Todo mundo na mesma sala, com a conversa acontecendo ao vivo.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="sec wrap" id="trabalhos" aria-labelledby="trab-title">
+      <h2 class="sec__title" id="trab-title">Trabalhos</h2>
+      <p class="sec__intro">Reels educativos e um painel de notícias que se atualiza sozinho.</p>
+
+      <!-- Quando os Reels estiverem publicados, troque cada <figure> por um link para o post no Instagram. -->
+      <ul class="reels">
+        <li class="reel">
+          <figure class="reel__fig">
+            <img src="img/reel-professores-telas.jpg" width="720" height="864" loading="lazy"
+                 alt="Quadro do Reel com o título “Professores para ricos. Telas para pobres.” e duas ilustrações: uma sala com professor e um aluno diante de uma tela.">
+          </figure>
+          <h3 class="reel__title">Professores para ricos, telas para pobres</h3>
+          <p class="reel__text">Reel de 60 segundos da série IA na vida real. Parte da fala de Wayne Holmes (UCL) no reel do Estadão e termina no Café em Código como resposta: professor humano, de graça, presencial.</p>
+        </li>
+        <li class="reel">
+          <figure class="reel__fig">
+            <img src="img/reel-vps-salao.jpg" width="720" height="864" loading="lazy"
+                 alt="Quadro do Reel “O salão automatizado”, com os cartões de agenda, lembrete no WhatsApp e avaliação no Google.">
+          </figure>
+          <h3 class="reel__title">O salão pode automatizar o agendamento</h3>
+          <p class="reel__text">Reel de 56 segundos em parceria com a HostGator. Explica o VPS pela rotina de um salão: agenda que se preenche de madrugada, lembrete no WhatsApp e avaliação no Google.</p>
+        </li>
+        <li class="reel">
+          <figure class="reel__fig">
+            <img src="img/reel-bots-3d.jpg" width="720" height="864" loading="lazy"
+                 alt="Quadro de um vídeo 3D: um grão de café no centro e quatro robôs coloridos em órbita, um para cada seção do painel de notícias.">
+          </figure>
+          <h3 class="reel__title">Notícias em órbita</h3>
+          <p class="reel__text">Teste de vídeo 3D de 15 segundos: um grão de café e quatro robôs, um para cada seção do painel de notícias.</p>
+        </li>
+      </ul>
+
+      <article class="painel">
+        <figure class="painel__fig">
+          <img src="img/painel-noticias.jpg" width="1400" height="831" loading="lazy"
+               alt="Tela do painel Notícias do Dia, com filtros por seção e duas colunas de manchetes de tecnologia e de carreira em tecnologia.">
+        </figure>
+        <div class="painel__text">
+          <h3 class="painel__title">Notícias do Dia</h3>
+          <p>Um painel que reúne notícias de tecnologia, carreira em tecnologia, IA e dados, cada uma com a fonte original e o link direto para a matéria.</p>
+          <p>Nova coleta a cada 30 minutos, feita pelo GitHub Actions. Python, HTML e CSS, sem servidor.</p>
+          <p class="painel__stats" id="painel-stats"></p>
+          <p><a class="btn" href="../index.html">Abrir o painel</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="sec wrap" id="parcerias" aria-labelledby="parc-title">
+      <div class="parc">
+        <h2 class="sec__title" id="parc-title">Embaixadora HostGator</h2>
+        <div class="parc__text">
+          <p>Reels educativos para marcas que ensinam tecnologia a quem tem um negócio pequeno ou está começando na área: salão, lojinha, MEI.</p>
+          <p>Toda parceria vem identificada como #publi.</p>
+          <p><a class="link" href="#contato">Falar sobre uma parceria</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="faixa" id="contato" aria-labelledby="cont-title">
+      <div class="wrap faixa__inner">
+        <h2 class="faixa__title" id="cont-title">Comenta CAFÉ em qualquer Reel e eu te mando como participar.</h2>
+        <div class="faixa__side">
+          <p>Para parcerias, mande uma mensagem direta no mesmo perfil.</p>
+          <!-- Se quiser um e-mail de contato para marcas, acrescente aqui. -->
+          <p><a class="btn btn--faixa" href="https://www.instagram.com/cafeemcodigo/" target="_blank" rel="noopener noreferrer">Abrir @cafeemcodigo no Instagram</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__inner">
+      <p>Café em Código. Tecnologia é conversa de gente.</p>
+      <p><a href="../index.html">Notícias do Dia</a></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
