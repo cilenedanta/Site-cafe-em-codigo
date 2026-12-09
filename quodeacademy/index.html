@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quode Academy · Escola de DevOps, SRE e DevSecOps</title>
+  <meta name="description" content="Quode Academy: cursos, certificações e workshops de DevOps, DevSecOps e Site Reliability Engineering para profissionais e times de tecnologia.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="nav" id="topo">
+    <div class="wrap nav__inner">
+      <a class="logo" href="#topo" aria-label="Quode Academy, início">
+        <span class="logo__mark" aria-hidden="true">{q}</span>
+        <span class="logo__name">Quode<span>Academy</span></span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="nav__menu" aria-label="Principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#formatos">Formatos</a>
+        <a href="#metodo">Método</a>
+        <a href="#faq">Dúvidas</a>
+        <a class="btn btn--sm" href="#contato">Fale com a gente</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div>
+          <p class="eyebrow">Escola de DevOps · Brasil</p>
+          <h1>Do commit à produção, <em>com confiança.</em></h1>
+          <p class="lead">A Quode Academy forma profissionais e times de tecnologia em DevOps, DevSecOps e SRE, com cursos preparatórios para certificação, workshops práticos e conteúdo gratuito.</p>
+          <div class="hero__cta">
+            <a class="btn" href="#cursos">Ver cursos</a>
+            <a class="btn btn--ghost" href="#formatos">Treinamento para empresas</a>
+          </div>
+          <ul class="tags" aria-label="Temas">
+            <li>CI/CD</li><li>Cultura DevOps</li><li>Segurança</li><li>Confiabilidade</li><li>Liderança</li>
+          </ul>
+        </div>
+
+        <div class="term" aria-hidden="true">
+          <div class="term__bar"><i></i><i></i><i></i><span>~/quode-academy</span></div>
+          <pre class="term__body"><code><span class="c">$</span> quode trilha --listar
+<span class="o">✔</span> devops-foundation
+<span class="o">✔</span> devops-leader
+<span class="o">✔</span> devsecops-foundation
+<span class="o">✔</span> sre-foundation
+
+<span class="c">$</span> quode deploy --carreira
+<span class="m">→ build ......... ok</span>
+<span class="m">→ testes ........ ok</span>
+<span class="m">→ certificação .. ok</span>
+<span class="o">🚀 pronto para produção</span><span class="cursor"></span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section" id="sobre">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">Sobre</p>
+          <h2>Uma escola de conteúdo digital focada em quem entrega software.</h2>
+        </div>
+        <div class="prose">
+          <p>DevOps não é uma ferramenta: é a forma como pessoas, processos e tecnologia trabalham juntos para entregar valor mais rápido e com menos risco. É isso que ensinamos.</p>
+          <p>Na Quode Academy, cada curso une fundamento, prática e preparação para certificações reconhecidas no mercado, para quem está começando, para quem já está no dia a dia de operações e para quem lidera times.</p>
+          <ul class="checks">
+            <li>Cursos preparatórios para certificação</li>
+            <li>Workshops práticos para times</li>
+            <li>Conteúdo gratuito para a comunidade</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURSOS -->
+    <section class="section section--alt" id="cursos">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="eyebrow">Cursos e certificações</p>
+          <h2>Trilhas para cada momento da carreira</h2>
+          <p class="muted">Filtre por perfil e encontre o ponto de partida certo.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filtrar cursos por perfil">
+          <button type="button" class="chip is-active" data-filter="todos" aria-pressed="true">Todos</button>
+          <button type="button" class="chip" data-filter="iniciante" aria-pressed="false">Começando</button>
+          <button type="button" class="chip" data-filter="tecnico" aria-pressed="false">Técnico</button>
+          <button type="button" class="chip" data-filter="lideranca" aria-pressed="false">Liderança</button>
+        </div>
+
+        <div class="cards" id="cards">
+          <article class="card" data-tags="iniciante tecnico">
+            <span class="card__icon" aria-hidden="true">∞</span>
+            <p class="card__kicker">Fundamentos</p>
+            <h3>DevOps Foundation</h3>
+            <p>Os princípios, práticas e vocabulário do DevOps: fluxo, feedback, automação, medição e cultura de aprendizado contínuo.</p>
+            <ul class="card__list">
+              <li>Para quem: devs, ops, QA, produto</li>
+              <li>Preparatório para certificação</li>
+            </ul>
+            <a class="card__link" href="#contato" data-curso="DevOps Foundation">Quero saber mais →</a>
+          </article>
+
+          <article class="card" data-tags="lideranca">
+            <span class="card__icon" aria-hidden="true">◎</span>
+            <p class="card__kicker">Liderança</p>
+            <h3>DevOps Leader</h3>
+            <p>Como liderar a transformação: mapeamento de fluxo de valor, mudança organizacional, métricas e estrutura de times.</p>
+            <ul class="card__list">
+              <li>Para quem: líderes, gestores, agilistas</li>
+              <li>Preparatório para certificação</li>
+            </ul>
+            <a class="card__link" href="#contato" data-curso="DevOps Leader">Quero saber mais →</a>
+          </article>
+
+          <article class="card" data-tags="iniciante tecnico">
+            <span class="card__icon" aria-hidden="true">⛨</span>
+            <p class="card__kicker">Segurança</p>
+            <h3>DevSecOps Foundation</h3>
+            <p>Segurança integrada ao pipeline desde o início: responsabilidade compartilhada, automação de testes de segurança e governança.</p>
+            <ul class="card__list">
+              <li>Para quem: devs, segurança, ops</li>
+              <li>Preparatório para certificação</li>
+            </ul>
+            <a class="card__link" href="#contato" data-curso="DevSecOps Foundation">Quero saber mais →</a>
+          </article>
+
+          <article class="card" data-tags="tecnico">
+            <span class="card__icon" aria-hidden="true">⟳</span>
+            <p class="card__kicker">Confiabilidade</p>
+            <h3>SRE Foundation</h3>
+            <p>Site Reliability Engineering na prática: SLIs, SLOs, error budgets, redução de toil, observabilidade e resposta a incidentes.</p>
+            <ul class="card__list">
+              <li>Para quem: ops, plataforma, devs</li>
+              <li>Preparatório para certificação</li>
+            </ul>
+            <a class="card__link" href="#contato" data-curso="SRE Foundation">Quero saber mais →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMATOS -->
+    <section class="section" id="formatos">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="eyebrow">Formatos</p>
+          <h2>Do profissional individual ao time inteiro</h2>
+        </div>
+        <div class="formats">
+          <div class="format">
+            <h3>Turmas abertas</h3>
+            <p>Cursos com instrutor para quem quer se especializar e conquistar a certificação.</p>
+          </div>
+          <div class="format">
+            <h3>In company</h3>
+            <p>Turmas fechadas para a sua empresa, com exemplos e exercícios adaptados à realidade do time.</p>
+          </div>
+          <div class="format">
+            <h3>Workshops</h3>
+            <p>Encontros práticos e intensivos sobre um tema específico, como pipeline, incidentes ou métricas.</p>
+          </div>
+          <div class="format">
+            <h3>Conteúdo gratuito</h3>
+            <p>Artigos, lives e materiais abertos para a comunidade aprender e trocar experiências.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MÉTODO -->
+    <section class="section section--dark" id="metodo">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="eyebrow">Método</p>
+          <h2>Aprender como um pipeline: em etapas, com feedback</h2>
+        </div>
+        <ol class="pipeline">
+          <li><span>01</span><h3>Diagnóstico</h3><p>Entendemos seu objetivo ou o momento do seu time.</p></li>
+          <li><span>02</span><h3>Fundamento</h3><p>Conceitos claros, com o vocabulário que o mercado usa.</p></li>
+          <li><span>03</span><h3>Prática</h3><p>Casos reais, exercícios e discussão em grupo.</p></li>
+          <li><span>04</span><h3>Certificação</h3><p>Preparação direcionada para a prova.</p></li>
+          <li><span>05</span><h3>Aplicação</h3><p>Levar o aprendizado para o trabalho do dia a dia.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">Dúvidas frequentes</p>
+          <h2>Antes de começar</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Preciso saber programar para fazer DevOps Foundation?</summary>
+            <p>Não. O curso trata de princípios e práticas, e é indicado para qualquer pessoa envolvida na entrega de software, inclusive áreas de produto e gestão.</p>
+          </details>
+          <details>
+            <summary>Por qual curso devo começar?</summary>
+            <p>Para a maioria das pessoas, DevOps Foundation é o melhor ponto de partida. Quem lidera times pode seguir para DevOps Leader; quem atua em operações ou segurança, para SRE ou DevSecOps.</p>
+          </details>
+          <details>
+            <summary>Vocês fazem turmas fechadas para empresas?</summary>
+            <p>Sim. Os cursos e workshops podem ser oferecidos no formato in company. Fale com a gente pelo formulário abaixo.</p>
+          </details>
+          <details>
+            <summary>Como funciona a prova de certificação?</summary>
+            <p>As informações sobre prova, voucher e datas variam por curso. Entre em contato para receber os detalhes da trilha que te interessa.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section section--alt" id="contato">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">Contato</p>
+          <h2>Vamos montar a sua trilha?</h2>
+          <p class="muted">Conte o que você ou o seu time precisa. Respondemos com as próximas turmas e opções de formato.</p>
+          <!-- EDITAR: troque pelos canais oficiais da Quode Academy -->
+          <ul class="contact">
+            <li><span>E-mail</span><a href="mailto:contato@quodeacademy.com.br">contato@quodeacademy.com.br</a></li>
+            <li><span>Instagram</span><a href="#">@quodeacademy</a></li>
+            <li><span>LinkedIn</span><a href="#">Quode Academy</a></li>
+          </ul>
+        </div>
+
+        <form class="form" id="form" novalidate>
+          <label>Nome
+            <input name="nome" type="text" autocomplete="name" required>
+          </label>
+          <label>E-mail
+            <input name="email" type="email" autocomplete="email" required>
+          </label>
+          <label>Interesse
+            <select name="curso" id="curso">
+              <option>DevOps Foundation</option>
+              <option>DevOps Leader</option>
+              <option>DevSecOps Foundation</option>
+              <option>SRE Foundation</option>
+              <option>Treinamento in company</option>
+              <option>Workshop</option>
+            </select>
+          </label>
+          <label>Mensagem <span class="muted">(opcional)</span>
+            <textarea name="mensagem" rows="4"></textarea>
+          </label>
+          <button class="btn" type="submit">Enviar mensagem</button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <a class="logo" href="#topo"><span class="logo__mark" aria-hidden="true">{q}</span><span class="logo__name">Quode<span>Academy</span></span></a>
+      <p class="muted">Escola de conteúdo digital e DevOps · © <span id="ano"></span> Quode Academy</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
