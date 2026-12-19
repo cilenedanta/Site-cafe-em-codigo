@@ -1,11 +1,71 @@
 {
-  "generated_at": "2026-12-19T19:04:17+00:00",
+  "generated_at": "2026-12-19T22:02:54+00:00",
   "max_age_hours": 48,
   "categories": [
     {
       "id": "tecnologia",
       "label": "Tecnologia",
       "items": [
+        {
+          "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+          "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+          "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+          "published": "2026-12-19T21:46:30+00:00",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
+          "source": "Ars Technica",
+          "feed": "Ars Technica",
+          "lang": "en"
+        },
+        {
+          "title": "10 jogos que provam que o Switch 2 está \"no nível\" do PS5 e XBOX",
+          "link": "https://canaltech.com.br/games/jogos-que-colocam-switch-2-nivel-ps5-xbox/",
+          "summary": "10 jogos que provam que o Switch 2 está \"no nível\" do PS5 e XBOX Ainda que o Switch fosse subestimado, a Nintendo trabalhou intensamente para trazer o Switch 2 como uma opção viável para os maiores lançamentos e títulos da atual geração . Mesmo com esses…",
+          "published": "2026-12-19T21:00:00+00:00",
+          "image": "https://tl.ctcdn.com.br/GysAVZoACp4Qw6XSBgPHzhOS8eE=/1200x675/smart/filters:format(webp):quality(85)/1c157f18-9de0-4271-a872-e2486defec85.jpg",
+          "source": "Canaltech",
+          "feed": "Canaltech",
+          "lang": "pt"
+        },
+        {
+          "title": "Merch de evento vira símbolo de pertencimento; Evo Brazil entra na disputa com jersey numerada",
+          "link": "https://olhardigital.com.br/2026/12/19/games-e-consoles/merch-eventos-games-bgs-ccxp-evo-brazil-jersey/",
+          "summary": "Os grandes eventos de games e cultura pop do Brasil já não vendem apenas ingresso. Eventos como Brasil Game Show (BGS), CCXP, gamescom latam e Retrocon mantêm produtos oficiais próprios, de camisetas e canecas a pins, kits e credenciais colecionáveis, e boa…",
+          "published": "2026-12-19T21:00:00+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
+        {
+          "title": "Falha na missão BepiColombo ameaça operações em Mercúrio",
+          "link": "https://olhardigital.com.br/2026/12/19/ciencia-e-espaco/falha-na-missao-bepicolombo-ameaca-operacoes-em-mercurio/",
+          "summary": "Escudo solar que deveria ter sido descartado permanece preso à espaçonave BepiColombo e pode afetar a investigação de Mercúrio pela missão O post Falha na missão BepiColombo ameaça operações em Mercúrio apareceu primeiro em Olhar Digital .",
+          "published": "2026-12-19T20:04:01+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
+        {
+          "title": "\"Família X\" irá muito além do Argo no Brasil; saiba o que vem por aí",
+          "link": "https://canaltech.com.br/carros/familia-x-ira-muito-alem-do-argo-no-brasil-saiba-o-que-vem-por-ai/",
+          "summary": "\"Família X\" irá muito além do Argo no Brasil; saiba o que vem por aí O Fiat Argo X é apenas o primeiro passo de uma renovação que promete mudar boa parte da linha nacional da marca. O compacto estreou uma nova base e uma identidade visual que devem servir de…",
+          "published": "2026-12-19T20:02:00+00:00",
+          "image": "https://tl.ctcdn.com.br/SSnWcclaWYsteUGIPFCKQzWtqz4=/1200x675/smart/filters:format(webp):quality(85)/c8819b90-f4b1-4109-afbe-e0de09dbdae4.jpg",
+          "source": "Canaltech",
+          "feed": "Canaltech",
+          "lang": "pt"
+        },
+        {
+          "title": "ChatGPT: como desativar a troca automática de modelos e monitorar seu limite de uso",
+          "link": "https://canaltech.com.br/inteligencia-artificial/chatgpt-como-desativar-troca-automatica-de-modelos-monitorar-limite-uso/",
+          "summary": "ChatGPT: como desativar a troca automática de modelos e monitorar seu limite de uso O ChatGPT passou a selecionar automaticamente níveis mais avançados de raciocínio para responder a perguntas complexas após a integração entre o Chat e o Work. A mudança pode…",
+          "published": "2026-12-19T19:30:00+00:00",
+          "image": "https://tl.ctcdn.com.br/3W7jqIkyvuBGZZhFrfyjakvq7DI=/1200x675/smart/filters:format(webp):quality(85)/18446ab6-fd96-4ef4-ad57-251e00fc4358.png",
+          "source": "Canaltech",
+          "feed": "Canaltech",
+          "lang": "pt"
+        },
         {
           "title": "Ainda vale a pena comprar Galaxy Watch 8 Classic em 2026? Veja quanto pagar",
           "link": "https://canaltech.com.br/smartwatch/ainda-vale-a-pena-comprar-galaxy-watch-8-classic-em-2026-veja-quanto-pagar/",
@@ -167,16 +227,6 @@
           "lang": "pt"
         },
         {
-          "title": "Hora de renovar o setup: seleção de notebooks em promoção na Amazon",
-          "link": "https://olhardigital.com.br/2026/12/19/reviews/hora-de-renovar-o-setup-selecao-de-notebooks-em-promocao-na-amazon-3/",
-          "summary": "Se você está pensando em trocar o notebook ou complementar o seu setup com um acessório útil, a Amazon reúne agora uma seleção interessante de opções para diferentes perfis e necessidades. Reunimos três ofertas que valem atenção — confira abaixo. Capa para…",
-          "published": "2026-12-19T15:20:47+00:00",
-          "image": null,
-          "source": "Olhar Digital",
-          "feed": "Olhar Digital",
-          "lang": "pt"
-        },
-        {
           "title": "Brasil não deveria ter pressa para implementar o 6G, diz MediaTek",
           "link": "https://canaltech.com.br/telecom/brasil-nao-deveria-ter-pressa-para-implementar-o-6g-diz-mediatek/",
           "summary": "Brasil não deveria ter pressa para implementar o 6G, diz MediaTek Apesar dos avanços no desenvolvimento do 6G, o Brasil não deveria ter pressa para implementar a próxima geração de redes móveis. Foi o que disse, Samir Vani, diretor de desenvolvimento de…",
@@ -205,16 +255,6 @@
           "source": "The Verge",
           "feed": "The Verge",
           "lang": "en"
-        },
-        {
-          "title": "Notebooks gamer em promoção: confira uma seleção de boas opções na Amazon",
-          "link": "https://olhardigital.com.br/2026/12/19/reviews/notebooks-gamer-em-promocao-confira-uma-selecao-de-boas-opcoes-na-amazon-2/",
-          "summary": "Se você está de olho em um notebook gamer, a Amazon reúne agora algumas opções interessantes com bom custo-benefício. Reunimos três modelos com processadores modernos, placas de vídeo dedicadas e telas com alta taxa de atualização — do básico ao mais robusto…",
-          "published": "2026-12-19T14:55:47+00:00",
-          "image": null,
-          "source": "Olhar Digital",
-          "feed": "Olhar Digital",
-          "lang": "pt"
         },
         {
           "title": "Windows gamer: O que realmente funciona na hora de otimizar o SO",
@@ -265,46 +305,6 @@
           "source": "Canaltech",
           "feed": "Canaltech",
           "lang": "pt"
-        },
-        {
-          "title": "Vale a pena comprar webcam em 2027?",
-          "link": "https://canaltech.com.br/produtos/vale-a-pena-comprar-webcam-em-2027/",
-          "summary": "Vale a pena comprar webcam em 2027? Se você montou um computador recentemente ou quer melhorar a qualidade de imagem das videochamadas no notebook, talvez já tenha cogitado comprar uma webcam . Mas, antes de gastar algumas centenas de reais com o acessório…",
-          "published": "2026-12-19T13:00:00+00:00",
-          "image": "https://tl.ctcdn.com.br/lm0p_M5H6BWFzDkAMhjnHyc3gP4=/1200x675/smart/filters:format(webp):quality(85)/4f66f7f3-6770-4292-b341-ceb081bfd995.png",
-          "source": "Canaltech",
-          "feed": "Canaltech",
-          "lang": "pt"
-        },
-        {
-          "title": "Our favorite Installer things of 2026",
-          "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-          "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati…",
-          "published": "2026-12-19T13:00:00+00:00",
-          "image": null,
-          "source": "The Verge",
-          "feed": "The Verge",
-          "lang": "en"
-        },
-        {
-          "title": "O que acontece quando você marca um e-mail como spam no Gmail?",
-          "link": "https://canaltech.com.br/apps/gmail-o-que-acontece-quando-marca-email-como-spam/",
-          "summary": "O que acontece quando você marca um e-mail como spam no Gmail? Ao marcar um e-mail como spam no Gmail, você tira a mensagem da caixa de entrada e ajuda o Google a reconhecer outros conteúdos indesejados. A denúncia também pode afetar a reputação de quem…",
-          "published": "2026-12-19T12:30:00+00:00",
-          "image": "https://tl.ctcdn.com.br/gGICBCjEbgkc-RZVUj3524vjVWs=/1200x675/smart/filters:format(webp):quality(85)/ea76819c-e341-4a02-93fe-e0dcb4e7e06d.png",
-          "source": "Canaltech",
-          "feed": "Canaltech",
-          "lang": "pt"
-        },
-        {
-          "title": "Trump aims to cement lax methane rules for oil and gas",
-          "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-          "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
-          "published": "2026-12-19T12:15:32+00:00",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
-          "source": "Ars Technica",
-          "feed": "Ars Technica",
-          "lang": "en"
         }
       ]
     },
@@ -313,132 +313,142 @@
       "label": "Carreira em Tecnologia",
       "items": [
         {
-          "title": "WARN Act and Your Conference Registration — What to Cancel, Transfer, or Document After a Layoff Notice",
-          "link": "https://dev.to/layoffatlas/warn-act-and-your-conference-registration-what-to-cancel-transfer-or-document-after-a-layoff-1cm0",
-          "summary": "A WARN notice tells you a layoff is coming. It does not automatically cancel the conference registration sitting in your inbox — the one your employer approved months ago, booked under your name, for a date that may now fall after your last day. That booking…",
-          "published": "2026-12-19T19:01:48+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "Promotion letters in India: the date, the grade, and what payroll has to change",
-          "link": "https://dev.to/slipgen/promotion-letters-in-india-the-date-the-grade-and-what-payroll-has-to-change-5hba",
-          "summary": "A promotion is two decisions that get written as one letter: the person moves to a different role or grade, and usually the pay moves too. Those two changes can have different effective dates, and almost every argument about a promotion letter comes from a…",
-          "published": "2026-12-19T18:58:32+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "Half of PM job posts mention AI now. 18 months ago it was 28%",
-          "link": "https://dev.to/mobiusenginejobs/half-of-pm-job-posts-mention-ai-now-18-months-ago-it-was-28-18bf",
-          "summary": "Half of product manager job posts mention AI now. About 18 months ago, it was a little over a quarter. This is our team's own data. We read US product manager job posts on major job boards and looked at the share that mention AI. Here's what we found: Feb…",
-          "published": "2026-12-19T18:42:21+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "Do Junior Developers Still Need Mentors in the AI Era?",
-          "link": "https://dev.to/weichen31490/do-junior-developers-still-need-mentors-in-the-ai-era-jg",
-          "summary": "A few years ago, junior developers would often ask senior colleagues for help when they encountered unfamiliar code or couldn't solve a problem. Today, ChatGPT, Claude, and other AI coding assistants can explain complex concepts, debug code, and implement…",
-          "published": "2026-12-19T18:12:58+00:00",
-          "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fa3dybxptm7pxoqd6d67t.gif",
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "Christmas is a batch job: I priced a $1,011 gift list against one month of take-home pay",
-          "link": "https://dev.to/livworthy/christmas-is-a-batch-job-i-priced-a-1011-gift-list-against-one-month-of-take-home-pay-44h5",
-          "summary": "December spending has a scheduling problem. Twelve months of goodwill get processed in one paycheque, and then January has to absorb the overflow. Cash gifts make that especially visible, because there is no guessing about what they cost. The question is not…",
-          "published": "2026-12-19T18:02:02+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "Cybersecurity bootcamp vs mentorship: honest math",
-          "link": "https://dev.to/vbrunovski/cybersecurity-bootcamp-vs-mentorship-honest-math-31h",
-          "summary": "I mentor QA engineers and developers into application security. People often ask me whether they should take a cybersecurity bootcamp instead. Here is the honest comparison, with numbers. A typical US cybersecurity bootcamp costs $9,000 to $15,000…",
-          "published": "2026-12-19T18:01:47+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "WARN Act and Your Coffee Mug — What to Take Home and Document After a Layoff Notice",
-          "link": "https://dev.to/layoffatlas/warn-act-and-your-coffee-mug-what-to-take-home-and-document-after-a-layoff-notice-j8m",
-          "summary": "WARN Act and Your Coffee Mug — What to Take Home and Document After a Layoff Notice A coffee mug sounds like the smallest possible thing to think about after a layoff notice. It is also a useful example of a bigger question every affected worker faces: what…",
-          "published": "2026-12-19T17:58:07+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "I Turned My Resume Into Code, and Rebuilt My GitHub Profile Around It",
-          "link": "https://dev.to/devrajraisal/i-turned-my-resume-into-code-and-rebuilt-my-github-profile-around-it-1n16",
-          "summary": "I'm a final-year software engineering student in Pakistan building software for small shops that still run credit sales on paper notebooks. This week I rebuilt my GitHub presence around one idea: everything a recruiter or scholarship committee needs should be…",
-          "published": "2026-12-19T17:50:00+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "WARN Act and Your Phone Charger — What to Take Home and Document After a Layoff Notice",
-          "link": "https://dev.to/layoffatlas/warn-act-and-your-phone-charger-what-to-take-home-and-document-after-a-layoff-notice-5ba0",
-          "summary": "A phone charger sounds too small to matter during a layoff. It is exactly the kind of small thing that causes friction on a last day: a cable left in a desk drawer, a charging brick the company issued with a work phone, a wireless pad nobody can prove they…",
-          "published": "2026-12-19T17:07:01+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "How We Built a Grounded, Non-Impersonating Voice AI Reference Agent in Pure Node.js",
-          "link": "https://dev.to/vouchai_team/how-we-built-a-grounded-non-impersonating-voice-ai-reference-agent-in-pure-nodejs-4fkf",
-          "summary": "Final-round job offers routinely stall for days while recruiters and busy managers trade voicemails. We built VouchAI in zero-dependency Node.js + HTML/CSS/JS to turn authorized reference notes into a 24/7 interactive voice and chat briefing — with strict…",
-          "published": "2026-12-19T17:05:53+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "招聘板已有 235 家公司 — 12 月 18 日新增八家网络与基础设施雇主",
-          "link": "https://dev.to/bill_zuo_921a4a2d393c9d32/zhao-pin-ban-yi-you-235-jia-gong-si-12-yue-18-ri-xin-zeng-ba-jia-wang-luo-yu-ji-chu-she-shi-gu-zhu-e5c",
-          "summary": "我维护 OpenJob。*2026 年 12 月 18 日，原生招聘板增至 **235 家公司、237 个职位 *，前一天为 227 家公司、229 个职位。 新增的八家是 Svix、ngrok、Tailscale、ZeroTier、NetBird、Pomerium、Teleport 和 DigitalOcean，经在雇主自有招聘页或官方 ATS 上逐一核实后，通过 PR #602–#617 提交。这一批聚焦网络与基础设施：webhook、网关、mesh VPN、零信任访问与云网络 —…",
-          "published": "2026-12-19T16:55:22+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "235 companies on the board — eight networking and infrastructure employers added December 18",
-          "link": "https://dev.to/bill_zuo_921a4a2d393c9d32/235-companies-on-the-board-eight-networking-and-infrastructure-employers-added-december-18-3oha",
-          "summary": "I maintain OpenJob. On December 18, 2026, the native board grew to 235 companies and 237 roles , up from 227 companies and 229 roles the day before. The eight additions were Svix, ngrok, Tailscale, ZeroTier, NetBird, Pomerium, Teleport, and DigitalOcean…",
-          "published": "2026-12-19T16:53:40+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "Inteligência artificial ameaça vagas de início de carreira e preocupa jovens",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS1pCSGJucjFpNzlKbGh4azJleFJOMkk0YU5Md1E2cXVFUHhwa2paR3kxMnZBRlROYU9Kbzg2SG1ZZ05LUGRLTTBUZkRRUWZhUVRqXzNvTnNUdm9qSnJRSk40QzB5a2NaSm5XU0VOWEhuSjJISWIyd215cEZyZEV1VkpaUnVnNkZqNnAzMjlYNnlhWjM3dTJnZXR0YlRLVnVTRDJmdlpYNm9ad1JEQl9qeDlLNExqeVREcldpZ0x3dGlkdw?oc=5",
+          "title": "Ano novo, carreira nova? 5 áreas que podem abrir portas para brasileiros nos EUA em 2027",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTUlxcU5xM21GR2E3NHBtY2ZpMlZoVVZaU3FhZmVFakFDMk9XbkI4UVNkODU0elRuellvNHNUanNwNUI3QU5tUnUwZzl2Q1FOSXY1RTBVS011TFVVQ3U5UXhJMG0yNjVzQXBCOTZFNGhCQ0ZpZmY2YU5iUVRvS3R1SFZYTllFRFlKeXhSTmhMaWJPSXFYWl9NOWZibF9FQUJhNkZfeWlEdzdzaGswejFEVmN5SlpsVElLODVrUFoyS1BPdjNxS3c?oc=5",
           "summary": "",
-          "published": "2026-12-19T16:45:06+00:00",
+          "published": "2026-12-19T22:01:57+00:00",
           "image": null,
-          "source": "cadernomercado.com.br",
+          "source": "jornaltribuna.com.br",
+          "feed": "Google Notícias · carreira em TI",
+          "lang": "pt"
+        },
+        {
+          "title": "How Many LeetCode Problems Should You Do Before an Interview?",
+          "link": "https://dev.to/uzz/how-many-leetcode-problems-should-you-do-before-an-interview-1ndl",
+          "summary": "You need fewer LeetCode problems before your interview than you might think. Time and time again, I talk to people who are grinding LeetCode and similar sites with no real structure. More seasoned developers know the patterns that come up in these interviews…",
+          "published": "2026-12-19T21:52:05+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "marketing manager cover letter: campaigns, results and fit",
+          "link": "https://dev.to/worldcareershub/marketing-manager-cover-letter-campaigns-results-and-fit-d8f",
+          "summary": "A persuasive marketing manager cover letter shows that you can plan campaigns, manage budgets and people, and connect creative work to measurable results. Employers want evidence of strategy and execution, not a list of channels, so choose examples that match…",
+          "published": "2026-12-19T21:19:05+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "financial analyst cover letter: structure and strong examples",
+          "link": "https://dev.to/worldcareershub/financial-analyst-cover-letter-structure-and-strong-examples-8no",
+          "summary": "A strong financial analyst cover letter connects your modelling and analysis skills to decisions the business actually needs to make. Hiring managers want to see accuracy, commercial understanding and clear communication, not a list of every spreadsheet…",
+          "published": "2026-12-19T21:18:44+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "emt cover letter: what ambulance services want to read",
+          "link": "https://dev.to/worldcareershub/emt-cover-letter-what-ambulance-services-want-to-read-3ph5",
+          "summary": "A convincing emt cover letter proves three things quickly: you are certified and safe, you stay calm under pressure, and you treat patients and families with respect. Ambulance services read many applications, so a clear, specific letter that connects your…",
+          "published": "2026-12-19T21:18:18+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "caregiver cover letter: structure, example lines and tips",
+          "link": "https://dev.to/worldcareershub/caregiver-cover-letter-structure-example-lines-and-tips-3alp",
+          "summary": "A strong caregiver cover letter shows warmth, reliability and practical competence in a few short paragraphs, because families and care agencies are trusting you with someone vulnerable. Rather than repeating your resume, use the letter to explain the kind of…",
+          "published": "2026-12-19T21:17:56+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "what does a office manager do: duties, skills and pay factors",
+          "link": "https://dev.to/worldcareershub/what-does-a-office-manager-do-duties-skills-and-pay-factors-1k9m",
+          "summary": "If you are asking what does a office manager do, they keep the workplace running smoothly so other people can do their jobs. Depending on the size of the organisation, that can cover facilities, suppliers, budgets, onboarding support, meeting rooms…",
+          "published": "2026-12-19T21:17:31+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "what does a editor do: roles, skills and career paths",
+          "link": "https://dev.to/worldcareershub/what-does-a-editor-do-roles-skills-and-career-paths-43pj",
+          "summary": "If you are wondering what does a editor do, the short answer is that an editor shapes content so it is clear, accurate, consistent and right for its audience. That can mean commissioning and planning pieces, restructuring drafts, checking facts and tone, or…",
+          "published": "2026-12-19T21:17:07+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "part time psychologist jobs: settings, registration and fit",
+          "link": "https://dev.to/worldcareershub/part-time-psychologist-jobs-settings-registration-and-fit-2b9a",
+          "summary": "Many part time psychologist jobs exist because services need specialist input for a set number of sessions each week rather than a full-time post. Health services, schools, universities, private practices, charities and workplace wellbeing providers all hire…",
+          "published": "2026-12-19T21:16:43+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "part time chef jobs: where to find flexible kitchen work",
+          "link": "https://dev.to/worldcareershub/part-time-chef-jobs-where-to-find-flexible-kitchen-work-2lne",
+          "summary": "Flexible part time chef jobs are easiest to find where kitchens have predictable peaks, such as weekends, events, school terms or holiday seasons. Restaurants, hotels, pubs, care homes, schools, contract caterers and event companies all use part-time chefs…",
+          "published": "2026-12-19T21:16:19+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "is barber a good career: pay, training and daily reality",
+          "link": "https://dev.to/worldcareershub/is-barber-a-good-career-pay-training-and-daily-reality-kk2",
+          "summary": "If you are asking is barber a good career, the honest answer is that it suits people who enjoy craft, conversation and building a loyal client base, and it frustrates people who want predictable pay from day one. Barbering offers a portable skill, social work…",
+          "published": "2026-12-19T21:15:53+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "statistician training: degrees, skills and career routes",
+          "link": "https://dev.to/worldcareershub/statistician-training-degrees-skills-and-career-routes-59ge",
+          "summary": "Good statistician training combines strong mathematics with practical data skills, because employers need people who can design studies, question data quality and explain uncertainty clearly. A degree in statistics, mathematics, data science or a related…",
+          "published": "2026-12-19T21:15:30+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "pilot jobs in australia: licence routes and employer expectations",
+          "link": "https://dev.to/worldcareershub/pilot-jobs-in-australia-licence-routes-and-employer-expectations-5e9i",
+          "summary": "Anyone researching pilot jobs in australia should start with licensing, because airlines, charter operators, flying schools and aerial-work companies all hire against Civil Aviation Safety Authority requirements. A commercial pilot licence opens the door to…",
+          "published": "2026-12-19T21:15:06+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Gabriel Medina sagra-se campeão mundial pela quarta vez na carreira",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLUxKSDZldWFkWGxzaWFBN3NrWGo0VXhwUXgyYkNyTXBDejdVVjhJNWVtWlhqVnZUdk4xV2swS1RfSWE5VkpFd0I3M18yU1NNQjZta1NKX2dvX1Jvd2JtRlZnY0U1OWtxcENReUVtd3h0M2FJQzlDd1ZsMnJtaldyd2ZtZzIzQkNyWXBub2VMakZpdGpsY0dHRnh3Ym1uM2l6ZGk2cEFTLS1RZXF1NmtCdmNnalAzZw?oc=5",
+          "summary": "",
+          "published": "2026-12-19T18:40:00+00:00",
+          "image": null,
+          "source": "SAPO",
           "feed": "Google Notícias · carreira em TI",
           "lang": "pt"
         },
@@ -460,6 +470,26 @@
           "image": null,
           "source": "InfoMoney",
           "feed": "Google Notícias · carreira em TI",
+          "lang": "pt"
+        },
+        {
+          "title": "Concursos Tribunais: mais de 6 mil vagas para 2027",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qcXlBYlh3bzdFVUd4ZTRobjNMeG9LMXFnVTY0dEpFU2U0MjUxdjQyaU82Y1VfLXJiTmdpVE1RWkNTRWlUMEJLQWF2M0lfNFRaX0tNZVE3WXg0Qk82QmtZZUJ6cnZmaUJvaG0xYdIBckFVX3lxTE95SS1BQ2JhdXRuUGVGamlSTzdXUFQtUzdwaDJrZjVvUUtvcUk0SjZHcklKVkk2YWpkR3Q1MjJZTlJmMlMyRFFJSW9aeHd5YTk3c2NhS1h5WmhfcktMY00xY2FoMENwZk1JSTFrMGFXS012dw?oc=5",
+          "summary": "",
+          "published": "2026-12-19T09:30:00+00:00",
+          "image": null,
+          "source": "Estratégia Concursos",
+          "feed": "Google Notícias · vagas tech",
+          "lang": "pt"
+        },
+        {
+          "title": "Concursos Nordeste: oportunidades ATUALIZADAS para a região",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CSFdxUWdERndVa0E3aE81MEE0WG5RMDM1TWtUVXpkNkYydVYwWW1fZXA3Tzk3LUZkQXFoMkcxaUNlSmNWMHhJYTVPdldwVW91NS1MR1RMODBMdEUwR2xKVWZzZmU3bGRucXRJ0gFwQVVfeXFMTUJ6UGl0Mjh4NWZ3ZU9VYnZpbDZUMTJfN0p3a0dPNlpSU3JiTzVvTlk0WlUzMWdjRG9VdTNFVUhQV0phYTFyMGl1S0dtNUVIU2hHTHFxemhvV3A1MGR6ZnBIdjUyRUlIYzhiT3pfMmVmXw?oc=5",
+          "summary": "",
+          "published": "2026-12-19T09:23:00+00:00",
+          "image": null,
+          "source": "Estratégia Concursos",
+          "feed": "Google Notícias · vagas tech",
           "lang": "pt"
         },
         {
@@ -581,36 +611,6 @@
           "source": "Você RH",
           "feed": "Google Notícias · carreira em TI",
           "lang": "pt"
-        },
-        {
-          "title": "Natal 2026: veja ideias de presentes de tecnologia por faixa etária",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMmFqaURqYmsxS19VOG96SmplMEU1V2M4VlVUX1hUNzZLaEtidDJpYlp2VUY3T1RSMmdmYkhFLUExRGZndlpIYXNwbFpDZk96VTlxNkxlRUU5TVYyZEFmSENHcnI0LVU3Y3EzdGJ5YmgtOG05R21wZFc5UVFNOHFWb3V6TWc?oc=5",
-          "summary": "",
-          "published": "2026-12-18T13:39:11+00:00",
-          "image": null,
-          "source": "Quero Bolsa",
-          "feed": "Google Notícias · carreira em TI",
-          "lang": "pt"
-        },
-        {
-          "title": "Concursos TRT 2027: confira os editais abertos e previstos [ATUALIZADO]",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWYXR4NDZEZnRxNHlpT2I2TGwwbzdkdjREWWNyUFE3WFpZMmZZMzYtVVpOSzhGdFdxUTNkZXF4RzJIYk04ZUtXS1NIMmJ0RFJ0MVBlUFlDZTVPU3Z0cVc4R21vem_SAWpBVV95cUxNRUltQjBWb01vb0k3VnoyNFZVX2t2a2YwSWMyUmlWeTg5T0pNTTVISnFselBJVVlydk5xVzRNV3Rzb0VVY0lfaXdlbktnRS0wdGRJMjV1NmFERnZMalZ3elpGeHJ3Wkg4NF9n?oc=5",
-          "summary": "",
-          "published": "2026-12-18T11:09:00+00:00",
-          "image": null,
-          "source": "Estratégia Concursos",
-          "feed": "Google Notícias · vagas tech",
-          "lang": "pt"
-        },
-        {
-          "title": "Casa do Trabalhador encerra semana com diversas vagas em Aquidauana e região",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVFRlZ1UzVGlxOTVUVnItU1BkTlU4dl9jQTBtT1ppMDhqbFVRUXpHRm9WWjZLX0xVWlRFWWxzMkVtQUJEX0xmUzRiUmVVZzVmUXFWTEdyQzBBNGtuNlFRSVJHYzhXdVRpUVVMUkw0dWk5ekpMSnl5dWZiYy1vOE5FTzM3U3VlcVFNb0VfQzJsYllyamt4Y0loZXM5OEUxMzhSVm5uRk9Qc2ZsTHFDVExrRXp3OF9PcldjNUxyWW51WUN1MFlSY05lVncxSWZGMUk?oc=5",
-          "summary": "",
-          "published": "2026-12-18T10:50:00+00:00",
-          "image": null,
-          "source": "O Pantaneiro",
-          "feed": "Google Notícias · vagas tech",
-          "lang": "pt"
         }
       ]
     },
@@ -618,6 +618,26 @@
       "id": "ia",
       "label": "IA e Impactos",
       "items": [
+        {
+          "title": "Expansão da inteligência artificial exige marco legal no Brasil, diz Cueva",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLXM5NVVTb0VUaTdWV29zQ1RVemY5WjFtN2xuekNDYjJMM0JuMEFicUhzTGlGLWxuTTJIRjdvX25QRURIMlZEOGtMZjBaU2ptVWt1OTllN0lRNVRROFVvZTlidldJeTBwdWgtR01rWFBjbnAwU1Q5elBYTXNRNFQ2VnVmZFhhQXdqUkRXZXZRanNXT1ZXUXkxRHZpblg5UWFLbF8xOG5rNA?oc=5",
+          "summary": "",
+          "published": "2026-12-19T21:17:57+00:00",
+          "image": null,
+          "source": "Consultor Jurídico",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "EUA estudam transferir à inteligência artificial funções de controladores de tráfego aéreo",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORFhJM1gzUy1yOXhiQkhzRjEtc1pQa0lOMGcwWVVZNFd6aXVZcVBpNkNQS0plb29SamM0d2pTcVh2X3N2SzRWcnF4SVNLN3ZnUDNnaXo3NjQxbnpibFc0SWZScHNNZkE1VEFadkkwQjEzWXlaUnphUXM4RXpGenl4WEtxakNpR0VFTHI1ZWFSUnlxZ2x0WDV2ZmZWZ3dUZzQyLXdpVTJablBLYkRSUHlVZHZBT1FTUQ?oc=5",
+          "summary": "",
+          "published": "2026-12-19T19:14:57+00:00",
+          "image": null,
+          "source": "Exame",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
         {
           "title": "A IA está difícil demais de controlar? Mais um engenheiro do Google pede demissão por medo dos rumos da inteligência artificial",
           "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOY2ZZa1lVQzgzZlBfM2EyVy1rOUZQNUFxZ2RiU0x0YU9GNFFGZ2YxWXVSNG1TTDQyUnhNeHFCZEIweWJQRzNpcXJGZnRxb3NpbnpHa290cW9LX2Z2WmdzTXJTTkxGNnpGVXFGVEY3clVpRldhd3JKWmpSMDJ2dEVaREloVFJ4Yll0YVdvSVhVZVFnc3BJd0FncFAyQ1JyVVlIS0drd2g1a2g0QWtMU1FZT05LQXRjWEVqcTZlQVEyeU1fbE9qbS1zVzh3SkNiaEIxV3dmazVIb2hKRFhSREFmT1BVOTh3eENyamRhSl9ZRDNYbElzZlcyaWdmWnJTUEhpVmRSbA?oc=5",
@@ -649,6 +669,16 @@
           "lang": "pt"
         },
         {
+          "title": "Acervo da Biblioteca Nacional será base para desenvolvimento de inteligência artificial brasileira",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQX2FSaGliZmlxYVh3ZUdDbHhfeWxqa1pKYWtaQU8tdmxyTDN3R2FhUkd6SEtVT1doMEcxSWVnWThQMW9kVnNEUVcyNW1RZHN5Q3llTElEQlI5Um9meG9fTWswaUNUWklqQi1HSlZTSVVrelY2UHpLQ0hiMW43YXlIOE1tUWtvRWt4R1YweDRTaU1WSVRxRmpQbG1WZlhuOHotaDBxaGxKWFZVVFJZdHZrakt3NjFPQl9WSUdlSDRSYkNiVzhZdlUweFFEbU0zWWlHRk1SMUhKZUg1MW4xUldlSC1DMUI1M3lSQUE?oc=5",
+          "summary": "",
+          "published": "2026-12-19T17:33:58+00:00",
+          "image": null,
+          "source": "OpiniãoCE",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
           "title": "O Grande Debate: É o momento para Brasil discutir regulação da IA?",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc3U2Z2tYNl80MVhFT1I3b05FNHY1S3kwdXZMUDNpdzR6UlZNcjJDVC1LT0N3am5PU1dDYmNqZmUyZl82emJBU29PelozTk8wbGNTVUt6U1R3SV9iT3VkUGR2Xzl2ZFdYaDRWOE45cFQ5T2hGdllxTmc4aHlHSFB2Y3NXYjAxTlM2WndoMFYtQUxMOE5rYVgxdUlyU0RjMEx6anlsY3VR?oc=5",
           "summary": "",
@@ -659,22 +689,22 @@
           "lang": "pt"
         },
         {
-          "title": "Acervo da Biblioteca Nacional será base para desenvolvimento de inteligência artificial brasileira",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQX2FSaGliZmlxYVh3ZUdDbHhfeWxqa1pKYWtaQU8tdmxyTDN3R2FhUkd6SEtVT1doMEcxSWVnWThQMW9kVnNEUVcyNW1RZHN5Q3llTElEQlI5Um9meG9fTWswaUNUWklqQi1HSlZTSVVrelY2UHpLQ0hiMW43YXlIOE1tUWtvRWt4R1YweDRTaU1WSVRxRmpQbG1WZlhuOHotaDBxaGxKWFZVVFJZdHZrakt3NjFPQl9WSUdlSDRSYkNiVzhZdlUweFFEbU0zWWlHRk1SMUhKZUg1MW4xUldlSC1DMUI1M3lSQUE?oc=5",
-          "summary": "",
-          "published": "2026-12-19T17:30:31+00:00",
-          "image": null,
-          "source": "OpiniãoCE",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
           "title": "A inteligência artificial não pode ser uma barreira ao atendimento",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONW42dHJfeEZiYV9Qa2FaZmQxVS1oT1Z2WDU3WDVGM25XMDBrdnM1cFI1dU8tWnFDMW5oQVpQc2VEMGF2WGNGbk40YS04QmVKRjVDM3hGWmI0ME9yeE5IWWdhZzBiVXZuUGRJWkFZUXRoVWxuWlVHbUFTaE1fTXVvemNOaUhPekdBRG9ZVTdwZFlwVWdDZWltWEp2bTNHZHNmMWt0WGtQWjI?oc=5",
           "summary": "",
           "published": "2026-12-19T17:00:00+00:00",
           "image": null,
           "source": "Repórter MT",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "O que é a singularidade da IA e como saberemos se as máquinas se tornaram mais inteligentes que os humanos?",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Lek5DZ2FpaHBvSVltdjBmNEl3anliS1lLc3h2S3FyLWRtVDVrWS1QZzVTQklOSVpnd2I3aC1UZlpyemVlY09CVE5iVTJBaWtyOUdfcFpXejlqVURpNFg0X3p6ONIBaEFVX3lxTFBCZURuOE1PYWhadUp3QklXM1pQcmxheTBNN3Z5NGdybzZqbGxOOHpmVm83Vm85a01OY1paVkxLNFFnbjJWSVZCa1RSTWdoMWRkbVBtLTREUXVrcEh5emZVQzJ6Yk80Q1hT?oc=5",
+          "summary": "",
+          "published": "2026-12-19T16:57:17+00:00",
+          "image": null,
+          "source": "BBC",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -729,26 +759,6 @@
           "lang": "pt"
         },
         {
-          "title": "Inteligência Artificial exige responsabilidade",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNtUDRiVFB5Zkp2NGc2MVMwck4xTFVJTXRhcTZvYU9sczJESFdoT2lmVXZzVUc2dzdLQVA1R2RQQjNIa3NEeFZ6Qk1YOUhTemFJWnRsVVcwR0I0NWRVVm52bmxDT2h3T2hqRVJaNkFjZTRudGtYaXB6STVzdGFuTFg4cWxyd0FTSmFYeHpsN1NVcE5wd0lVU25PS3VTQUlVM24wN0NqLUVLZHpjNFlWZjRnS0o5blVidkE?oc=5",
-          "summary": "",
-          "published": "2026-12-19T12:21:10+00:00",
-          "image": null,
-          "source": "A Crítica",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Instituto Nacional de Inteligência Artificial começa a funcionar no Recife em janeiro de 2027",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaVhBRmFaZmdHTm1TVWh3N3FTSW1JbGxxOS1zQ3A5d2xBX3JLTWM4cE9PeTBvVERXanl3TlNCZ3U0eWhNeUpJeEx2alFiLVpqekN3cHFRMDRNekFvOE01YkowUmNickhNbDFRSDNFZ2l2MWp5WkNVVzRDZVJOcE96bVZVbXlydEVO?oc=5",
-          "summary": "",
-          "published": "2026-12-19T12:06:04+00:00",
-          "image": null,
-          "source": "Espaço do Povo",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
           "title": "FAA quer usar inteligência artificial para controlar tráfego aéreo nos EUA",
           "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbnZpUFU1bFM3b05NUHRZZTFPY29nM092MmlBU1lhYTFEY2JrYmh2ZjZYMEI4alhoQ3I1VjNlMjhrWlFWS1d0TDNabWRlUncyQno0Q1VvTWZKalJWUUVNaHZrLXl2MmRpZjU5OWJYWV9xN1N5VFRSM1UwaEYySnl5MEkwX2RYU0stNVc3TjM0cnFOdU9YWFdZM1c2YU5zczBROGhYNEk5ZDJ5clR6d19wODFWNmxWYTNidUdaOGpUWWtXYW4zcjNaQUFlMnZhc1hKdW9XMjRhNGYteEFVLU9WaHFRYw?oc=5",
           "summary": "",
@@ -777,36 +787,6 @@
           "source": "The Verge · AI",
           "feed": "The Verge · AI",
           "lang": "en"
-        },
-        {
-          "title": "Congress found a guy they’re madder at than Jensen Huang",
-          "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-          "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China…",
-          "published": "2026-12-17T21:56:23+00:00",
-          "image": null,
-          "source": "The Verge · AI",
-          "feed": "The Verge · AI",
-          "lang": "en"
-        },
-        {
-          "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-          "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-          "summary": "OpenAI canceled plans to unveil the gadget this year.",
-          "published": "2026-12-17T21:45:45+00:00",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
-          "source": "Ars Technica · AI",
-          "feed": "Ars Technica · AI",
-          "lang": "en"
-        },
-        {
-          "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-          "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-          "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-          "published": "2026-12-17T19:18:22+00:00",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
-          "source": "Ars Technica · AI",
-          "feed": "Ars Technica · AI",
-          "lang": "en"
         }
       ]
     },
@@ -814,6 +794,46 @@
       "id": "dados",
       "label": "Dados e Fontes",
       "items": [
+        {
+          "title": "Brasil passa a integrar Carta Internacional de Dados Abertos como 30º membro",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWRWQXl6a2QxNm9iWEdFa1RMOTJEWEVJbVhsTDZXNnVHOFhuMHh0YUUtMlFaNUVHdXNOUlVKZWVzdXpqVUhrWWVaTnBVTkRfZHYzSU42WXlaV25lMlFmX3FkNlJCZ25rX1VjT0I4MmxCRlNDSVIxeTZ1b1FmMWFjNGE4ZGQyTGRKSWtkb3llWEFZMkdCNXlTckN2cW90aDAtMzlFaGJlSTJRZw?oc=5",
+          "summary": "",
+          "published": "2026-12-19T21:24:55+00:00",
+          "image": null,
+          "source": "O Hoje",
+          "feed": "Google Notícias · ciência de dados",
+          "lang": "pt"
+        },
+        {
+          "title": "Brasil entra para a Carta Internacional de Dados Abertos e reforça compromisso com a transparência pública",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVVEyWnR3OVNncHNuM2pWZGN1RlN6WmR2Z2ZUblNZbmR2UmNWcG1aZjh3SnlqVGtMLU14TmttV2N4OTEyMURhRVpJNkVueUQ4eWZUR1hLMkdURjBleU9HSTBreGJtNWk2X3U3UHc4bDBzQ0UwOHJ2bVQyN3dxc2QtNHZsaEQyc2tLQnVIS3BycXczNll4eE8yYTRaR2JlU0Y5VV9uNm10VGd4a19SbmxvM3N0c3ZlSlg3bm41cjZHdzEwQVhWdkFUVWdEbkNMNjE0cEppNGhEUmRvNFI5NU5YY0V0dw?oc=5",
+          "summary": "",
+          "published": "2026-12-19T21:00:48+00:00",
+          "image": null,
+          "source": "Jornal Digital da Região Oeste",
+          "feed": "Google Notícias · ciência de dados",
+          "lang": "pt"
+        },
+        {
+          "title": "Brasil adere à Carta Internacional de Dados Abertos e amplia compromisso com transparência",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOazlUTjNDdmlOWGNjdGU4WTI0UWdHVnVzTlc1TUhWWWtFM2EyYzdwZnFsLWx1c3hkYXJhSnk4Yzc3STh0bm40REJ2czJxcDQ3VG0wenIwVXE0TVA4TGJqRktLR3l5c0VLdWxqeUpPaDd0TmlFZnVNTHZBcXI3N1FpWFJsakN6OW44SlZzQWlIbWtJVnZaRDdwM25Da2RMNUFWQko2ai04dzZJMGM5SlQtYVpTU1BJWUZRX05YS3gyREZaNXZJWHZRdEwwbmp2ejNjVmRsa3VqVkxmaFB0a1Y3aW9ON0luVkJpMnc?oc=5",
+          "summary": "",
+          "published": "2026-12-19T20:48:00+00:00",
+          "image": null,
+          "source": "A Tribuna",
+          "feed": "Google Notícias · ciência de dados",
+          "lang": "pt"
+        },
+        {
+          "title": "Brasil assume compromisso internacional para ampliar acesso a dados públicos",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ0RPMnBWNTM2M2F1VkFJUnV3UENtV1MxMW9fOVY5RDFvX0c5LWYwcm05bHdQRVpLOC1WLWdJMmtPV0NBNmFXQ1UxTFBPMWVNNkV5dVNWN3RxTmI3NHR3Ynh1cmw0UTlHRjRJcmVndllkT29QWGRyb3BOQ3JSQ2NzamIxLXRLbHVNUTlaU25qZw?oc=5",
+          "summary": "",
+          "published": "2026-12-19T18:45:00+00:00",
+          "image": null,
+          "source": "Região em Destake",
+          "feed": "Google Notícias · ciência de dados",
+          "lang": "pt"
+        },
         {
           "title": "Brasil adere à carta internacional para facilitar o acesso a dados públicos",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaVZHNWNmbm5SMGw3dkNzWm9UNjF5emktQ1BqY1o5MEk3cG91TGNDaE00T2hHYXpDdVdZMzhiUi1BNXp0UWl5NFUtdEFEYUVnSkRNX0wtVDRrQjdFUl9WVHZoTFJsTmRCWGZwelpIUUtRc1JsMHhCS1dyZHdhSGNLTkZLakJOcER6WHpsb0FteEhFZlp4VEVhdFlBOV9pZWNib2tpZmgtQnc?oc=5",
@@ -825,22 +845,22 @@
           "lang": "pt"
         },
         {
-          "title": "Brasil assume compromisso internacional para ampliar acesso a dados públicos",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ0RPMnBWNTM2M2F1VkFJUnV3UENtV1MxMW9fOVY5RDFvX0c5LWYwcm05bHdQRVpLOC1WLWdJMmtPV0NBNmFXQ1UxTFBPMWVNNkV5dVNWN3RxTmI3NHR3Ynh1cmw0UTlHRjRJcmVndllkT29QWGRyb3BOQ3JSQ2NzamIxLXRLbHVNUTlaU25qZw?oc=5",
-          "summary": "",
-          "published": "2026-12-19T18:20:30+00:00",
-          "image": null,
-          "source": "Região em Destake",
-          "feed": "Google Notícias · ciência de dados",
-          "lang": "pt"
-        },
-        {
           "title": "Brasil adere à Carta Internacional de Dados Abertos e se torna o 30º país a integrar a iniciativa",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT1ZnU2VGS3doYjM0S2NyQjFYQjVMTnRqNy15U3VmbExWYS1vR3pmd0lUZzhNTVhrNnUzV1hBREt5bUlyQ21sR05WM2xmM3lpZjNORHhxZFZVRThZUGxCMDJ5TXFCMEh4SWY2aEFZdDI3UG95VFNpa18wTHY3Q3hSVWd0dTRkQUZqT3RnQVMwVWstWnRRN01iTzVtb2Y5Q3l2MlB4YVRB?oc=5",
           "summary": "",
           "published": "2026-12-19T18:10:00+00:00",
           "image": null,
           "source": "A Crítica de Campo Grande",
+          "feed": "Google Notícias · ciência de dados",
+          "lang": "pt"
+        },
+        {
+          "title": "Carta Internacional de Dados Abertos",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBza2Z4RXBVYmYtekZXQUlHY05raFFXRkR3QllwWklzcWVrb3g0clhIZ2V4NVlwOC1iNWJaRkQxa3hTYUlkQTJfa1AzazNqcU9QbG4ta1A2NzlNQktKb1phc2pGU2ZPN2ZkaXdYM2h6YnNXd0w2Rzd4dmhLVmVCSkk?oc=5",
+          "summary": "",
+          "published": "2026-12-19T18:02:53+00:00",
+          "image": null,
+          "source": "Agência Brasil",
           "feed": "Google Notícias · ciência de dados",
           "lang": "pt"
         },
@@ -905,36 +925,6 @@
           "lang": "pt"
         },
         {
-          "title": "Brasil adere à Carta Internacional de Dados Abertos e reforça transparência pública",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYldSUU01X0tROGZFdGhuYy1UeksxUERTV3daTU03Sm9Gd2g5dGoxUlVLblQ1Y3FqZTl2WXhYY0Z2Qm5UajlnTFRnMzZqNmhxSEtsMVRNdDF0Ui1Sbk9IdzVCN0w2X1YtMEV4SVRuV0U3M1ZhQkVTUjBfM0ZjbHBnU1Bndi14YzB5Y210M2UtQ2MzbkVGZ1ZYUWQ4bVVfcm1pUFR5U2hfWXZpS1kzLWJkTUV4RTE3V2VT?oc=5",
-          "summary": "",
-          "published": "2026-12-18T21:09:58+00:00",
-          "image": null,
-          "source": "Brasil 247",
-          "feed": "Google Notícias · ciência de dados",
-          "lang": "pt"
-        },
-        {
-          "title": "Notícias",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9JT2lWc0gtWmJRWEp2SFZHMEZWc3czdjNqeUs0RXprRGhNWkV5ZUlvUTdBVXdvdWE1cENUV2pONFI2d01TQ194cXJHYjNxQ1MzbG1qR2dxSmVhdHdXclN2ZlN3UDNZelBYeGhIc2R6blpvUlVqSVl1UkQ3aHdEVjNtM21aek9GOXhQdThhLUdFLTlWMXNCZF9ITVRTU05UeXA2NG1fU2laZVg0LUV0eg?oc=5",
-          "summary": "",
-          "published": "2026-12-18T21:08:21+00:00",
-          "image": null,
-          "source": "Secretaria da Educação do Estado de SP",
-          "feed": "Google Notícias · ciência de dados",
-          "lang": "pt"
-        },
-        {
-          "title": "Municípios mineiros recebem diretrizes para garantir recursos e alinhar orçamento da educação em 2027",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOczRsaTg1eDYzY05TQjFhYy1TVWEyRHh4VEVXY1E3am5oM2pjT2k5cE5lN1hPTFA2ZUhmZ25Ob0hWcUVPTmoxdnI5ZHBLUTY2bjg4SG9Oampfc1ZKUlQ3b2p4c2EzTEVaR1d6ZzJXU3UyQTdVcWFiQVVsbHVNbjlZNjVzMmx4WjdCMEw1eU0ybHlrQ1RHU1JsNm5oTkhUZEdGQW1CdWxKaFpWZHpjMGlBc1c3TE1ES1FwbGxwNTVqQm5CNGhqc0pfX1luWG1mandBY2NrdDBIUmlxa1lBU1VlSHBhX2NWUQ?oc=5",
-          "summary": "",
-          "published": "2026-12-18T20:38:30+00:00",
-          "image": null,
-          "source": "Tribunal de Contas do Estado de Minas Gerais",
-          "feed": "Google Notícias · ciência de dados",
-          "lang": "pt"
-        },
-        {
           "title": "Reunião do Conselho de Transparência debate Dados Abertos e cronograma de 2027 – Controladoria",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFZmUUlYVjY4R1drQ1VtNzhjRVh0THQ1aVplUVRPVkZGX1VnOXlsTS1FWm5EcUxIQVRqTFpJUml5aDlzbW45UE5oMXJFbUkyT2xtRTBRTjd2dGw1N2Z1WVlXT0hhcGRyb19uUUNaWnc0Rm5ycEozb1BGTmsyV000MWtLX2xjTlQ4Nno2aUtrU0xxRldLN3BlY29VOFg0ZVFnQW5RU3lfelJvR08za2h4X2tBSm4?oc=5",
           "summary": "",
@@ -953,16 +943,6 @@
           "source": "KDnuggets",
           "feed": "KDnuggets",
           "lang": "en"
-        },
-        {
-          "title": "Brasil adere à Carta Internacional de Dados Abertos — Controladoria-Geral da União",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONFg5MUJ5V0QwSi1fYlFrZm1Qc1JSa25VbDBiZzRmSDU4QkpCWk1ONTRKWVgwbEZhWFVvNTNiUy1rSGhnd1F4OUZDcWtTZmlaMnc4OUtiUEpvdDcwc1RlT085cUhyaWdFbmpKN2tzNVlMamtzNEZyLUVicE1WUzc5QkFNRmRxbkRrZFVrUmV2bUs2V0FlUUY5SGR4ei14QnlMNmtBTW85Q3hrZw?oc=5",
-          "summary": "",
-          "published": "2026-12-18T14:15:59+00:00",
-          "image": null,
-          "source": "Governo Federal",
-          "feed": "Google Notícias · ciência de dados",
-          "lang": "pt"
         },
         {
           "title": "Protecting Your AI Crown Jewels: 3 Defense Principles",
@@ -1078,7 +1058,7 @@
       "url": "https://news.google.com/rss/search?q=(vagas+OR+mercado+de+trabalho)+(TI+OR+desenvolvedores)+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "lang": "pt",
       "ok": true,
-      "items": 13,
+      "items": 14,
       "error": null
     },
     {
@@ -1105,7 +1085,7 @@
       "url": "https://news.google.com/rss/search?q=%22intelig%C3%AAncia+artificial%22+when:1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "lang": "pt",
       "ok": true,
-      "items": 14,
+      "items": 15,
       "error": null
     },
     {
@@ -1123,7 +1103,7 @@
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "lang": "en",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "error": null
     },
     {
@@ -1132,7 +1112,7 @@
       "url": "https://arstechnica.com/ai/feed/",
       "lang": "en",
       "ok": true,
-      "items": 2,
+      "items": 0,
       "error": null
     },
     {
