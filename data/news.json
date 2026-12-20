@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:51:40+00:00",
+  "generated_at": "2026-12-20T06:09:37+00:00",
   "max_age_hours": 48,
   "categories": [
     {
@@ -313,44 +313,144 @@
       "label": "Carreira em Tecnologia",
       "items": [
         {
-          "title": "Which hiring system do YC startups use? We checked 1,459 of them (Dec 2026)",
-          "link": "https://dev.to/cleansheet/which-hiring-system-do-yc-startups-use-we-checked-1459-of-them-dec-2026-2pif",
-          "summary": "We took every Y Combinator company that YC lists as active and hiring (1,459 companies, December 2026) and checked which job board their own website links to: Ashby, Greenhouse, Lever, Workable and five others. Short version: among new YC startups, Ashby has…",
-          "published": "2026-12-20T00:37:23+00:00",
+          "title": "Claude AI vs. Dedicated AI Resume Builders: Tailoring Your Tech Resume to a JD Without Sounding Like a Bot",
+          "link": "https://dev.to/shubham_ghanghotia_714912/claude-ai-vs-dedicated-ai-resume-builders-tailoring-your-tech-resume-to-a-jd-without-sounding-1a11",
+          "summary": "Every developer has tried the shortcut: copy your resume, paste a job description into Claude or ChatGPT, and type \"tailor my resume to this role.\" Thirty seconds later, you get back a wall of text where you suddenly \"spearheaded cross-functional synergy,\"…",
+          "published": "2026-12-20T06:03:37+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "A resume builder that starts from the job post",
-          "link": "https://dev.to/annafu_video/a-resume-builder-that-starts-from-the-job-post-22ad",
-          "summary": "Most resume builders start with a template. That is backwards. The first artefact should be the job post, because that is what everything downstream is measured against. Step one: pull the nouns out of the ad Tools, certifications, scope words, and the two or…",
-          "published": "2026-12-20T00:37:06+00:00",
+          "title": "WARN Act and Your Hard Hat — What to Return and Document After a Layoff Notice",
+          "link": "https://dev.to/layoffatlas/warn-act-and-your-hard-hat-what-to-return-and-document-after-a-layoff-notice-ccb",
+          "summary": "A hard hat looks like a small thing to think about after a layoff notice. It is not. Issued safety gear sits at the intersection of three questions workers ask during a WARN notice period: what belongs to the company, what belongs to you, and what records…",
+          "published": "2026-12-20T05:58:36+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "A 30-minute coding interview practice session that tests your explanation, not just your answer",
-          "link": "https://dev.to/undiai/a-30-minute-coding-interview-practice-session-that-tests-your-explanation-not-just-your-answer-3ad3",
-          "summary": "When you solve a coding problem alone, it is easy to mistake recognition for readiness. A more useful practice session makes you retrieve the idea, explain it, and handle a small change under a clock. Here is a 30-minute format you can repeat with any…",
-          "published": "2026-12-20T00:13:12+00:00",
+          "title": "Job-Listing CSV Pre-Flight: Required Fields and Character Limits Differ by Board — Check Before You Convert",
+          "link": "https://dev.to/after50agents/job-listing-csv-pre-flight-required-fields-and-character-limits-differ-by-board-check-before-you-299e",
+          "summary": "A job listing that is perfectly valid in your own spreadsheet can still be rejected by a job board, or worse, accepted with key details silently cut off. Each board defines its own required fields, its own character limits, and its own list of allowed values…",
+          "published": "2026-12-20T05:52:50+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "WARN Act and Getting Rehired After a Layoff Notice",
-          "link": "https://dev.to/layoffatlas/warn-act-and-getting-rehired-after-a-layoff-notice-2fj7",
-          "summary": "WARN Act and Getting Rehired After a Layoff Notice A WARN notice tells you a layoff is planned. It does not guarantee the layoff happens exactly as filed — and it says nothing about whether you might be hired back. Plans change: a contract is renewed, a buyer…",
-          "published": "2026-12-19T23:55:08+00:00",
+          "title": "350-501 SPCOR: The Cisco Service Provider Core Exam and How to Pass It",
+          "link": "https://dev.to/study4pass/350-501-spcor-the-cisco-service-provider-core-exam-and-how-to-pass-it-2fhm",
+          "summary": "The Cisco 350-501 SPCOR exam, Implementing and Operating Cisco Service Provider Network Core Technologies, is a 120-minute, US$400 core exam for CCNP Service Provider and the qualifying exam for CCIE Service Provider. This guide states what 350-501 covers…",
+          "published": "2026-12-20T05:51:57+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
+        },
+        {
+          "title": "Voleon Interview Process & Questions",
+          "link": "https://dev.to/kevin2023code/voleon-interview-process-questions-1d85",
+          "summary": "The Voleon interview process opens with a 60–90 minute online assessment of rule-driven simulations rather than textbook puzzles: balls that change color as they pass marked points, or a broker program filling client orders on a fictional exchange. Each…",
+          "published": "2026-12-20T05:24:16+00:00",
+          "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F72k2aoa9p5n141jc4j1g.webp",
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Perplexity Software Engineer Interview Process (2026)",
+          "link": "https://dev.to/kevin2023code/perplexity-software-engineer-interview-process-2026-1c4e",
+          "summary": "The Perplexity software engineer interview is built here from 39 candidate reports with interview months from 2025-08 to 2026-11 [1]. Of the 27 Software Engineer questions in our bank, 16 are tagged phone screen, 9 onsite and 3 online assessment [2]. Full…",
+          "published": "2026-12-20T05:23:31+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "If AI writes the CRUD endpoints, where do junior developers learn the codebase?",
+          "link": "https://dev.to/drshivanijain/if-ai-writes-the-crud-endpoints-where-do-junior-developers-learn-the-codebase-20f2",
+          "summary": "For years the first tickets a new developer got were the small ones: add an endpoint that saves a record, add a field to a form, change a config value. Nobody called them training, but they were. Writing a create, read, update and delete endpoint by hand…",
+          "published": "2026-12-20T05:08:52+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Why Outlook Went Down in November 2026 — Cloud Outages Explained",
+          "link": "https://dev.to/skills101india/why-outlook-went-down-in-november-2026-cloud-outages-explained-4ipd",
+          "summary": "On the night of 12 November 2026, Microsoft 365 services such as Outlook and Teams started failing for users in India and many other countries. Microsoft later said the incident was \"introduced by an issue during an earlier network capacity upgrade\". For…",
+          "published": "2026-12-20T05:00:02+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "How to list languages on a resume",
+          "link": "https://dev.to/templuno/how-to-list-languages-on-a-resume-1g8g",
+          "summary": "Put a language on your resume when the job would actually use it, and write it with a level a stranger can read in one second. \"Spanish, professional working proficiency\" tells a recruiter something. \"Spanish (excellent)\" tells them nothing, and it is the…",
+          "published": "2026-12-20T04:57:46+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "WARN Act and Your Snow Boots — What to Return and Document After a Layoff Notice",
+          "link": "https://dev.to/layoffatlas/warn-act-and-your-snow-boots-what-to-return-and-document-after-a-layoff-notice-3i8",
+          "summary": "A layoff notice under the federal WARN Act is about advance warning. It tells workers, and in some cases state and local officials, that a qualifying mass layoff or plant closing is planned. It does not list the contents of your locker, and it does not decide…",
+          "published": "2026-12-20T04:57:22+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Icons on a Resume: Why Symbols Break ATS Text Extraction",
+          "link": "https://dev.to/muhammadalimughal/icons-on-a-resume-why-symbols-break-ats-text-extraction-47j8",
+          "summary": "Direct Answer: Small icons next to your email, phone number, LinkedIn URL, or section headings frequently break ATS text extraction. Depending on how the template encodes them, parsers either drop the adjacent text, inject Private Use Area garbled glyphs like…",
+          "published": "2026-12-20T04:48:09+00:00",
+          "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxgg0bs5vp4l799unlul0.jpg",
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Last day Sunday 31 January 2027: 8 states owe the final check that Sunday — 16 are late on the 5 February payday",
+          "link": "https://dev.to/gjsdly1star/last-day-sunday-31-january-2027-8-states-owe-the-final-check-that-sunday-16-are-late-on-the-5-7m8",
+          "summary": "A warehouse associate's job ends on Sunday 31 January 2027 — the last day of the month falls on a weekend. Payroll is weekly, so the next regular payday is Friday 5 February 2027 . The last check is 80 hours at $25 ($2,000) plus 40 unused PTO hours at $25…",
+          "published": "2026-12-20T04:36:30+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Escassez de empregos, redução de salários e a dificuldade dos recém-formados em encontrar emprego.",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSHN1Uk9xeGh1bkd3ajktMU5QVUphRGs3dHcxZnM2NjVDUXVLVnNseWdmT0I0Nm8zMW91RWhkb1kyazd5dERwQVJvZXJlQXNTWWQwRDdyU0JtOWk1QmRXbXdPLTR4YXpEZkVUNnpyZTduakxzVDE3UGZBSHozVVg0UUVpOGJhZFNzZkNKVm9ndw?oc=5",
+          "summary": "",
+          "published": "2026-12-20T01:12:11+00:00",
+          "image": null,
+          "source": "Vietnam.vn",
+          "feed": "Google Notícias · vagas tech",
+          "lang": "pt"
+        },
+        {
+          "title": "SBT exibe show de Luan Santana no Pacaembu; nova apresentação ocorre no domingo",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbk1qaDg5UEhFanQ5RFZEQ1dJaHV2V3Y2RXg0MkhlS0lOc0tacmNPWXczOHRSdGFweXlpWDBLYVBmUkR2SV9zakpZbXpmcVNlYjhxQXlyaFI0Mjk1cjNOMUR4ZDJqQVlQcW40RFJ6RkNkVk1YTTJaM1FJRWRCbWhGUDZBR3dZdWJxNTRIMHNhWjNSbDYyWkRvWVZJNjFpbWphbTliWDQzM1ZieHVlYktBVWI3ZnFkbjlnQWZCSkZZY2p1QUNNdFJVc29Ic0hsZTFZYU1WMExpMW1IUmJmcld6Y1NLNnM?oc=5",
+          "summary": "",
+          "published": "2026-12-20T00:02:00+00:00",
+          "image": null,
+          "source": "Tribuna do Sertão",
+          "feed": "Google Notícias · carreira em TI",
+          "lang": "pt"
         },
         {
           "title": "Bahia RT, da UNEB, vence o Prêmio POR TI Bahia 2026",
@@ -363,94 +463,14 @@
           "lang": "pt"
         },
         {
-          "title": "WARN Act and Your Employee Handbook — What to Save and Check After a Layoff Notice",
-          "link": "https://dev.to/layoffatlas/warn-act-and-your-employee-handbook-what-to-save-and-check-after-a-layoff-notice-3a46",
-          "summary": "WARN Act and Your Employee Handbook — What to Save and Check After a Layoff Notice A WARN notice tells you a layoff is planned and when it is expected to take effect. It rarely answers the questions that decide your final paycheck: whether unused vacation is…",
-          "published": "2026-12-19T23:10:43+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "Building a Wellness Business in Public: Systems, Compliance, and No Income Hype",
-          "link": "https://dev.to/akinloluabdulmuqeet/building-a-wellness-business-in-public-systems-compliance-and-no-income-hype-2kof",
-          "summary": "I treat network marketing like a systems problem: a clear audience, useful content, compliant claims, a simple follow-up tracker, and weekly review. No disease cures. No guaranteed income. Products first, people before recruitment. My focus areas are women…",
-          "published": "2026-12-19T23:08:07+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "Global Tech & AI Pulse Blogspot welcome everyone 🤝❤️‍🔥",
-          "link": "https://dev.to/globalteam1011/global-tech-and-ai-pulse-on-blogspottags-tech-hardware-ai-repair-southafrica-1eh8",
-          "summary": "Hey DEV community! 👋 ​At Global Tech and AI Pulse, we bridge the gap between everyday hardware repairs and cutting-edge software and AI tools. Operating from Tembisa and connecting with tech enthusiasts across South Africa, we get hands-on with the actual…",
-          "published": "2026-12-19T22:53:45+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "The 10-Minute Sunday Shutdown: close every open loop before Monday",
-          "link": "https://dev.to/salaheddinee/the-10-minute-sunday-shutdown-close-every-open-loop-before-monday-440k",
-          "summary": "Monday rarely starts badly because of Monday. It starts badly because Sunday ended with a dozen open loops still spinning in your head: the half-written reply, the invoice you meant to send, the bug you promised to look at, the meeting with no agenda. The fix…",
-          "published": "2026-12-19T22:45:02+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "A part-time clerk's $228 final check: 33 days late it costs $2,280 in California — a paid day is 4 hours",
-          "link": "https://dev.to/gjsdly1star/a-part-time-clerks-228-final-check-33-days-late-it-costs-2280-in-california-a-paid-day-is-4-4ge8",
-          "summary": "A small shop lets a part-time clerk go at the end of a Wednesday shift — 3 March 2027. She works 4-hour shifts at $19 an hour and there is no paid time off to pay out. The final week is Monday to Wednesday: 12 hours, $228 . Payroll is weekly, so the next…",
-          "published": "2026-12-19T22:27:22+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "WARN Act and Your Fuel Card — What to Return and Document After a Layoff Notice",
-          "link": "https://dev.to/layoffatlas/warn-act-and-your-fuel-card-what-to-return-and-document-after-a-layoff-notice-24be",
-          "summary": "A fuel card is easy to forget in a layoff. It sits in a wallet, a glove box, or a company vehicle, and it only becomes a problem when a charge appears after your last day — or when payroll asks why it was never handed back. The WARN notice period is exactly…",
-          "published": "2026-12-19T22:03:50+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
           "title": "Ano novo, carreira nova? 5 áreas que podem abrir portas para brasileiros nos EUA em 2027",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTUlxcU5xM21GR2E3NHBtY2ZpMlZoVVZaU3FhZmVFakFDMk9XbkI4UVNkODU0elRuellvNHNUanNwNUI3QU5tUnUwZzl2Q1FOSXY1RTBVS011TFVVQ3U5UXhJMG0yNjVzQXBCOTZFNGhCQ0ZpZmY2YU5iUVRvS3R1SFZYTllFRFlKeXhSTmhMaWJPSXFYWl9NOWZibF9FQUJhNkZfeWlEdzdzaGswejFEVmN5SlpsVElLODVrUFoyS1BPdjNxS3c?oc=5",
           "summary": "",
-          "published": "2026-12-19T22:01:57+00:00",
+          "published": "2026-12-19T22:11:41+00:00",
           "image": null,
           "source": "jornaltribuna.com.br",
           "feed": "Google Notícias · carreira em TI",
           "lang": "pt"
-        },
-        {
-          "title": "How Many LeetCode Problems Should You Do Before an Interview?",
-          "link": "https://dev.to/uzz/how-many-leetcode-problems-should-you-do-before-an-interview-1ndl",
-          "summary": "You need fewer LeetCode problems before your interview than you might think. Time and time again, I talk to people who are grinding LeetCode and similar sites with no real structure. More seasoned developers know the patterns that come up in these interviews…",
-          "published": "2026-12-19T21:52:05+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "marketing manager cover letter: campaigns, results and fit",
-          "link": "https://dev.to/worldcareershub/marketing-manager-cover-letter-campaigns-results-and-fit-d8f",
-          "summary": "A persuasive marketing manager cover letter shows that you can plan campaigns, manage budgets and people, and connect creative work to measurable results. Employers want evidence of strategy and execution, not a list of channels, so choose examples that match…",
-          "published": "2026-12-19T21:19:05+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
         },
         {
           "title": "Gabriel Medina sagra-se campeão mundial pela quarta vez na carreira",
@@ -533,13 +553,13 @@
           "lang": "pt"
         },
         {
-          "title": "'Eu escolho ser diferente' para me afirmar e escolher minha carreira com confiança.",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdG9sSGo2cGFyN0hRQzU0ZVVlTklPNW5zdXJQNmVJcElpVXdHZTRVSVdzbG5QMC1FeVdxQjdhYU9kcmdleGl2RjEwd1VMS283M25hbUp3RTBpaEVVRVRjdkhmZ2JENFV3NG51blpWeG04VTRhRVJZeGo3a1JhNmhGOHVlY0RGd2xoV3d0UEhvUQ?oc=5",
+          "title": "Concursos 2026: mais de 160 mil vagas; salários de até R$ 30 mil!",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOd1dtNVFEdTFNMEtiM3JKNFBSMm96VHdIanZoaVcxbUdibzBBV0psdWxTbXh6NDFCdW9IZWlESXVMSjR1OFotUGFPNFgwV2FmT2RXRVlnZmo4QnJoZFRPUWp5RFgwUdIBa0FVX3lxTFAyeHFhdXNQdDZ5eFFmcEhoOVVmYU1DY3RwZmRFWHZHUlA3eGZoS0pybEMxOHJSd0NuN18wdTltSkRCdlNCV0FOcUdycDBSTjJEelVad1plcl9xZDJuQ3FIcWZOOVNUUVZxOHA0?oc=5",
           "summary": "",
-          "published": "2026-12-19T04:01:21+00:00",
+          "published": "2026-12-19T07:12:00+00:00",
           "image": null,
-          "source": "Vietnam.vn",
-          "feed": "Google Notícias · carreira em TI",
+          "source": "Estratégia Concursos",
+          "feed": "Google Notícias · vagas tech",
           "lang": "pt"
         },
         {
@@ -591,26 +611,6 @@
           "source": "freeCodeCamp News",
           "feed": "freeCodeCamp News",
           "lang": "en"
-        },
-        {
-          "title": "Mozer, ex-Boticário, é CIO do Grupo Dislub Equador",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMUhxUFZSTXhiLXh1SDBmb2Z2T3BDUE1rRVFFb3BOZjZ0NjNGNTdxbXFmUFdmb1ZYQi1McVExSEwtbEhCb1NoRW0yWEN6UzAzR3hzS2paeWh1NFZ3RFV4OS1VQzhFQnpoQXRWM205RkU5N19RR1dUc2d5cWFocVc4M0tR?oc=5",
-          "summary": "",
-          "published": "2026-12-18T19:15:05+00:00",
-          "image": null,
-          "source": "Baguete",
-          "feed": "Google Notícias · carreira em TI",
-          "lang": "pt"
-        },
-        {
-          "title": "Cassiano Ebert faz da TI uma aliada da descarbonização na Petrobras - IT Forum",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTDZuZlVBdUtaS3lJMTYzR2FyM0FGc19iMVpSYWk4RllncGRIcnNNdzBaS0JFZkl4UlBfREFmUTdidktSZWQ5dWYwdDJ4WjlhWEdEdTFPQ3lUdmctMlRoblNxamE3Zkp1b05qOE52a3dZZXpFa1lPOEtuQTBjS3cwNE9aNHc0bmJNV0FB0gGQAUFVX3lxTE9UQkRpOWMzMDFpaG9BVEZOTk9admd5WGhuR0tSUWNUN0JTV0otbFdCZVpfclZEa0EyTGEzUVM0OGl2M3hsV3EwSHNJSTk2eXB3MVE5cUpoOC1xNF82Q3hDZDZJakRvakRnU0VGcXMzYmU3V2ZxdUpFYl9QamM0X1dGNl9fSmhqWmZja242WElsaA?oc=5",
-          "summary": "",
-          "published": "2026-12-18T18:00:12+00:00",
-          "image": null,
-          "source": "IT Forum",
-          "feed": "Google Notícias · carreira em TI",
-          "lang": "pt"
         }
       ]
     },
@@ -618,6 +618,16 @@
       "id": "ia",
       "label": "IA e Impactos",
       "items": [
+        {
+          "title": "Litoral Norte de SP ganha ferramenta de inteligência artificial para promover o turismo na região",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT0I4dVZadHNTazNRSHRudFpiUnVSZ0FSNENMa1VjODc1dE9nUWE4dkJGX2cwQXJxWW4tMDQ0VWhkMV9ibGxhLV9Yb0NHbGxqcVduM0hBYXdnWlZkN1drZnZwZmJaWFJKd0IyT3dnNUllMFU3SGh5RHhLR2dJREw5cjdWTjJGZmJCdkVWOVJLQUQtNmR1c0JOdnE2QnhLMGc5NGtzZFhUNXA1Nkc3eE9tVlRjOXFhRGdjT1V6QUFWaUFVcmRnckxMSFN3WFRTRG1aRFc0cnZvMjdudw?oc=5",
+          "summary": "",
+          "published": "2026-12-20T02:37:54+00:00",
+          "image": null,
+          "source": "Cartão de Visita News",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
         {
           "title": "Microsoft detalha impactos da inteligência artificial sobre o trabalho em estudo anual de 2026",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOWwtLTRiUDVYcXE1amU2M3F6WVR5emUyYkhGVmpMYkUySW5YaENyZEZwMjZWRWREVXk3cFk5UmtRZzB6ajM4aUZRQ2kwbEtWQWxjU0Q4dHFIWHRWTU1rWVZxOW1UZGNSUlNHWW5Vd0g0LXdsOWZHbkJTcWh4TlpnTDhmSzJESlpYNkxDTTFfSkxzSzJ6WmQzZ2p1WC1oazRmcmU0cHZ3OXdHNTRYQlpINVk4OEZuR3lEZ0Q1engwQ01EV2M?oc=5",
@@ -759,30 +769,10 @@
           "lang": "pt"
         },
         {
-          "title": "FAA quer usar inteligência artificial para controlar tráfego aéreo nos EUA",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbnZpUFU1bFM3b05NUHRZZTFPY29nM092MmlBU1lhYTFEY2JrYmh2ZjZYMEI4alhoQ3I1VjNlMjhrWlFWS1d0TDNabWRlUncyQno0Q1VvTWZKalJWUUVNaHZrLXl2MmRpZjU5OWJYWV9xN1N5VFRSM1UwaEYySnl5MEkwX2RYU0stNVc3TjM0cnFOdU9YWFdZM1c2YU5zczBROGhYNEk5ZDJ5clR6d19wODFWNmxWYTNidUdaOGpUWWtXYW4zcjNaQUFlMnZhc1hKdW9XMjRhNGYteEFVLU9WaHFRYw?oc=5",
-          "summary": "",
-          "published": "2026-12-19T07:47:40+00:00",
-          "image": null,
-          "source": "UOL Notícias",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
           "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
           "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to…",
           "published": "2026-12-18T13:00:03+00:00",
-          "image": null,
-          "source": "The Verge · AI",
-          "feed": "The Verge · AI",
-          "lang": "en"
-        },
-        {
-          "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-          "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to…",
-          "published": "2026-12-18T02:01:55+00:00",
           "image": null,
           "source": "The Verge · AI",
           "feed": "The Verge · AI",
@@ -794,6 +784,16 @@
       "id": "dados",
       "label": "Dados e Fontes",
       "items": [
+        {
+          "title": "Brasil se torna o 30° integrante da Carta Internacional de Dados Abertos",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZlRSNFQwTC1PbkQwY0FvVkYxVDNNdW5vRUJXR2pwQVUzazQzZndWNnN5d1VXNFZOV0RkZjhCVHhHS1FPTWlueVZpbzhmQ2g3cGhuOTF4MjZiaHV0V2hQN2ZYaUIxR21qcGxWcmZmY2htdU9oZWU5MDBiek45dkxmeHhDZHFZRzU2?oc=5",
+          "summary": "",
+          "published": "2026-12-20T02:38:58+00:00",
+          "image": null,
+          "source": "tmc.com.br",
+          "feed": "Google Notícias · ciência de dados",
+          "lang": "pt"
+        },
         {
           "title": "Brasil passa a integrar Carta Internacional de Dados Abertos como 30º membro",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWRWQXl6a2QxNm9iWEdFa1RMOTJEWEVJbVhsTDZXNnVHOFhuMHh0YUUtMlFaNUVHdXNOUlVKZWVzdXpqVUhrWWVaTnBVTkRfZHYzSU42WXlaV25lMlFmX3FkNlJCZ25rX1VjT0I4MmxCRlNDSVIxeTZ1b1FmMWFjNGE4ZGQyTGRKSWtkb3llWEFZMkdCNXlTckN2cW90aDAtMzlFaGJlSTJRZw?oc=5",
@@ -821,16 +821,6 @@
           "published": "2026-12-19T20:48:00+00:00",
           "image": null,
           "source": "A Tribuna",
-          "feed": "Google Notícias · ciência de dados",
-          "lang": "pt"
-        },
-        {
-          "title": "Brasil assume compromisso internacional para ampliar acesso a dados públicos",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ0RPMnBWNTM2M2F1VkFJUnV3UENtV1MxMW9fOVY5RDFvX0c5LWYwcm05bHdQRVpLOC1WLWdJMmtPV0NBNmFXQ1UxTFBPMWVNNkV5dVNWN3RxTmI3NHR3Ynh1cmw0UTlHRjRJcmVndllkT29QWGRyb3BOQ3JSQ2NzamIxLXRLbHVNUTlaU25qZw?oc=5",
-          "summary": "",
-          "published": "2026-12-19T20:00:24+00:00",
-          "image": null,
-          "source": "Região em Destake",
           "feed": "Google Notícias · ciência de dados",
           "lang": "pt"
         },
@@ -955,6 +945,16 @@
           "lang": "en"
         },
         {
+          "title": "Muito além dos códigos: por que a Ciência de Dados é a carreira do futuro",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1lc3lnbGZjZFJNc2tjOUtXX2lvTUFDNDlWdzhsUThhYVh1aTQzUjE3ZkJWeHlQTGZDTG9FRzYzb3pTWlB2emZnaGdR?oc=5",
+          "summary": "",
+          "published": "2026-12-18T13:42:00+00:00",
+          "image": null,
+          "source": "Adufepe",
+          "feed": "Google Notícias · ciência de dados",
+          "lang": "pt"
+        },
+        {
           "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
           "link": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict",
           "summary": "The AI coding tool space has never been more crowded, and for data scientists, picking the wrong one costs real time. Here’s a direct comparison of the three leading contenders in 2026.",
@@ -1038,7 +1038,7 @@
       "url": "https://news.google.com/rss/search?q=(vagas+OR+mercado+de+trabalho)+(TI+OR+desenvolvedores)+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "lang": "pt",
       "ok": true,
-      "items": 13,
+      "items": 14,
       "error": null
     },
     {
@@ -1056,7 +1056,7 @@
       "url": "https://www.freecodecamp.org/news/rss/",
       "lang": "en",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "error": null
     },
     {
@@ -1083,7 +1083,7 @@
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "lang": "en",
       "ok": true,
-      "items": 2,
+      "items": 1,
       "error": null
     },
     {
@@ -1101,7 +1101,7 @@
       "url": "https://news.google.com/rss/search?q=(%22ci%C3%AAncia+de+dados%22+OR+%22dados+abertos%22+OR+LGPD)+when:3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "lang": "pt",
       "ok": true,
-      "items": 12,
+      "items": 13,
       "error": null
     },
     {
