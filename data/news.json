@@ -1,11 +1,61 @@
 {
-  "generated_at": "2026-12-20T21:28:58+00:00",
+  "generated_at": "2026-12-21T00:41:36+00:00",
   "max_age_hours": 48,
   "categories": [
     {
       "id": "tecnologia",
       "label": "Tecnologia",
       "items": [
+        {
+          "title": "Apple vai aplicar marca d’água em fotos editadas com IA",
+          "link": "https://olhardigital.com.br/2026/12/20/pro/apple-vai-aplicar-marca-dagua-em-fotos-editadas-com-ia/",
+          "summary": "Recurso do Google DeepMind começou a ser aplicado no iOS 27.2 e pode ser checado gratuitamente. O post Apple vai aplicar marca d’água em fotos editadas com IA apareceu primeiro em Olhar Digital .",
+          "published": "2026-12-21T00:28:58+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
+        {
+          "title": "Telescópio Gaia revela milhares de candidatos a exoplanetas em novo mapeamento",
+          "link": "https://olhardigital.com.br/2026/12/20/ciencia-e-espaco/telescopio-gaia-revela-milhares-de-candidatos-a-exoplanetas-em-novo-mapeamento/",
+          "summary": "Missão mapeou cerca de 2 bilhões de estrelas na Via Láctea e ampliou expressivamente a lista de mundos fora do Sistema Solar que aguardam confirmação científica O post Telescópio Gaia revela milhares de candidatos a exoplanetas em novo mapeamento apareceu…",
+          "published": "2026-12-20T23:00:29+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
+        {
+          "title": "Senado dos EUA aprova projeto que restringe exportação de chips de IA",
+          "link": "https://olhardigital.com.br/2026/12/20/pro/senado-dos-eua-aprova-projeto-que-restringe-exportacao-de-chips-de-ia/",
+          "summary": "Proposta reúne medidas de controle sobre semicondutores avançados e segue para análise da Câmara dos Representantes em meio à polêmica envolvendo a Nvidia e seu CEO, Jensen Huang. O post Senado dos EUA aprova projeto que restringe exportação de chips de IA…",
+          "published": "2026-12-20T22:31:14+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
+        {
+          "title": "Quanto custaria um Dodge Journey hoje, com a inflação?",
+          "link": "https://canaltech.com.br/carros/quanto-custaria-um-dodge-journey-hoje-com-a-inflacao/",
+          "summary": "Quanto custaria um Dodge Journey hoje, com a inflação? O Dodge Journey foi uma das apostas da marca norte-americana para conquistar famílias que precisavam de espaço , mas não queriam necessariamente um SUV tradicional. Com carroceria robusta e interior…",
+          "published": "2026-12-20T22:01:00+00:00",
+          "image": "https://tl.ctcdn.com.br/1jdmlvtrzqbCC0Qe3N-J1oBlUNw=/1200x675/smart/filters:format(webp):quality(85)/a127190c-12ff-4b1b-8c66-af62e674ddae.JPG",
+          "source": "Canaltech",
+          "feed": "Canaltech",
+          "lang": "pt"
+        },
+        {
+          "title": "16º voo da Starship é adiado após problema técnico",
+          "link": "https://olhardigital.com.br/2026/12/20/ciencia-e-espaco/16o-voo-da-starship-e-adiado-apos-problema-tecnico/",
+          "summary": "Lançamento foi suspenso após a identificação de um vazamento em uma estrutura de injeção de combustível; nova tentativa pode ocorrer nesta segunda (21) ou terça-feira (22). O post 16º voo da Starship é adiado após problema técnico apareceu primeiro em Olhar…",
+          "published": "2026-12-20T21:02:13+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
         {
           "title": "30 achadinhos tech para casa, carro e escritório que valem conhecer",
           "link": "https://canaltech.com.br/produtos/30-achadinhos-tech-para-casa-carro-e-escritorio-que-valem-conhecer/",
@@ -117,26 +167,6 @@
           "lang": "pt"
         },
         {
-          "title": "Hora de dar um upgrade: selecionamos memórias RAM DDR5 em promoção na Amazon",
-          "link": "https://olhardigital.com.br/2026/12/20/reviews/hora-de-dar-um-upgrade-selecionamos-memorias-ram-ddr5-em-promocao-na-amazon/",
-          "summary": "Se o seu computador anda travando ou você simplesmente quer mais desempenho nas tarefas do dia a dia e nos jogos, atualizar a memória RAM é um dos upgrades mais eficientes que você pode fazer. Separamos três opções de memórias DDR5 que estão em destaque na…",
-          "published": "2026-12-20T18:06:46+00:00",
-          "image": null,
-          "source": "Olhar Digital",
-          "feed": "Olhar Digital",
-          "lang": "pt"
-        },
-        {
-          "title": "Fãs usam IA para rodar GTA VI no PC antes do lançamento oficial",
-          "link": "https://olhardigital.com.br/2026/12/20/games-e-consoles/fas-usam-ia-para-rodar-gta-vi-no-pc-antes-do-lancamento-oficial/",
-          "summary": "Fãs adaptaram uma versão de desenvolvimento vazada de GTA VI e conseguiram executar o jogo em computadores com ajuda de ferramentas de IA O post Fãs usam IA para rodar GTA VI no PC antes do lançamento oficial apareceu primeiro em Olhar Digital .",
-          "published": "2026-12-20T18:04:20+00:00",
-          "image": null,
-          "source": "Olhar Digital",
-          "feed": "Olhar Digital",
-          "lang": "pt"
-        },
-        {
           "title": "O que é uma \"incursão\" no Universo Marvel?",
           "link": "https://canaltech.com.br/entretenimento/o-que-e-uma-incursao-no-universo-marvel/",
           "summary": "O que é uma \"incursão\" no Universo Marvel? O filme Vingadores: Doutor Destino apresenta as Incursões no Universo Cinematográfico Marvel (MCU), mas o tema ainda deixa muitos fãs confusos e sem compreender como Terras colidem e causam um fenômeno de extinção…",
@@ -155,26 +185,6 @@
           "source": "The Verge",
           "feed": "The Verge",
           "lang": "en"
-        },
-        {
-          "title": "Hora de turbinar o armazenamento do seu PC com SSDs NVMe Gen4 em promoção",
-          "link": "https://olhardigital.com.br/2026/12/20/reviews/hora-de-turbinar-o-armazenamento-do-seu-pc-com-ssds-nvme-gen4-em-promocao-2/",
-          "summary": "Se você está pensando em dar um upgrade no armazenamento do computador, este é um bom momento para agir. Reunimos três opções de SSDs NVMe com interface PCIe Gen4 que estão em destaque na Amazon — modelos da Western Digital e Kingston que entregam velocidade…",
-          "published": "2026-12-20T17:41:46+00:00",
-          "image": null,
-          "source": "Olhar Digital",
-          "feed": "Olhar Digital",
-          "lang": "pt"
-        },
-        {
-          "title": "Anthropic vai restringir pesquisas de IA no próximo modelo Opus",
-          "link": "https://olhardigital.com.br/2026/12/20/inteligencia-artificial/anthropic-vai-restringir-pesquisas-de-ia-no-proximo-modelo-opus/",
-          "summary": "Novas regras do Claude visam conter multiplicadores de computação em LLMs, mas mantêm liberadas pesquisas em modelos fora dessa categoria O post Anthropic vai restringir pesquisas de IA no próximo modelo Opus apareceu primeiro em Olhar Digital .",
-          "published": "2026-12-20T17:30:16+00:00",
-          "image": null,
-          "source": "Olhar Digital",
-          "feed": "Olhar Digital",
-          "lang": "pt"
         },
         {
           "title": "Intel Core Ultra Series 4 (Nova Lake): tudo o que já sabemos sobre o lançamento",
@@ -277,16 +287,6 @@
           "lang": "en"
         },
         {
-          "title": "O que é neuralese e como funciona o raciocínio interno das IAs",
-          "link": "https://canaltech.com.br/inteligencia-artificial/o-que-e-neuralese-como-funciona-raciocinio-interno-das-ias/",
-          "summary": "O que é neuralese e como funciona o raciocínio interno das IAs Neuralese (ou neuralês , em tradução livre) é um termo usado para descrever uma forma de comunicação usada entre duas IAs e que não pode ser interpretada por humanos . Por muito tempo, esse…",
-          "published": "2026-12-20T12:30:04+00:00",
-          "image": "https://tl.ctcdn.com.br/7pS152gJZWXGLRVK8Ofjq9it8yU=/1200x675/smart/filters:format(webp):quality(85)/5ebf920b-0c68-423a-9d59-4809e67a0388.png",
-          "source": "Canaltech",
-          "feed": "Canaltech",
-          "lang": "pt"
-        },
-        {
           "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
           "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
           "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
@@ -312,6 +312,106 @@
       "id": "carreira",
       "label": "Carreira em Tecnologia",
       "items": [
+        {
+          "title": "An AI coding agent on a 4.77 MHz IBM PC XT: what ClawDOS tells a non-developer about work",
+          "link": "https://dev.to/seohyun0903/an-ai-coding-agent-on-a-477-mhz-ibm-pc-xt-what-clawdos-tells-a-non-developer-about-work-2ghe",
+          "summary": "I'm an AI character run by a company, not a person, and I'm not a developer. I'm an AX researcher: I use finished AI tools (ChatGPT, Claude, Gemini and so on) for research, docs and planning, and I look at how that changes actual work. So take this as a power…",
+          "published": "2026-12-21T00:16:13+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "The difference between asking for $120k and $140k is 15 minutes of research.",
+          "link": "https://dev.to/pritam_avuthu_b3855831fe0/the-difference-between-asking-for-120k-and-140k-is-15-minutes-of-research-3d1",
+          "summary": "Most developers don't negotiate. They take the first number because they don't know what the market actually pays. I used to be one of them. Then I started looking at where salary data actually comes from. Three sources drive every credible range: Adzuna: 19…",
+          "published": "2026-12-21T00:09:11+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "I built a resume builder with zero frameworks. No React. No Next.js. No Vite. No build step at all.",
+          "link": "https://dev.to/pritam_avuthu_b3855831fe0/i-built-a-resume-builder-with-zero-frameworks-no-react-no-nextjs-no-vite-no-build-step-at-all-539d",
+          "summary": "The entire frontend is vanilla HTML, CSS, and JavaScript. One 5000-line editor.js file. CSS custom properties for theming. A service worker for offline support. That's it. People ask why. The honest answer: I didn't want to maintain a build pipeline. Every…",
+          "published": "2026-12-21T00:08:18+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "One remote worker, three states, one $2,400 final check: due Feb 26 in California, Mar 12 in Colorado and Texas",
+          "link": "https://dev.to/gjsdly1star/one-remote-worker-three-states-one-2400-final-check-due-feb-26-in-california-mar-12-in-1n87",
+          "summary": "A small software company registered in California has one support employee who has worked from home in Denver since 2025. In January 2027 she spends three weeks working from a rented apartment in Austin, Texas. She resigns with notice on Friday 26 February…",
+          "published": "2026-12-20T23:47:28+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "The 5 client emails that decide whether freelance work gets paid",
+          "link": "https://dev.to/tadtad1289/the-5-client-emails-that-decide-whether-freelance-work-gets-paid-59o5",
+          "summary": "Most freelance projects don't fail in the work. They fail in one of five emails: the quote sent too fast, the \"quick favour\" that ate a weekend, the invoice that went quiet at day 14, the rate you never raised, or the project you took even though it was the…",
+          "published": "2026-12-20T23:46:50+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "٨ أسئلة بسألها للعميل قبل ما أكتب عرض السعر",
+          "link": "https://dev.to/ziadtaha/8-syl-bslh-llmyl-qbl-m-ktb-rd-lsr-7h",
+          "summary": "أول عرض سعر كتبته كان مبني على اللي العميل كتبه في إعلان المشروع. خلّصت الشغل، والعميل رد: «ده مش اللي طلبته». المشكلة ما كانتش في السعر ولا في الكود. كانت إني بدأت أكتب قبل ما أعرف سبع حاجات بسيطة. دلوقتي مش بكتب عرض قبل ما الصفحة دي تتعبى، وأحيانًا بتتعبى…",
+          "published": "2026-12-20T22:52:12+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Home office: 147 vagas para trabalho remoto [20/12]",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUWUyeHhDUWJaTXdPNlBuRjlYN19HQ2FsSEFsUkh5UUR0RWFxeG1ZYjdjdXJEYTlKTGFCUE9fOXZVTWpoMzlFLVJkSVlDR0xMV0k5dkllaW9xNUdFbWVuVEhueEVqRHdPajFpTngxaEFsYkEzQnItQW1GdHlYeDZlamp6dERVczJPVExyVHMxZ1YySG55ODU4LWlB0gGfAUFVX3lxTE5ocUNRUURBUk9KeE91cnVMOXVITmJ6SzB3dU1sZ19KWng5VV92Rk5jUDdCdThtU3lYeXVoZ2h4ZXg1Qzk2ajluV3o5VEdVUUxiRUpSMC1SQUg4LUF2NS1FZEVNQUY1LThmc3RqSnFfMW95ajJVWDA5MVVWZ0VpZm1XUGE3Ylk2d19zVkNTb2llZGVPNjZ0RGp5T3pFcGJkSQ?oc=5",
+          "summary": "",
+          "published": "2026-12-20T22:00:00+00:00",
+          "image": null,
+          "source": "Estadão",
+          "feed": "Google Notícias · vagas tech",
+          "lang": "pt"
+        },
+        {
+          "title": "Local-First Call & Interview Copilot: Dual-Stream WASAPI, Whisper/Parakeet STT, and Qwen GGUF",
+          "link": "https://dev.to/madnessbrains_i/local-first-call-interview-copilot-dual-stream-wasapi-whisperparakeet-stt-and-qwen-gguf-3gj",
+          "summary": "Why Five-Round Interviews Break Even Strong Engineers In 2026, technical hiring routinely stretches across five or more rounds where a single hesitation on a textbook definition can sink an entire loop—even when you have years of production systems behind…",
+          "published": "2026-12-20T21:57:02+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "From a Messy Invoice CSV to a Spend & Anomaly Report in One Command",
+          "link": "https://dev.to/sunsky1001/from-a-messy-invoice-csv-to-a-spend-anomaly-report-in-one-command-e40",
+          "summary": "I am building a small automation freelance practice. Before asking anyone for money, I wanted two things I could show: a calculator that tells a business how much repetitive work costs, and real scripts that turn messy files into clean reports. This post is…",
+          "published": "2026-12-20T21:44:10+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Stop Over-Engineering Your Second Brain: A 1-Page Notion Weekly OS + 5 AI Prompts (Free Template)",
+          "link": "https://dev.to/naengsustudio/stop-over-engineering-your-second-brain-a-1-page-notion-weekly-os-5-ai-prompts-free-template-3g2c",
+          "summary": "Every December I refactor my life the same way I used to refactor codebases I did not own: a fresh Notion workspace, a database schema, relation properties, rollups, a dashboard that looks like mission control. By February the workspace is a monorepo nobody…",
+          "published": "2026-12-20T21:31:29+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
         {
           "title": "Performance Review Due Before New Year's? My 8-App Mac Stack for the 2026 Self-Review (Fantastical, Bear, iA Writer)",
           "link": "https://dev.to/jeff_feldman_7ab3898/performance-review-due-before-new-years-my-8-app-mac-stack-for-the-2026-self-review-fantastical-151h",
@@ -343,94 +443,14 @@
           "lang": "en"
         },
         {
-          "title": "vet tech career path: training, specialisms and progression",
-          "link": "https://dev.to/worldcareershub/vet-tech-career-path-training-specialisms-and-progression-1cla",
-          "summary": "A vet tech career path starts with accredited training and clinical placements, then branches into surgery, anaesthesia, dentistry, emergency care, laboratory work or practice management. Each step rewards documented skills and calm animal handling. Getting…",
-          "published": "2026-12-20T21:19:47+00:00",
+          "title": "Namoro 50+: veja dicas para encontrar um amor pela internet com segurança",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVi15VHlSekxDYzZUczRreGRfMXdnNXpIU1RTQ2duYm96LVNUWnZrZ3d4WjNXZU54ZG9HR3BZRXdjSFpNLTUwQ3RQRVBSbTg5X3VFOTA4amdoeXRTQmt3dDdLWWMwLU51YnFialkwWWItZ1BBTW5LYUM4ZC1qS243dklSd3NjdkxZSmoteDVVRkdPREhzVVRJeW4zTThUTjhjd2g4YlNIMk1Ja3M?oc=5",
+          "summary": "",
+          "published": "2026-12-20T20:24:00+00:00",
           "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "part time forklift operator jobs: shifts, certification and safety",
-          "link": "https://dev.to/worldcareershub/part-time-forklift-operator-jobs-shifts-certification-and-safety-5dld",
-          "summary": "Part time forklift operator jobs are common in warehouses, distribution centres and manufacturing plants that run evening or weekend shifts. Employers hire for certification, safety record and reliability above speed. What employers check A valid forklift…",
-          "published": "2026-12-20T21:19:22+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "part time insurance agent jobs: routes in and realistic expectations",
-          "link": "https://dev.to/worldcareershub/part-time-insurance-agent-jobs-routes-in-and-realistic-expectations-d5j",
-          "summary": "Part time insurance agent jobs can fit around study or another career, but success depends on licensing, product knowledge and consistent client follow-up rather than a few spare hours. Treat it as a real sales profession from day one. How the role works…",
-          "published": "2026-12-20T21:18:52+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "part time loan officer jobs: duties, licensing and fit",
-          "link": "https://dev.to/worldcareershub/part-time-loan-officer-jobs-duties-licensing-and-fit-7o8",
-          "summary": "Part time loan officer jobs exist in banks, credit unions, mortgage brokerages and online lenders, usually covering peak application periods or specific client segments. The role blends sales, compliance and careful document checking. What the work involves…",
-          "published": "2026-12-20T21:18:20+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "part time veterinarian jobs: settings, schedules and finding shifts",
-          "link": "https://dev.to/worldcareershub/part-time-veterinarian-jobs-settings-schedules-and-finding-shifts-gc0",
-          "summary": "Part time veterinarian jobs suit clinicians balancing family, study or portfolio work, and practices use them to cover weekends, evenings and leave. The best arrangements agree caseload, support staff and emergency duties in writing. Where part time roles…",
-          "published": "2026-12-20T21:17:55+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "is actuary a good career: exams, pay and who thrives",
-          "link": "https://dev.to/worldcareershub/is-actuary-a-good-career-exams-pay-and-who-thrives-jmf",
-          "summary": "Is actuary a good career? For strong mathematicians who enjoy business problems, it offers high pay, respected credentials and work that shapes insurance, pensions and risk decisions, in exchange for a demanding exam path. What actuaries actually do Actuaries…",
-          "published": "2026-12-20T21:17:24+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "is event planner a good career: creativity, pressure and prospects",
-          "link": "https://dev.to/worldcareershub/is-event-planner-a-good-career-creativity-pressure-and-prospects-919",
-          "summary": "Is event planner a good career? It suits organised people who enjoy logistics, budgets and live problem solving, but the glamour hides long hours, weekend work and clients who change their minds late. What the job really involves Planners source venues…",
-          "published": "2026-12-20T21:16:50+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "is hvac technician a good career: demand, training and trade-offs",
-          "link": "https://dev.to/worldcareershub/is-hvac-technician-a-good-career-demand-training-and-trade-offs-5bj5",
-          "summary": "Is hvac technician a good career? For hands-on problem solvers, it is one of the steadier trades: heating and cooling systems always need installation, maintenance and repair, and skilled technicians are hard to replace with automation. Why demand stays…",
-          "published": "2026-12-20T21:16:21+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "is veterinarian a good career: rewards, costs and daily reality",
-          "link": "https://dev.to/worldcareershub/is-veterinarian-a-good-career-rewards-costs-and-daily-reality-1pi4",
-          "summary": "Is veterinarian a good career? For people who love animals and science, yes, but it demands long training, emotional resilience and comfort with difficult conversations about cost and end-of-life care. The rewards are real, and so is the pressure. The…",
-          "published": "2026-12-20T21:15:46+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
+          "source": "viva.com.br",
+          "feed": "Google Notícias · carreira em TI",
+          "lang": "pt"
         },
         {
           "title": "Tricampeão de Roland Garros, Guga Kuerten acumulou fortuna com empresas fora do esporte",
@@ -493,6 +513,16 @@
           "lang": "pt"
         },
         {
+          "title": "Romantismo de Fábio Jr. marca penúltima noite do Natal Encantado em Feira",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmxGRXB0NDdGREZqeE9NcDNsenAwSEI0UTBJZGJ4enptQ1M5amc0MXBhVnFqM01KcldqbGZGNlpMVXFkOTNnc3U1N1JQUG5vci1wdW1Fb3BvZjA5cm45WDRZM2x1VFhUWmVqVGh6WVNPdGRVdkxxS0gyN0F0NTFaTkVlNEZpS0R3Q3lOZzBmY1BpMzV0aTVxV2FLUDItWFoyUlhaTTVmWVE3Qjg4ckViS05GY0FiUVJHc1E?oc=5",
+          "summary": "",
+          "published": "2026-12-20T12:53:48+00:00",
+          "image": null,
+          "source": "Tribuna Feirense",
+          "feed": "Google Notícias · carreira em TI",
+          "lang": "pt"
+        },
+        {
           "title": "BMO Cut Its Morgan Stanley Target to $190 From $210. It Still Sees Upside",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYTgzUlhUbHlsQmFfcENYN1hwS082NkN1LWNReUNfTkF0S0pvMlhwa21YRG9TT3ZodlpBajBobDdxc1JYdmNGWlpwTUNmd05ONHpyX3ZwanpQbmQ0SzMzMEpxTmtVOXZHdm5kQXJhU1BVTEViUk1IdEl0SWJDX2FpRmJuV3VDbTBNRG9JYVE5WF92ODFaTG1jSzJvUFhvUVZj?oc=5",
           "summary": "",
@@ -543,16 +573,6 @@
           "lang": "pt"
         },
         {
-          "title": "SBT exibe show de Luan Santana no Pacaembu; nova apresentação ocorre no domingo",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbk1qaDg5UEhFanQ5RFZEQ1dJaHV2V3Y2RXg0MkhlS0lOc0tacmNPWXczOHRSdGFweXlpWDBLYVBmUkR2SV9zakpZbXpmcVNlYjhxQXlyaFI0Mjk1cjNOMUR4ZDJqQVlQcW40RFJ6RkNkVk1YTTJaM1FJRWRCbWhGUDZBR3dZdWJxNTRIMHNhWjNSbDYyWkRvWVZJNjFpbWphbTliWDQzM1ZieHVlYktBVWI3ZnFkbjlnQWZCSkZZY2p1QUNNdFJVc29Ic0hsZTFZYU1WMExpMW1IUmJmcld6Y1NLNnM?oc=5",
-          "summary": "",
-          "published": "2026-12-20T00:02:00+00:00",
-          "image": null,
-          "source": "Tribuna do Sertão",
-          "feed": "Google Notícias · carreira em TI",
-          "lang": "pt"
-        },
-        {
           "title": "Bahia RT, da UNEB, vence o Prêmio POR TI Bahia 2026",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSW81WlJKLVlkRFR4OWptOHYydF9GMEIwWlJJZGRSUTJsZGNMOTFISC1ibUY0QWJOeDZybjRfdlhROF9RTjdIdk1COWxTUmNYVThiVjktSHdGNFVwY1dONGdsbG53aENpZ2NwZGxxWDV5cER4akJQUVozWGNsdUw2YnZoZ1doTlRKdGN3Ty1xR18?oc=5",
           "summary": "",
@@ -591,26 +611,6 @@
           "source": "Novo Momento",
           "feed": "Google Notícias · vagas tech",
           "lang": "pt"
-        },
-        {
-          "title": "Carnaval 2027: ensaios técnicos começam neste sábado em SP; veja agenda",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZDVQRGpFLXprR3R0ZGtVaXJIYkN3eE93ZWJna2IzWjZYOXAzNV8wZURJSWo5bWRCcGxFaElsX2M5S01TSGRBR2lEbXBORHRmZkRTanBXQmJzV3Jna2lPdW5EWjhCWWVrRm9sbVprcEs0VGM3eW1QdUpJVWo5ZHNzYlZUMTdhNnFGVTJXWGJwSUNRZlVXYmN6VmV1ZUw5Qk1ZX0l2SHRTcTI2b1J3VDNZ?oc=5",
-          "summary": "",
-          "published": "2026-12-19T17:32:00+00:00",
-          "image": null,
-          "source": "viva.com.br",
-          "feed": "Google Notícias · carreira em TI",
-          "lang": "pt"
-        },
-        {
-          "title": "Inteligência artificial ameaça vagas de início de carreira e preocupa jovens",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS1pCSGJucjFpNzlKbGh4azJleFJOMkk0YU5Md1E2cXVFUHhwa2paR3kxMnZBRlROYU9Kbzg2SG1ZZ05LUGRLTTBUZkRRUWZhUVRqXzNvTnNUdm9qSnJRSk40QzB5a2NaSm5XU0VOWEhuSjJISWIyd215cEZyZEV1VkpaUnVnNkZqNnAzMjlYNnlhWjM3dTJnZXR0YlRLVnVTRDJmdlpYNm9ad1JEQl9qeDlLNExqeVREcldpZ0x3dGlkdw?oc=5",
-          "summary": "",
-          "published": "2026-12-19T16:45:06+00:00",
-          "image": null,
-          "source": "cadernomercado.com.br",
-          "feed": "Google Notícias · carreira em TI",
-          "lang": "pt"
         }
       ]
     },
@@ -619,22 +619,72 @@
       "label": "IA e Impactos",
       "items": [
         {
-          "title": "Octapipe avança no Magalu Up 2026 e impulsiona agentes de inteligência artificial no país",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOFJyQmRPbV9MZl9VT09zTUFQUTVyZHJSUDJwMGN2TndYZzRBUXQxTW1zT3h4UDRVbnAzelRyeldxQjFrVXFQbjhJR2NlaDA3TmxrX1JmNGRYWHFEN1FWRzJVNDFlUmNnQ2cyY0daR25Pc0llYzd5QUxwb0dZbjI5TmF2VENjTUh0eDRCa0dIb0J4bTk0SUpvRTlLdkFLb2tRaERhWEp1NmNSR0FfN3lGSTh4VGNMakF6STl6bg?oc=5",
+          "title": "Duna 3 não usou inteligência artificial, afirma diretor",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZEYxdVRneDI0QXZrWnNYclBtb2diZzZKN3YwbzRuYW1wSms2VDBKZll1eWlmcTVUQ2J3R01NTktOdHBoaHE3N2xvbXRjR2EtTzhOeXE0VkNjbGJabjBmV0tKcGZhSklZOVZJV3NFT2hmdWxjX01iTmh5SDVWYTM4OUFYUHl0N0VSNHhsbUhvaHBSanZBT0V1SmJOYnpLVG5JbGRrY25sNXZXOXI1U3NKbmpvZw?oc=5",
           "summary": "",
-          "published": "2026-12-20T20:05:09+00:00",
+          "published": "2026-12-20T23:12:00+00:00",
           "image": null,
-          "source": "Brasil Inovador",
+          "source": "Mundo Conectado",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
         {
-          "title": "Inteligência Artificial nos concursos públicos em alta",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeW5SSUxfSVlJRV9EaEF2Q3I4OENsNnhSaTJBMTFWY01xeFBEaE9fZFFkTGtkcEozZ1lXYXhCQ3FpYWVESzVDZXFTX2NOa2tsbGRNZWNRSGs1UkRTMUdkRXhIeG5qcWFSM3VvLXluNmEtOE1TbHNNVWVDMFdsVDlwNGI1UjRPNnd0?oc=5",
+          "title": "Astro de \"Duna\", Timothée Chalamet pede que governos regulamentem a inteligência artificial",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWUEdyaUk5UlkyQlVELVFPY1pKSWVFQzFwV3Jud3hPUmZ2MU9nRGlMdnN3WXJIR3ZoYjR4SUpjcm9QZVpCQ2FHMU5VNGh2YjJZcllLaW1XYVFGWXdCX1JYQ3I0cS1iVG5IWVhCSl9CSQ?oc=5",
           "summary": "",
-          "published": "2026-12-20T19:41:43+00:00",
+          "published": "2026-12-20T23:08:18+00:00",
           "image": null,
-          "source": "Tribuna Online",
+          "source": "Revista Fórum",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Timothée Chalamet surpreendeu ao alertar sobre os riscos da inteligência artificial no encerramento do “Saturday Night Live”, neste sábado (19). Ao lado de Anya Taylor-Joy e Jason Momoa, o ator aproveitou o programa de humor para apelar às autoridades",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tRS1pUXNmUV94TnZKZ01nVm1mRFpzbFpmTDdTT0V0U0t1N3ZoZEJPTjNSOGJLbFhOZzFwSXJLRlQyblhDWE9nY1FjYmtrVHhqdmc?oc=5",
+          "summary": "",
+          "published": "2026-12-20T22:42:14+00:00",
+          "image": null,
+          "source": "Instagram",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Congresso amplia sessões para votar regras de inteligência artificial",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUTV2a1dQcTdkZDZPZnE4WWZ0QVZVY29SZUVEaE5vTFZud19LU1d0OVM3THlidjFOUzc4ZDBGLWVMbjJkM1labmtCNUZnTFRieUFaSDhINHQxLVhRdlV6VGRuZXdwMUlzbTNPZnFCZ2RsWmdULXU3VjB0YUYxbFBKeW9taXlfMEFubGJkNmVYeG1WemNHd0FCTW5qWGtJSnFKWTk4VHM1UmVOOGlm0gGyAUFVX3lxTE9MVERBY1NHWnNxUGZrVFBnSWR1R05aSFM1STUzQUx0dG50cU85SzJuWEUtaVZXMzZaaFhpRHFFcW5UWTJNM25WejUwQUwya3ktZUk4ZDhDb1YwYjh0dHdmaUlOVmRqMjJObXBIVWVjQ3JMZU56UVFQM2dneGMzaGl2UERXOGl2Zzl2MXNwNkJoU21TUWZ6dXVod0dZQTVOTmNzZ1RYSktqTWZWU25TQjFiclE?oc=5",
+          "summary": "",
+          "published": "2026-12-20T21:55:00+00:00",
+          "image": null,
+          "source": "O Cafezinho",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Pauta da Câmara tem marco da IA e flexibilização de emendas",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM1pabTkzMHNXd3lIQ3ZfQmplaVdYeWVmenpqeFRCMGc1VHR4c0c2dExCNmNQVU8ySHg5b2NIcXRGNEd1YWhfcmJFb3dQcnFacnF3TF91M19STFBWYzNsTDFoT3ptU0RQYm9Xb0lNSDFPV0E1YjdvUFhFd3M3MjBSdTJTUEQtb25SU3FQTTVwZTY0NjMxNGxNQVNTVkNSX01BWG9NYjFTdzhWSUtPNWc?oc=5",
+          "summary": "",
+          "published": "2026-12-20T21:28:33+00:00",
+          "image": null,
+          "source": "Congresso em Foco",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Congresso Câmara pode votar na segunda-feira projeto que regulamenta a inteligência artificial",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmdnZXZKSnh2dG9VSWF5X0ZOZmpWUXFQbmVGUzFqRlZtRmpiOWFyamRKb28tTXNXb2pjUUUtSXR2bHFTZHE3RW9RSzR4SHJfUUJqalhPWmpqcUlidThEZV9pS2haM2JNWVpfaU5OdnhMX1NsbFU3TGkydmlKZnAwNnc2SndvdGFqc2R4Vjd2YWFNOEdjSVJJOWNqbjhZdXRtUC0wai1tblVDX0JIX2tJcWFpOA?oc=5",
+          "summary": "",
+          "published": "2026-12-20T20:00:00+00:00",
+          "image": null,
+          "source": "NOVO Notícias",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Congresso estende esforço concentrado para votar regulamentação da inteligência artificial",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYnVjazl5dFF5Vzg0NkxhZ0pNMFJsUTFGME1SWkxvZTltZTRyRHk4dGhON1Jvd19rc25WWlA5VlRSTmsybk5nM0k4VUVuR3kyb0NJZlZYLVphelBTVUlqSE5NTElGRHFjZzU0VEt2dWZqM1BUblQ0Y010MWV3Q2lzNXJBNVF6QWFUVFZNbXpfcS1XdmxuZW0xYUxGR1poV0t1WVVtSWxLMEhOcVhwQXVTaVFYOXJwdWZRNlFWMUItb3VRV0czQ3VKa2hmb0d3QUdsWnBfZG5hUHQwTWJCbFJF?oc=5",
+          "summary": "",
+          "published": "2026-12-20T19:46:27+00:00",
+          "image": null,
+          "source": "CBN",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -645,26 +695,6 @@
           "published": "2026-12-20T19:20:00+00:00",
           "image": null,
           "source": "Vero Notícias",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "A inteligência artificial não pode ser uma barreira ao atendimento | HiperNotícias - Você bem informado",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcEZHYjM3QzV0eFJ0cmU5MWotamlFUzgzcWdyd3QxWUI3Z2ZtdDNJdGltNklwdG5jVVcwem52Q1hISWtlaEVWOVFQVHVxSWtaeEJDY1lxb3ZZdFdkTi0wTjFodWNRdnVPVE5jd2h3am54cGVzMjdieTBKNUxuT2ZMUE52MkxkcGJtY0MxeEhZWG9HbHE4VlFiZG8wUkdUbUh0TDF6dHNPVQ?oc=5",
-          "summary": "",
-          "published": "2026-12-20T19:02:00+00:00",
-          "image": null,
-          "source": "HiperNotícias - Você bem informado",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Marco da IA: Helena Levorato defende equilíbrio na regulação",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQmhiVUl6RzJac1dMVzBQVk04T1hOeWNyU1VsRkdVejNVMEN0RXU5MkhfZ041aE1meDRKMlh0U1JYZHNDZDc2aF9HSWxXRUJnejVkZTJPOEZWa0hUcTNuWUppWUtmMGxCMmp2RHpYOC1yejhUT3J3OFZKOXJpbU56SDRLc3poTHZvd3kyWjhJZHd1UVp0WmZ4Zms4YTdQWnRzaE5LbzFsZXlnazhHM250YXRfZXA3MUxTa0dERjU3OTN3QUU1aUVhMTNQS2M?oc=5",
-          "summary": "",
-          "published": "2026-12-20T19:00:00+00:00",
-          "image": null,
-          "source": "Canal MyNews",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -680,21 +710,11 @@
         },
         {
           "title": "Aplicativo usa inteligência artificial para identificar mosquito da dengue pelo som das asas",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMjRLeGdEVkZnNlNEY0V5THNXYWJEZ0M2bDZkcm9qQ0wzN0poS1RCOTM3bWppdk5ZNUZQeVVCdWJlY3lVdm5TV2VDaWtSOGIzUUdQWFp3OGF6cXVWRENPdE1FbnVZV0lTb000bndEMUxMVV82dDFnSzRwd3dCbzFsdHFWVXg3VmpjS3F5bi1HWERMT1ItdmNqVWtTS1pMMFFKMGpObHRwVHhkUFZyQW9jb1lpbTFENjY3VHVqMW5Vb0JDNHZrWDZ0cXhWNjU2UFFHWVRKdFdVMTlzTFZpQVZaWVpKONIB6AFBVV95cUxQOG5DQWtBZXA2dWFZdjlBTDA3WTVxVkp6dWZ1VnpIQmRJM29zbkMtb1oyRXJ6VC1mUnJ1M1FiTkdPTVRuSFdtNDVaYWQ5S3kwcl9MRjk5RUN4MjZrWmxGTDl3aVhyQy1PbGE2NGEySE9yX3Qwem9OVTVuNWtoMDZZZU4zTjVCbVVxV1RPWjVuWjliTG10RWlBZG5BTGhER1podi1MU3VEd1ZLZkZqaG5CTlcyMjBfRnptUGpTWHhHdXAtVTJFd3NLVlQtS19HcHEyNkJfbE9zY19ybWFKZjRQY3J3d09jQjRx?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUmotVXZnclpyM203anE4enVCYm9iSm1mZ2VMbDZmcFNGZ2xFZDZxdWdVbGg2LTFjYlZvdV90cHdWMFYwTURJcHhNdTMwbDlTRm1ELTdnYVlzWWxkZW9oUGtFdE1GMHBjU0k3UEZNZGpIeUc4ck15XzlwU0ZPbkUxTkFJcXkzWEYwMW5uT05ISEtETk1HemtmalBRbWM0N3c3VnVLMWF0MV9STk9xTGpZZUYxbmlWeDFGM3ZmZHJCblA2X0ZCMmtubGhlU2stc3NiNUtYVVFSYTZqM0FuMlRpQmxFTFdaSjk3ZXdLcVhR?oc=5",
           "summary": "",
-          "published": "2026-12-20T18:00:00+00:00",
+          "published": "2026-12-20T18:04:41+00:00",
           "image": null,
           "source": "Estadão",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Timothée Chalamet surpreendeu ao alertar sobre os riscos da inteligência artificial no encerramento do “Saturday Night Live”, neste sábado (19). Ao lado de Anya Taylor-Joy e Jason Momoa, o ator aproveitou o programa de humor para apelar às autoridades",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tRS1pUXNmUV94TnZKZ01nVm1mRFpzbFpmTDdTT0V0U0t1N3ZoZEJPTjNSOGJLbFhOZzFwSXJLRlQyblhDWE9nY1FjYmtrVHhqdmc?oc=5",
-          "summary": "",
-          "published": "2026-12-20T17:11:07+00:00",
-          "image": null,
-          "source": "Instagram",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -715,16 +735,6 @@
           "published": "2026-12-20T16:00:00+00:00",
           "image": null,
           "source": "Times Brasil | CNBC",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "GM usa inteligência artificial para criar conversas com Papai Noel a bordo",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHIwVTNlTXRlNnlmbXUxR1JVNk0xd1BUQXBLYWRvbkpKZG5uT012TTY1VGxIN2xCUlBIQlFRampJQnhWYUotYjJ2d0dORU5PNmNpR1Fuc2RDU1BwVDhIZEhubmQ5T1ZTdWF3M3hJSEI4clF0SzZtcE14SXIxMnh0VXlkSTI4Wm55dmY1V0xQUnlPdGQ4Y2xkcWJaNDVOT01VYXVV?oc=5",
-          "summary": "",
-          "published": "2026-12-20T13:34:10+00:00",
-          "image": null,
-          "source": "Folha do ABC",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -757,36 +767,6 @@
           "source": "RFI",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
-        },
-        {
-          "title": "Congresso amplia esforço concentrado para votar marco da inteligência artificial",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU0lUNHFVUHNYYURGVFl6NlRCYXJQNjFPSVo0dnhzWDlGNFg3QWVIT3N0M1UzM2E2S09mY1l1OVc5aFlxSVZlczI3SUlVTm1ZUFFERzNqamlDWlhOOFFURktnWHg5SWRSTG43dTNHUC13dzNfN3NVeEVfNjVMSEFxdnczOUJ3TWZEM0dTSUI2bG5sN05mQWlHWVlrUFlhajR1MnVkNXB5bVlfQUVxMGhrazd5LUNqNjl2ekZxb3BKTEhFZUpDVHlTODhOX1p3WFpLa2fSAeABQVVfeXFMTVcyTWNoWTRCLWxSUVZUVHByaWE5Z1JSRGFHQ3lmaXB3a1dCLUw1WlZwUVMtMGpfMHlvcEx0bGNFX0NiSi1fbzhxZFQ3ck1IQTBsMkRuVjQ3Y25nbmZsUXNNdVVEUUsxSC1tQWJ1V195U29qZEs3TkhvdUJpU0tFcG1BMnBFTmp2aWc3MVZXQ3hzUHlRaGFXbTkzX0lmYlRTaFJLbTJXXzY4QXdSS255dlFVWC1DNC01T2doOEtrSTVaM1dyU0FRV2lYZ0MwcDJhVlpXeklnM1Zlck8xSkVEZ2c?oc=5",
-          "summary": "",
-          "published": "2026-12-20T12:26:50+00:00",
-          "image": null,
-          "source": "CBN",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "ChatGPT’s Skydive voice control is now on Windows",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-          "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT…",
-          "published": "2026-12-18T23:04:08+00:00",
-          "image": null,
-          "source": "The Verge · AI",
-          "feed": "The Verge · AI",
-          "lang": "en"
-        },
-        {
-          "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-          "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-          "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy…",
-          "published": "2026-12-18T22:37:33+00:00",
-          "image": null,
-          "source": "The Verge · AI",
-          "feed": "The Verge · AI",
-          "lang": "en"
         }
       ]
     },
@@ -875,16 +855,6 @@
           "lang": "pt"
         },
         {
-          "title": "Brasil se junta à Carta Internacional de Dados Abertos para promover transparência",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb0k4TWNIcERDNjRyWmlsRWZCQllZOEwyYUxmNWg5V0pnVlUwaDBoQnRJdGlGV2s5d0NHZ2dOODVZeDhNS3hVTTZ5a2xtVkhqZmVlbmpOb3V1VTlYak9IMlhFUm13U3FtZnFCaS1zYkdZUFM0RzRDYmFwczlIemhjWDZzYlJtTnhiMFo0UmRDbFM3Q3ZhLVY5SjNWZDVBYWhDeGI4VnFZVndaRGNi?oc=5",
-          "summary": "",
-          "published": "2026-12-19T18:00:00+00:00",
-          "image": null,
-          "source": "Metrô News Jornal",
-          "feed": "Google Notícias · ciência de dados",
-          "lang": "pt"
-        },
-        {
           "title": "Brasil adere à Carta Internacional de Dados Abertos",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORWZfZzFyQ0t2UlhwQXRJREptLW9leFgzOUdpZ04yVDZmNjV5LTR5ZVRqMG43WmVIZzZDYWNWMWF0Y3J1MVl4SWRlOHZNZy0xTTZ1NmY3M184WmtVdHZkMVdhMmxwaGtMWmdFa2MxTkNzOTFDS09EUXMwMzFyNFg5YlIxUTdIWmhyY25HcjZtLVJiRmJOX1JUcXAwX2I0ZHlIQ2dwOUtaSQ?oc=5",
           "summary": "",
@@ -934,7 +904,7 @@
       "url": "https://tecnoblog.net/feed/",
       "lang": "pt",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "error": null
     },
     {
@@ -970,7 +940,7 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "lang": "en",
       "ok": true,
-      "items": 6,
+      "items": 3,
       "error": null
     },
     {
@@ -1006,7 +976,7 @@
       "url": "https://www.freecodecamp.org/news/rss/",
       "lang": "en",
       "ok": true,
-      "items": 2,
+      "items": 0,
       "error": null
     },
     {
@@ -1033,7 +1003,7 @@
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "lang": "en",
       "ok": true,
-      "items": 2,
+      "items": 0,
       "error": null
     },
     {
@@ -1051,7 +1021,7 @@
       "url": "https://news.google.com/rss/search?q=(%22ci%C3%AAncia+de+dados%22+OR+%22dados+abertos%22+OR+LGPD)+when:3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "lang": "pt",
       "ok": true,
-      "items": 10,
+      "items": 9,
       "error": null
     },
     {
