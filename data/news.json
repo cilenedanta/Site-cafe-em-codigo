@@ -1,11 +1,41 @@
 {
-  "generated_at": "2026-12-21T23:47:17+00:00",
+  "generated_at": "2026-12-22T06:35:31+00:00",
   "max_age_hours": 48,
   "categories": [
     {
       "id": "tecnologia",
       "label": "Tecnologia",
       "items": [
+        {
+          "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+          "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+          "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+          "published": "2026-12-22T03:49:39+00:00",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg",
+          "source": "Ars Technica",
+          "feed": "Ars Technica",
+          "lang": "en"
+        },
+        {
+          "title": "Foguete da SpaceX é visto nos céus do Brasil durante missão da Starship; veja as imagens",
+          "link": "https://olhardigital.com.br/2026/12/21/ciencia-e-espaco/foguete-da-spacex-e-visto-nos-ceus-do-brasil-durante-missao-da-starship-veja-as-imagens/",
+          "summary": "Moradores de diferentes estados registraram a passagem do foguete da SpaceX na noite desta segunda-feira (21), durante o 16º voo de teste da Starship O post Foguete da SpaceX é visto nos céus do Brasil durante missão da Starship; veja as imagens apareceu…",
+          "published": "2026-12-22T01:03:23+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
+        {
+          "title": "Disney+, HBO Max, Netflix e Prime Video: veja os lançamentos da semana (21 a 27 de dezembro)",
+          "link": "https://olhardigital.com.br/2026/12/21/cinema-e-streaming/disney-hbo-max-netflix-e-prime-video-veja-os-lancamentos-da-semana-21-a-27-de-dezembro/",
+          "summary": "Semana tem estreia de nova adaptação de Harry Potter na HBO Max, filme de Cliff Booth e temporada final de Emily em Paris na Netflix, além de Se Eu Fosse Você 3 no Disney+ O post Disney+, HBO Max, Netflix e Prime Video: veja os lançamentos da semana (21 a 27…",
+          "published": "2026-12-22T00:07:16+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
         {
           "title": "Melhor monitor de 32 polegadas: 10 opções para comprar em 2026",
           "link": "https://tecnoblog.net/guias/melhor-monitor-32-polegadas/",
@@ -14,6 +44,46 @@
           "image": null,
           "source": "Tecnoblog",
           "feed": "Tecnoblog",
+          "lang": "pt"
+        },
+        {
+          "title": "Resultado da Quina: veja números e ganhadores do concurso 7192 (segunda, 21/12)",
+          "link": "https://olhardigital.com.br/2026/12/21/internet-e-redes-sociais/resultado-da-quina-veja-numeros-e-ganhadores-do-concurso-7192-segunda-21-12/",
+          "summary": "O sorteio do concurso 7192 da Quina aconteceu na noite desta segunda-feira (21), às 21h. O prêmio está estimado em R$ 2,2 milhões O post Resultado da Quina: veja números e ganhadores do concurso 7192 (segunda, 21/12) apareceu primeiro em Olhar Digital .",
+          "published": "2026-12-21T23:40:00+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
+        {
+          "title": "Resultado da Lotofácil de hoje: veja números e ganhadores do concurso 3860 (segunda, 21/12)",
+          "link": "https://olhardigital.com.br/2026/12/21/internet-e-redes-sociais/resultado-da-lotofacil-de-hoje-veja-numeros-e-ganhadores-do-concurso-3860-segunda-21-12/",
+          "summary": "O sorteio do concurso 3860 da Lotofácil aconteceu na noite desta segunda-feira (21), às 21h. O prêmio está estimado em R$ 6 milhões O post Resultado da Lotofácil de hoje: veja números e ganhadores do concurso 3860 (segunda, 21/12) apareceu primeiro em Olhar…",
+          "published": "2026-12-21T23:40:00+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
+        {
+          "title": "OpenAI vende acesso antecipado a modelos de IA por centenas de milhões, diz site",
+          "link": "https://olhardigital.com.br/2026/12/21/pro/openai-vende-acesso-antecipado-a-modelos-de-ia-por-centenas-de-milhoes-diz-site/",
+          "summary": "A OpenAI está oferecendo acesso antecipado a modelos de inteligência artificial ainda não lançados por meio de acordos que podem chegar à casa das centenas de milhões de dólares. A iniciativa também envolve a Anthropic, que negocia o acesso a seus próprios…",
+          "published": "2026-12-21T23:38:43+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
+        {
+          "title": "Aplicativos falsos do Meta Muse na App Store roubam contas do Facebook",
+          "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/aplicativos-falsos-do-meta-muse-na-app-store-roubam-contas-do-facebook/",
+          "summary": "Pesquisador identificou quatro aplicativos fraudulentos na loja da Apple, que usam anúncios pagos para enganar usuários e roubar credenciais do Facebook O post Aplicativos falsos do Meta Muse na App Store roubam contas do Facebook apareceu primeiro em Olhar…",
+          "published": "2026-12-21T23:29:43+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
           "lang": "pt"
         },
         {
@@ -235,76 +305,6 @@
           "source": "Canaltech",
           "feed": "Canaltech",
           "lang": "pt"
-        },
-        {
-          "title": "Anatel bloqueia empresa após 32 mil ligações em um dia",
-          "link": "https://tecnoblog.net/noticias/anatel-bloqueia-empresa-apos-32-mil-chamadas-abusivas-em-um-dia/",
-          "summary": "Presidente da Anatel rejeitou recurso de uma administradora de consórcios que teve 98,6% das ligações classificadas como curtas. Anatel bloqueia empresa após 32 mil ligações em um dia",
-          "published": "2026-12-21T19:41:39+00:00",
-          "image": null,
-          "source": "Tecnoblog",
-          "feed": "Tecnoblog",
-          "lang": "pt"
-        },
-        {
-          "title": "Câmara aprova projeto contra obsolescência programada de eletrônicos; entenda",
-          "link": "https://olhardigital.com.br/2026/12/21/pro/camara-aprova-projeto-contra-obsolescencia-programada-de-eletronicos-entenda/",
-          "summary": "Projeto aprovado pela Câmara proíbe práticas que reduzem a vida útil de eletrônicos e obriga fabricantes a manter peças e ferramentas para reparos por pelo menos cinco anos O post Câmara aprova projeto contra obsolescência programada de eletrônicos; entenda…",
-          "published": "2026-12-21T19:30:30+00:00",
-          "image": null,
-          "source": "Olhar Digital",
-          "feed": "Olhar Digital",
-          "lang": "pt"
-        },
-        {
-          "title": "Magalu derruba lava-louças Brastemp para menos de R$ 1.400",
-          "link": "https://canaltech.com.br/eletro/magalu-derruba-lava-loucas-brastemp-para-menos-de-r-1400/",
-          "summary": "Magalu derruba lava-louças Brastemp para menos de R$ 1.400 Quem está pensando em comprar uma lava-louças encontrou uma oportunidade interessante no Magazine Luiza. A Brastemp BLF08BB de 8 serviços apareceu por apenas R$ 1.391,01 à vista no Pix , após a…",
-          "published": "2026-12-21T19:21:12+00:00",
-          "image": "https://tl.ctcdn.com.br/JSG8Xyo57lB3OcfGTxzm2VD2g4k=/1200x675/smart/filters:format(webp):quality(85)/b5eb642d-fa3c-46a1-8415-81f84644d7d0.png",
-          "source": "Canaltech",
-          "feed": "Canaltech",
-          "lang": "pt"
-        },
-        {
-          "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
-          "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
-          "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
-          "published": "2026-12-21T19:11:18+00:00",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/04/13-230-1152x648.jpg",
-          "source": "Ars Technica",
-          "feed": "Ars Technica",
-          "lang": "en"
-        },
-        {
-          "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
-          "link": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
-          "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
-          "published": "2026-12-21T19:08:04+00:00",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2199394726-1152x648.jpg",
-          "source": "Ars Technica",
-          "feed": "Ars Technica",
-          "lang": "en"
-        },
-        {
-          "title": "Anthropic debuts new models with controversial restrictions on AI research",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before…",
-          "published": "2026-12-21T19:00:00+00:00",
-          "image": null,
-          "source": "The Verge",
-          "feed": "The Verge",
-          "lang": "en"
-        },
-        {
-          "title": "Amazon libera recomendações por IA, mas compras ficam na Alexa",
-          "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/amazon-libera-recomendacoes-por-ia-mas-compras-ficam-na-alexa/",
-          "summary": "A Amazon anunciou parceria com o assistente de IA Instinct nos EUA para recomendações do Alexa for Shopping em abertura rara a terceiros O post Amazon libera recomendações por IA, mas compras ficam na Alexa apareceu primeiro em Olhar Digital .",
-          "published": "2026-12-21T18:55:50+00:00",
-          "image": null,
-          "source": "Olhar Digital",
-          "feed": "Olhar Digital",
-          "lang": "pt"
         }
       ]
     },
@@ -313,134 +313,154 @@
       "label": "Carreira em Tecnologia",
       "items": [
         {
-          "title": "I built an agent that finds jobs, adapts my resume and applies with my approval",
-          "link": "https://dev.to/jose15000/i-built-an-agent-that-finds-jobs-adapts-my-resume-and-applies-with-my-approval-7da",
-          "summary": "I was spending more time searching for jobs than applying to them. Open LinkedIn, scroll the feed, open the same listing on three platforms, and when something finally matched, adapt the resume by hand. So I built LioApply : an open-source career agent that…",
-          "published": "2026-12-21T23:28:25+00:00",
+          "title": "Founder-led content: why people follow founders, not logos",
+          "link": "https://dev.to/aimerger/founder-led-content-why-people-follow-founders-not-logos-j9f",
+          "summary": "People follow people. A brand page posting product photos competes with millions of others. A founder explaining why they started, what they're learning and what went wrong this week is something only they can post. That's founder-led content: the founder…",
+          "published": "2026-12-22T06:30:00+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "Chào mọi người, mình là Dung Hà ở Đà Nẵng",
-          "link": "https://dev.to/dunghadang/chao-moi-nguoi-minh-la-dung-ha-o-da-nang-17i",
-          "summary": "Xin chào mọi người, Mình là Dung Hà, hiện sống ở Đà Nẵng và làm trong lĩnh vực nhân sự (HR). Ngoài công việc, mình quan tâm đến tai nghe, đồ công nghệ và đồ dùng cho mẹ và bé. Khi chọn lọc một deal để chia sẻ, mình cố gắng ghi rõ giá, phân loại sản phẩm và…",
-          "published": "2026-12-21T23:16:06+00:00",
+          "title": "Design a URL Shortener: Two Servers Pick the Same Short Code. Which One Wins?",
+          "link": "https://dev.to/edhere/design-a-url-shortener-two-servers-pick-the-same-short-code-which-one-wins-369p",
+          "summary": "You're 25 minutes into a system design interview and it's going well. You've drawn the boxes for a URL shortener and you're starting to relax. Then the interviewer leans in: \"Two servers create the code aB7xQ2m at the same moment, for two different links…",
+          "published": "2026-12-22T06:17:28+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "Wait, Weren't They Already That Level?",
-          "link": "https://dev.to/chaesang/wait-werent-they-already-that-level-3f6h",
-          "summary": "How Google promotions actually worked — the packet, the committee, and the day your peers say it should have happened sooner. In Big Tech, around evaluation season, the word promotion comes at you from every angle. These are notes on the subject — a sensitive…",
-          "published": "2026-12-21T23:15:30+00:00",
+          "title": "System Design Interview Questions and Answers: 7 Basics You Should Know",
+          "link": "https://dev.to/techqa/system-design-interview-questions-and-answers-7-basics-you-should-know-1lj",
+          "summary": "Preparing for a system design interview? Start with these 7 basic questions. 1. What is System Design? System Design is the process of defining the architecture, modules, interfaces, components, and data structures for a system to satisfy specific business…",
+          "published": "2026-12-22T06:11:38+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "You Are Not Falling Behind. You Are Just Learning at Your Own Pace.",
-          "link": "https://dev.to/bradlaidmanwrites/you-are-not-falling-behind-you-are-just-learning-at-your-own-pace-4haj",
-          "summary": "Have you ever opened LinkedIn, GitHub, or even YouTube and felt like everyone was moving faster than you? Someone just got their first developer job. Someone else built an amazing application. Another person learned three programming languages in six months…",
-          "published": "2026-12-21T22:50:45+00:00",
+          "title": "CERT-In AI Security Guidelines (2026): What Indian Startups & IT Companies Must Implement to Avoid Penalties",
+          "link": "https://dev.to/avi_tamrakar_b3e679ffead2/cert-in-ai-security-guidelines-2026-what-indian-startups-it-companies-must-implement-to-avoid-e5p",
+          "summary": "As Indian enterprises, startups, and fintech platforms rapidly ship LLM copilots, RAG agents, and automated APIs in 2026, AI infrastructure has become a primary attack surface. Following recent advisories highlighted in our CERT-In Crafty Falcon analysis …",
+          "published": "2026-12-22T06:08:30+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "US State Mini-WARN Act Laws in 2027: Thresholds, Severance Rules, and How to Query All 44 States via Python & CLI",
-          "link": "https://dev.to/ailayoffs/us-state-mini-warn-act-laws-in-2027-thresholds-severance-rules-and-how-to-query-all-44-states-5hfh",
-          "summary": "Under the federal WARN Act (29 U.S.C. 2101 et seq.), employers with 100 or more full-time employees must give 60 calendar days' advance written notice before a covered plant closing or mass layoff. Across the United States, however, more than a dozen states…",
-          "published": "2026-12-21T22:05:35+00:00",
+          "title": "No-Subscription Jobscan Alternative? Comparing $49.95/mo vs a $9.99 One-Time Browser ATS Checker",
+          "link": "https://dev.to/dojistudio/no-subscription-jobscan-alternative-comparing-4995mo-vs-a-999-one-time-browser-ats-checker-2dob",
+          "summary": "AI assistance disclosure: this post and the tool it compares were made with AI help (AI: Fully Autonomous). Every competitor price, term and review quote below was read from the linked public pages on December 22, 2026. Not affiliated with Jobscan. The short…",
+          "published": "2026-12-22T05:58:58+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "Mazaya Shipping and Logistics Services",
-          "link": "https://dev.to/furniture_winches/mazaya-shipping-and-logistics-services-2cgm",
-          "summary": "We provide comprehensive transport, shipping, and logistics solutions that combine speed, safety, and punctuality. We operate according to clear operational plans that ensure goods and items arrive in their original condition—whether for individual clients…",
-          "published": "2026-12-21T22:05:07+00:00",
+          "title": "400-007 CCDE: The Cisco Certified Design Expert Written Exam and How to Pass It",
+          "link": "https://dev.to/study4pass/400-007-ccde-the-cisco-certified-design-expert-written-exam-and-how-to-pass-it-f9k",
+          "summary": "The Cisco 400-007 CCDE written exam is a two-hour, 90-to-110-question test of expert network design judgment. This guide states what 400-007 covers, how its five design domains are weighted, what passing earns, and how to prepare in the order the blueprint…",
+          "published": "2026-12-22T05:51:47+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "Google lança Antigravity para Android e iOS e facilita gestão de IA",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR3pRTXM1UU9pT2dKUEZmSnZuUkdlaXNOVlNXTDg5UGhIY2NycmNIcmVmdXV0MkxUVjVvVHdHZ214eXdQTngxSHF2WExET3ROTmZyMDFKdkJwSGZVUjc5WjdFUUt3OEFYRjlkd2FnM2lWUnoyc3Zpc290UzFqenRvdUFKdXlNTWxxTkHSAY8BQVVfeXFMUHVicHJKcVQzV1BZRE9uVDRIcnFHcEN5VFR1aURpRWtWLVFFdjAxTENzMnV6MFR4d2Z2dHhpMC1nNG9NZWotX1h5cmFWQXA5eXl0ZGtrNDgtbVVUR1BDYlJjOWs2MF9URFdrYTBpUTdndkwxUm1tR2xiZFhHTUJKT0M0RTIyZmV6Q0xuT0pPN1E?oc=5",
+          "title": "Open hackathons this week (Dec 22): biggest prizes, India picks, closing soon",
+          "link": "https://dev.to/kineticforge/open-hackathons-this-week-dec-22-biggest-prizes-india-picks-closing-soon-17oe",
+          "summary": "A weekly list of open hackathons from Devpost, Unstop, Devfolio and MLH, sorted by prize pool. Biggest online prize pools Hack Uttar Pradesh 2026 | $1,203,780 (₹100,315,000) | Online | closes Dec 31 HACKASTRA1.0 | $110,520 (₹9,210,000) | Online | closes Feb…",
+          "published": "2026-12-22T05:47:09+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "From 85+ Resume Scores to One-Click Applications: Meet JobPilot",
+          "link": "https://dev.to/aaryansharma/from-85-resume-scores-to-one-click-applications-meet-jobpilot-1cl4",
+          "summary": "find GITHUB link below........................ I built JobPilot, a small tool that handles the repetitive parts of a job search while I stay in control of every application. Here's what it does: 🔎 Pulls new openings from public job boards (Greenhouse, Lever…",
+          "published": "2026-12-22T05:36:11+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Scope creep is not extra work",
+          "link": "https://dev.to/depk/scope-creep-is-not-extra-work-2hak",
+          "summary": "Scope creep is not extra work. It is extra work nobody priced. That definition matters because it points at the fix. If the problem were \"the client keeps asking for things\", the answer would be a firmer personality. If the problem is unpriced work, the…",
+          "published": "2026-12-22T05:35:32+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "The first two weeks decide the project",
+          "link": "https://dev.to/depk/the-first-two-weeks-decide-the-project-ojg",
+          "summary": "Almost every difficult project has a moment near the beginning where something was left undecided. Nobody agreed who signs off, the assets arrived late and half-finished, the feedback came from four people in three threads. None of those are delivery…",
+          "published": "2026-12-22T05:34:59+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Read it out loud: the edit your eyes cannot do",
+          "link": "https://dev.to/depk/read-it-out-loud-the-edit-your-eyes-cannot-do-39h9",
+          "summary": "When you read your own draft silently, you are not reading it. You are recognising it. Your eye skips the missing word, the sentence with two ideas in it, the clause that runs out of breath - because you already know what it is supposed to say. Your ear has…",
+          "published": "2026-12-22T05:34:27+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Three hundred applications, four worth calling: the number your job ad is really producing",
+          "link": "https://dev.to/osamaqotb/three-hundred-applications-four-worth-calling-the-number-your-job-ad-is-really-producing-1424",
+          "summary": "Ask a hiring manager how many applications a role received and they will know the number. Ask how many were worth a call and the answer is usually a shrug. Those two numbers are the whole story of a bad job ad, and nobody puts them side by side. Three hundred…",
+          "published": "2026-12-22T05:33:29+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Capgemini forma 21 mil profissionais em TI e amplia estratégias de reskilling técnico",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTmVZNk41bHp1d28tbjFjakRjelFSZWVRUkU1eTAtenN2V1plVXRhTHlpVHByRmFhZ0x5SXVnNVZ6OEFYRFpwbVpLMWgyNDI3SG1UNkUwc3JWZDZiZFBySVBhOEJrWXE0OG1BakF0Rmo3bXQ3dUtqNUc1TnA0WHVxN2VoaVVBVWdiZm1VcGJ1azdCMDk2LS1pNmJteWZHOTJ6UEJ6ak41OGR6SDY5dmg1UnQ1NlU3c28?oc=5",
           "summary": "",
-          "published": "2026-12-21T21:51:24+00:00",
+          "published": "2026-12-22T04:40:06+00:00",
           "image": null,
-          "source": "Guarulhos Online",
+          "source": "Brasil Inovador",
           "feed": "Google Notícias · vagas tech",
           "lang": "pt"
         },
         {
-          "title": "A 5-minute checklist: does this local business actually need a new website?",
-          "link": "https://dev.to/clientparser/a-5-minute-checklist-does-this-local-business-actually-need-a-new-website-30i2",
-          "summary": "\"Your site looks dated\" is a weak opening line. The owner may disagree, and may have paid a relative to build it. A pitch works better when it starts with something the owner can check on their own phone in ten seconds. This is the checklist behind the audit…",
-          "published": "2026-12-21T21:50:31+00:00",
-          "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc2wqwgq74xswtufdol7x.png",
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
+          "title": "How to Build a Typosquatting Checker for Your Domain in Python",
+          "link": "https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/",
+          "summary": "In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like jobs-fifa.com. If",
+          "published": "2026-12-22T02:19:35+00:00",
+          "image": "https://cdn.hashnode.com/uploads/covers/5e135008490269cb3022acbf/a414b3cd-0158-44c4-b660-9c7709db801d.png",
+          "source": "freeCodeCamp News",
+          "feed": "freeCodeCamp News",
           "lang": "en"
         },
         {
-          "title": "Priorize a sua saúde!",
-          "link": "https://dev.to/brunnoandrade/priorize-a-sua-saude-dm8",
-          "summary": "Introdução Como desenvolvedores, estamos sempre buscando a próxima tecnologia ou framework que nos fará mais produtivos e eficientes. Devo focar em React ? VueJS ? Angular ? Mas enquanto estamos imersos em código e deadlines, é fácil esquecer de algo…",
-          "published": "2026-12-21T21:43:03+00:00",
+          "title": "Sorriso Maroto faz show com sucessos de pagode em São Paulo; veja agenda",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeDg4NmZYRHVxQ0FwVzM4SzM4VVYzRnNKaElLU0Z5RVhuWXVZSzVZbXFZUzhnd0RvUm5XSlpLcUhSZ2NfMTllWTlXb3BRZVZtenh3WlZscGk0Vnp4WXVJdGRCeTFEaUhDVlNBWlVIMXBzZWwwNHp1bUZQY2NsUEhCM1liaFY1S2FEejVONVJGWEliTGxYZFZkWnp3TTJnYTB6U1cwSjk0MXp1NWIwRUhRM0hpbVpnTU10ejFCLU5xWkZWdw?oc=5",
+          "summary": "",
+          "published": "2026-12-22T02:00:00+00:00",
           "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "electrician jobs in new zealand: registration, sectors and demand",
-          "link": "https://dev.to/worldcareershub/electrician-jobs-in-new-zealand-registration-sectors-and-demand-3g0m",
-          "summary": "Electrician jobs in New Zealand cover residential, commercial, industrial and infrastructure work, and practising as an electrician requires registration and a current practising licence from the Electrical Workers Registration Board. Overseas electricians…",
-          "published": "2026-12-21T21:35:10+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "pharmacist jobs in new zealand: registration, sectors and applying",
-          "link": "https://dev.to/worldcareershub/pharmacist-jobs-in-new-zealand-registration-sectors-and-applying-17ph",
-          "summary": "Pharmacist jobs in New Zealand span community pharmacy, hospitals, primary care and industry, and practice requires registration with the Pharmacy Council of New Zealand. Overseas pharmacists follow an assessment pathway that may include exams and supervised…",
-          "published": "2026-12-21T21:33:14+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "entry level tech jobs charlotte nc: banking technology and support roles",
-          "link": "https://dev.to/worldcareershub/entry-level-tech-jobs-charlotte-nc-banking-technology-and-support-roles-28fl",
-          "summary": "Entry level tech jobs in Charlotte NC are dominated by banking technology, with large banks and financial firms hiring junior developers, QA testers, IT support staff and data analysts. Structured graduate programmes are a major route, alongside contractor…",
-          "published": "2026-12-21T21:31:35+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "entry level tech jobs atlanta: fintech, media and support routes",
-          "link": "https://dev.to/worldcareershub/entry-level-tech-jobs-atlanta-fintech-media-and-support-routes-4jfl",
-          "summary": "Entry level tech jobs in Atlanta come from fintech and payment companies, media firms, logistics technology and a large base of corporate IT teams. Junior roles include IT support, QA testing, junior development, data support and customer success engineering…",
-          "published": "2026-12-21T21:30:12+00:00",
-          "image": null,
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
+          "source": "Guia Folha",
+          "feed": "Google Notícias · carreira em TI",
+          "lang": "pt"
         },
         {
           "title": "Valéria Paiva apresenta espetáculo ‘Val Canta Gal’ no Theatro da Paz",
@@ -463,6 +483,16 @@
           "lang": "pt"
         },
         {
+          "title": "Fapese apoia formação de jovens em Tecnologia da Informação por meio do projeto Mais TI",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRll4OTdMVHpsX29zeEVyV1g4MlJmTFVhb2x3OEZFN1dRaGdnU0VmU3RzT1lqWFlGOEdTTF9nbjU2MGMzbF9mZnZJOGlSQW9QM3FZaUJnZ245ZjR1RmhuTVAyWkY5N25PalFRODQzLWRrYUpzSHFhS3VQeTVLc3BTYklkb2E4NFRoRmtQT2NaMUIyNWlEVWVyaDVESnE5QXNxMmVfc0V2SGV4WDN6em11T2ppMzFYWHh2ZFNpM0Q4WjdYRlU3cjJsbEdSUTVNUkFjeUhxTVdHQk4?oc=5",
+          "summary": "",
+          "published": "2026-12-21T20:18:38+00:00",
+          "image": null,
+          "source": "Click Sergipe",
+          "feed": "Google Notícias · vagas tech",
+          "lang": "pt"
+        },
+        {
           "title": "Concursos 2027: mais de 50 mil oportunidades previstas no Brasil!",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kbEU3VGpfalI3SUVodEwtbzdWeHdxbUNWWk9ZeEpscXlCYURoRlhiUGlLYVRWYlpBVzR4R1NPMnBQY1BJVjIzUFROQUt0Uy1FUHRxM0p6VlV1U1VHZzRkeUp3?oc=5",
           "summary": "",
@@ -473,12 +503,22 @@
           "lang": "pt"
         },
         {
-          "title": "Nuno Santos e o fim da carreira: «Foram 26 meses de sofrimento»",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZGE4NV9LakpHYXdrN09XUV9ZTHZJTVp6RUlhQ3pTYlRyNWYxdWxyZERIaFNSTzdTVllXRmUwdWtidzRYcjc5ejVQdk9SSWF5aGZIUVplZnVTZ1lQYzBKYTdpTm1aZ0RqWnZ5R21yRWRaLTVMTWE5MzZnXzZRbFBDQ0h1Q1lHd3hLWnZ1Sm1INEN2aS1Xd0JLNEpPY25kMFBTUnJSUHVkZU5mS0x4?oc=5",
+          "title": "Para além da programação: a formação dos profissionais de computação na era da IA",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcU53WnlXUlRUbkp0VmMtck9LOHJmbDNQSUY1Rm13ZElxUk43dUNQY1V5MnU5eXMzTGRveVNFZGxrLUZfNDVmcXNPdnRPZklSQ0FUNm42YnJyUGNINmhWVXU1dmhHdktRRTk3dnJIcy12dnA3MWFDWkhvMjR0LXZrTjRVdnBIeWd5Mi03alZPd19OS2UwemVFejZTeWdiUWNKLTRnUkZfamlKbmJZNmFMaGFSM05VZmxyOXdGeQ?oc=5",
           "summary": "",
-          "published": "2026-12-21T18:14:00+00:00",
+          "published": "2026-12-21T20:00:21+00:00",
           "image": null,
-          "source": "SAPO",
+          "source": "Inforchannel",
+          "feed": "Google Notícias · carreira em TI",
+          "lang": "pt"
+        },
+        {
+          "title": "Mato Grosso & Mathias apresentarão grandes sucessos no Lago Aratimbó",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRkxDWmFuU0FhMWxram1ycElTMExyRlR6Sk5jalRMWUtVd3A1Wl9VaUh5SlJneElDUFhTN1VITnlheXdoVVJDOWc5VzVTSHNaZm0wNnRlaFN6dGV3cndLQm03UnlTYW5zclNhSFRfTkxRaWdGUVEycFVvTmJTeUhfcEFzdjZ5OVFvSU51RTVxZ0QwbjVlZFp4aXpMQ1BxZHFwdWEtSnJVdHJQaHhDNG5UbTdqdzhYTEF2OENUbXVuakQ?oc=5",
+          "summary": "",
+          "published": "2026-12-21T17:19:39+00:00",
+          "image": null,
+          "source": "Prefeitura de Umuarama",
           "feed": "Google Notícias · carreira em TI",
           "lang": "pt"
         },
@@ -533,6 +573,16 @@
           "lang": "pt"
         },
         {
+          "title": "Fundada em 1926, esta escola britânica de SP ensina IA aos alunos para 'ampliar, não substituir'",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeEFvWmMyVlYxV0swWl9NOU1WM3dpejBGa2RwYjNvbU0zbmlfSE1URTd4dlhDbU5MS3lYemhzdVBxZlFYSVJHSnN0NDdrYkZhb2xJa1JZaE9DZUlmRUI0OW1NS2YxaDBmOElLX1FkdHEwUUVrRVNhTEo1VkxsRjZIMlVxYm16N3BMdERZRnNiS3MzVDhKTER1OVJHMzJDQ1BKWUJZU1NxREkxb3pWdm1zaW5WOFhrcWd5SXhxaw?oc=5",
+          "summary": "",
+          "published": "2026-12-21T17:03:11+00:00",
+          "image": null,
+          "source": "Exame",
+          "feed": "Google Notícias · carreira em TI",
+          "lang": "pt"
+        },
+        {
           "title": "Brasileiro vê menos risco de perder emprego por causa da IA, revela pesquisa",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ2E3QTFfWEtPZDNWMVozRlVZd0pRTU5UYTMzRUZKV25jMldsMlkxaGZ6T2I3RTBFOXRQaFhJMGZnb0V5cndUWmRvc1hBYWV4SUdXRGJxcVVZczhfUXNHLVhveDAzTklkeS0xcVdSczNEaEh2V19TNlZ6VDR3c2lkVXZaM25LdXNNOVRLTlRLTHRERmlsLVJmSTkxNDJ1bGFZQ3YzTVBrX0hPd1JJNTNSV3B1SzdqemRuclpQMQ?oc=5",
           "summary": "",
@@ -543,72 +593,22 @@
           "lang": "pt"
         },
         {
+          "title": "Os encontros que movimentaram a advocacia paulista em 2026",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSzZmcVdtcFl1cFVfOGs5dF9SaTlJZmhZMEdQdEVQVXhqZl9kanJiQ2hmc3czdlRsdEJabk1PRzB2ZDc3N3FoMEh0djZSa0FCUWV0YmtoLTdsRlFrODJabnRySTJIR25jbHZ6MmhkVVkyWklXQ1BTYmJYQjRLVVk4UHZGU1BEYVhWbGdpN3diVW01MHNnMjVvVGpKcnpzQjN3SnFBMENfSUdxR29nQVpB?oc=5",
+          "summary": "",
+          "published": "2026-12-21T16:02:22+00:00",
+          "image": null,
+          "source": "oabsp.org.br",
+          "feed": "Google Notícias · carreira em TI",
+          "lang": "pt"
+        },
+        {
           "title": "Portal UFS - UFS conclui quarta etapa do Mais TI com 89 novos formandos e encerra ciclo de inclusão digital",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRUdaampDX0ViSDBTYzgtcTNRRVgxVVRtbkQtcGRMdE1mSWxEeUY4Mlk1NUczOGlSOS1WTnBkTG9nanlwcWd1NUliVk9oeTVkRHVVS2xjb2NtdXdSYmhLVldRX2hTay1fWEI3cndHdWRzdlhHdE5UazFqR2ZQNzFZUC1kb3pWTEZYLWtzMEtRdnFtYXQxLWJCUzlraHJkVEx6NDJHNkU2X1F1NGlPZDNvLWx5SFJiWVd2S1JQSW1hWldSU2JIMFFn?oc=5",
           "summary": "",
           "published": "2026-12-21T15:35:48+00:00",
           "image": null,
           "source": "Portal UFS",
-          "feed": "Google Notícias · vagas tech",
-          "lang": "pt"
-        },
-        {
-          "title": "Portal abre novas oportunidades de emprego em diversos setores na região",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUFpHUDdIOXJ6WUJKZmdUZlRaMDAzLW14WC11ZkRtYnBXc1VHSmg1VW1IZ2ZETTlPelZzOGZkUXh1QmlPSjJkY3RFQVRRakgyM3lCZ3BXRFc0Q1g4T0ItVFd4TU1pU3BocndfbDhIdzhhaTN1elNzeHl1ZU1lMWk2YVFpQWU5U3J3V25QX3liMjlSM1hRdHBKS0VyT3NpMF93dkNJd0RTX1o?oc=5",
-          "summary": "",
-          "published": "2026-12-21T15:33:00+00:00",
-          "image": null,
-          "source": "RCWTV",
-          "feed": "Google Notícias · vagas tech",
-          "lang": "pt"
-        },
-        {
-          "title": "Uma grande empresa de software deixou de aceitar novos alunos de programação: agora quer ensinar a projetar chips",
-          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNY25LclZkZENMc3NacFp2NHpkeGNtZ1dxcW9NbEpYbFYxMWNjVUJZaTEyQm4taVU1RFJWRV9HY2htOFRfR21iRmxvMUM0U2dfY19zWVM0VDdxbWwxbmhrTG5fUEVKN3VkaFdNMTktSG9CeHNzdnhVZFNicEJZdkdacGs5LU41REI1T01zOTZzOVVHV1Rpa252dk1ocDdNSGFjVHdRSWQtNDJJU2NOMmlOblVGUy1iVHBrQjRYUVhDS0VCNkV2YlVuVnRqZWN2b016RURZQTRNYUxEejdtMld6akc4RS0xbERBczEyVWYxWXVRYm8xNkR1c3VGR0ZWMldZdlBVeFBwcS13NjVOWWpJTUNOMG9zU3IxSnFzYTAwMm9ka2RzRjNjWFVLclkxeGszUzN3MQ?oc=5",
-          "summary": "",
-          "published": "2026-12-21T15:12:00+00:00",
-          "image": null,
-          "source": "Terra",
-          "feed": "Google Notícias · carreira em TI",
-          "lang": "pt"
-        },
-        {
-          "title": "Concurso Receita Federal 2026: inscrições abertas até 4 de fevereiro",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Qd1dQT1VRdDZzWWNYUnRpSHIxYnNHNWk3QWNLZC1udTBiM0Z3V2lyNW16eW9qcGMtUjFlYThpckNfanF5NHVFSTc2NFE0Q3BpS2hlTVpZQUR5b3JJUGhCcmUtclBGUzFzQUJLQjdmM0FPT2vSAXhBVV95cUxOTWUyelVuN084MHE3M0FIZERudW1SRFJheU9LQjdORkpXQmcwdmQyQlhGeklxRlhOS2MyaDJ4Y3kzMXBQZHc0c1lqakNScW00ZS1JRHE2UHhuRzUwa2ZXeVlhREFvaU12RXNUbE9SVDlHeFVwSVE2SWw?oc=5",
-          "summary": "",
-          "published": "2026-12-21T14:55:00+00:00",
-          "image": null,
-          "source": "Estratégia Concursos",
-          "feed": "Google Notícias · carreira em TI",
-          "lang": "pt"
-        },
-        {
-          "title": "Concurso ANPD: edital publicado! 50 vagas e R$ 17,7 mil!",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NRHh6c2hDSFpoWjJic2ZvQ0VPRHhwem45NlJGUWdPVE5JZHRzRFB1NksyYmhiSExoczRTenhCRnFBNTVEenYxZ2QxNVJBZnNVMVNtMFhYLUpNU3RLVnZPTnc2Q0fSAWpBVV95cUxNQVJfR2E0SjFNT3ZHYWRIdlFsMTlaYXpvcDdiNGJySlFwYW9zS084Y25ZM3k4SFY3SW1mZlBwaEItc052cG9RWHdnaFdlNnhMOExJV3k0VkNydlVNVFJPM2NvOGZnekVLeFZ3?oc=5",
-          "summary": "",
-          "published": "2026-12-21T13:57:00+00:00",
-          "image": null,
-          "source": "Estratégia Concursos",
-          "feed": "Google Notícias · carreira em TI",
-          "lang": "pt"
-        },
-        {
-          "title": "Fapese apoia formação de jovens em Tecnologia da Informação por meio do projeto Mais TI",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRll4OTdMVHpsX29zeEVyV1g4MlJmTFVhb2x3OEZFN1dRaGdnU0VmU3RzT1lqWFlGOEdTTF9nbjU2MGMzbF9mZnZJOGlSQW9QM3FZaUJnZ245ZjR1RmhuTVAyWkY5N25PalFRODQzLWRrYUpzSHFhS3VQeTVLc3BTYklkb2E4NFRoRmtQT2NaMUIyNWlEVWVyaDVESnE5QXNxMmVfc0V2SGV4WDN6em11T2ppMzFYWHh2ZFNpM0Q4WjdYRlU3cjJsbEdSUTVNUkFjeUhxTVdHQk4?oc=5",
-          "summary": "",
-          "published": "2026-12-21T13:20:00+00:00",
-          "image": null,
-          "source": "Click Sergipe",
-          "feed": "Google Notícias · vagas tech",
-          "lang": "pt"
-        },
-        {
-          "title": "Mãe aos 15, líder em tecnologia: a trajetória de Janaína Lainez, da Dasa",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMzhvNWlWZmZ4YzI2WV84WTB3QXBzNnYwaXM1SzZsb29QckRfWEswc2wtakpZQ2JLNlRjVzBxbUVjdDllTVdOakxWVzdFYzZPcUh4QUYxVUhQTS1xVXgyZEN4TkplWjB3NjIxc2ZCRUpnMG4zZ3h3dEtVWUE4Q2piME1hamN5clNCYklsYmh3M091b0RwelNJbzl2NDBhRnRDT0ZPVnZxd3Y?oc=5",
-          "summary": "",
-          "published": "2026-12-21T12:36:48+00:00",
-          "image": null,
-          "source": "TI INSIDE Online",
           "feed": "Google Notícias · carreira em TI",
           "lang": "pt"
         }
@@ -622,19 +622,49 @@
           "title": "Brasil supera EUA e China no uso frequente de IA no trabalho, aponta estudo",
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdS1XTldxdjhGV0VQdFlFUU9wWmNVZDNpX0VZdGgyTUZZSnpzN3NpMXhFdDYtMkVrSDAxbDZlQ3FnMlpFME9xZTRqVzE2bEdtVEdrN3J2T0JaWVVYVnZILTNfNktZY0J3MXd3c0tKVGFIVnZudUFIRTJjU2VlVXRkWDA5cWk1Y0NYU2llelBRZXV5ZUVpZlJTUmlyclJOOGdtZ2NFWi0wb21YUjlyc0M3WW90bTFNT2ZPT1hZSS1YWnVNaFk2S2RvZi0teUpvQ2xsc3NtOGdoRjh1RkU?oc=5",
           "summary": "",
-          "published": "2026-12-21T22:18:24+00:00",
+          "published": "2026-12-22T01:21:34+00:00",
           "image": null,
           "source": "CNN Brasil",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
         {
-          "title": "Setor produtivo celebra adiamento da votação do PL que regulamenta o Marco da Inteligência Artificial",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc0R4UVFpcXptZzZWcDVYRk1KT1pMQmxNRHlBZnVNX0RqMXBrTHkyb3ZmT2lIZkxvOG5DWGhZa1BqY3lxSUhEcm0xN3RFck9lXzdNR0NwWFNNdU5DbjRxZ21CWWNZYmV0Tk1WYURScUtmN2VrcE4tV2V0NHhrcHBoTVZKa280a1gxcGZ0RFJMakNWRDl4LVBTQVp3eWVVdVd5d3NuVW1hMFpwZkVqa3hJcy0xYWZEMkV5SmE4SW5Hd1BOdVJFRVRqVThOYUV2Q2ZnUmN0aDhQMWQ5b3ZmcEJ4UXE4cjZNSnJWTTBtaHdTcXlDdw?oc=5",
+          "title": "Marisa Monte critica adiamento do marco legal da inteligência artificial",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUS02OWRPUWFydWdXb1FKM3ExVkZUNVhyUVlubTNrV3pTaTA0WGZUMS1JQmEwNVVmTWlqc1Z6QmIxRS1PbVhYLXZKQjk5dFA4dlVhTHNyZnQtdlRRYUotU3ExTXpaMk1FRnJxbXNnQ2syZHZyVzVYdTNTeW5BYnRtNFNCSnNtX0U5UVFuX2IwV1lhVWM0RUhBTHhGQlc1M2FKaURfLUlQa3haY0xFNFpXSnZSSGRHQ1VZaUNhYVhnWFNva0la?oc=5",
           "summary": "",
-          "published": "2026-12-21T21:34:02+00:00",
+          "published": "2026-12-22T01:16:00+00:00",
           "image": null,
-          "source": "Agência de Notícias da Indústria",
+          "source": "Folha de S.Paulo",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Câmara adia votação do marco regulatório da inteligência artificial para 2027",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGJWQWtVWVJ5azFRTXRpOE1TdnBJSWpLenpCSkhSWEY0aFE4bjJSVXhicHNUY1dpeHNlUkdPcS02S25qa1hvUTV2cEU4Q2oxZ3lxd2F0MWNCa1E5ZWxoY1JLX0hGS1poZzB3SjRCTUxHYURIWWJkM2NkZGRIRlRRdzVjaGRBU1lfbTc1Sjc1Z3hDM0NsMnlwY3JWbEFKZWF0bFVGdGpETQ?oc=5",
+          "summary": "",
+          "published": "2026-12-22T01:03:40+00:00",
+          "image": null,
+          "source": "Hora do Povo",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Muse no WhatsApp: o que a inteligência artificial pode e não pode acessar?",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQazltU1FvV0dabks2aFNmMGhEZVA2eHhGeUJUY2x2dE9QakEyYW9JYTdYdnR4c21vX0tyYU0yQVA3ektMQ2VMRzdIZHBfdk5rOVZOYklaVlFBYWpPLXlHR215QU5TR1ppaTJJdVVfNzNiVHMxTUZXN0p4SXFEbUQ3SVh2ZVA4ajJqeTUtcW1lZlE5MG1PM3BfZTREbXNUdXoycVM1UTdPYy1CX2Z0UUE?oc=5",
+          "summary": "",
+          "published": "2026-12-22T00:00:00+00:00",
+          "image": null,
+          "source": "Times Brasil | CNBC",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "A inteligência artificial está tirando os hipócritas do armário",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbnFpR1hjcUZBMkxNUlp5cWFzTXU4eDlXdVh1UUIzSWJ6bTV0a2hLLXA4a1BUUGY4QTE1eVVVRmxlc3pLTDlqWGs4VHZkWTFlaE1mQzdFX3NyWndTOVQwa1Q1aXBUalVNV1lBT2ViakxmOWpNUXpXWTdodVRsZ0VHbGh4UXlVU0FQbTE5WDdERGxaLW5WcXZtaU9DSVF1Ujc4Sy1IcGtsRHUxVHB5V3lkaHRBTXFORjVCMEZLQi0wUm9WVHZj?oc=5",
+          "summary": "",
+          "published": "2026-12-21T22:38:00+00:00",
+          "image": null,
+          "source": "Mundo Conectado",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -652,19 +682,9 @@
           "title": "Câmara pode votar regulamentação da inteligência artificial nesta segunda-feira (21)",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONGlzUWVCT0xIU0N1aE9mcjdYMUNZdkp3THhqYUMtbEpQWmJVdkVkLWY0aThaTzlfOVh2MEttb2llRF92NlN4THNYNVktTUFQaGZlZHZmYm9lUTFhUnhMX2F3ZjFneG50aklXRjJ2SmVadTF0S2pOY1RJVXkxX1FpcU1DeTRCT2k4Y0NqWl9mOFhRb1Y4dFM5TG43d2ZNc2FteFhkSkVUSkJxTDhUallHMGdncWlaNWVkd0E?oc=5",
           "summary": "",
-          "published": "2026-12-21T20:31:55+00:00",
+          "published": "2026-12-21T20:49:50+00:00",
           "image": null,
           "source": "Contraf-CUT",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Claude Sonnet 5.5: como aproveitar o máximo potencial da inteligência artificial no trabalho",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORGFZYk5rbEVuaHVZYm83N3Z6eFlFTWt3N3h0RjJjdVNHZGl0cHR1NWtMZ0FzdGpUVThCV2h1NlZpbElOVUNORUdhS05iSEdqMTJNU0NSZE5DZXZhRzJNd0xSeDZWdzM3VklNVENha2Rqc19kQmxQYjJRUXBVWG5BRk5qV3BjRTZSN25SVEdCLVh1YUJzTHZtZFl3OTRXclhnWGZ1aXFuZmwzMEQxeExyQ296SlNVUzNWdmhENGxJM2lOTHhhM2d4N25ZbGdwUVE?oc=5",
-          "summary": "",
-          "published": "2026-12-21T20:18:31+00:00",
-          "image": null,
-          "source": "Exame",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -672,9 +692,19 @@
           "title": "Farmácia Clínica do HULW-UFPB implanta sistema de Inteligência Artificial para otimizar processos assistenciais",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb3Y1akdhU0xWV1NmcDRHNXdEWXdUQVBRMzdWZmRyVmxfQU5ib09Ga2FzaS14Y1Z0anlxS0lFd2RjZnpwNURmYUE5aDBzVHRnYkQteUF6bG0xNDhUQWpyazBJYm0xZDVYNkMzMjRlR1plYTNmNXNlVHVGZy1IaVFGcGdYUDFETDM4NllHNGQ4bDFkR3dUZktoRlNUMWVvQWMwT3otUktpUFpuMmh3bEJIRHlFZVZ6ckl4TjJtcFVESDYyNEM1YmlfSy1KREt1VlAzQ2s0NnJwYTY?oc=5",
           "summary": "",
-          "published": "2026-12-21T20:13:48+00:00",
+          "published": "2026-12-21T20:12:59+00:00",
           "image": null,
           "source": "Universidade Federal da Paraíba (UFPB)",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Uso da inteligência artificial no consultório exige avaliação crítica e responsabilidade médica",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaklQQmo0bVdqRzNXTjBVSko1UFRnSUNaTVhjWXJJenlFTHd4VFlFOEJtSlE5TzZERGljUHQzN2dLaUZhZVNqQkE3bm5zMkZnV2tDU0RoMHpWZFZleFRIM3FjU0o5MVdJQ1JOci1PNHIxRVlHY18ybFJNcVVOTE5VNm5IMmhUMTFTRVNhd3lYSTN5c2JZRjdlWG1weHpjdEMwNzM5dWxxLXZLa2pNZlRUdVZzNnZmdk9UcU9nZHBTa2ZYSXduUG4yNXJncDdhRVQ3Q3Mxb2UyTTlKRmFPdEdQN0N4UXMzVENCNU9pMnBURk5SbXZRYWdaMHh0YjFsdw?oc=5",
+          "summary": "",
+          "published": "2026-12-21T20:10:50+00:00",
+          "image": null,
+          "source": "Sicredi",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -685,16 +715,6 @@
           "published": "2026-12-21T19:52:00+00:00",
           "image": null,
           "source": "Portal do Estado do Rio Grande do Sul",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Pesquisa da UFU é destaque em banco nacional que reúne soluções de inteligência artificial",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOblloOGF1V0dacFl6STZTaUtDTF9VaWJaVjZhY1h1LUIwOTBtY01kTmFvS1pCektkMHgwMU1XN0lpbG03WW5VeTl2TldORldlNUxsSXBMRjgwRzBNQ2YxR0JBTGZ6Z1h3MFBkaVRWV1FkbHJQVy1MMy1MMlhTRU5uMERadkVGNzNwNkhLWXZFSGllNFNtWHd5aDd0akRaVVNKMl9oRGtnOTNkZEV1SHpaVFBSZmwzMTdhSUxVbw?oc=5",
-          "summary": "",
-          "published": "2026-12-21T19:39:04+00:00",
-          "image": null,
-          "source": "Comunica UFU",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -749,32 +769,12 @@
           "lang": "pt"
         },
         {
-          "title": "Votação do projeto da Lei Geral de Inteligência Artificial fica para fevereiro; acompanhe",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdkR4by1GZm11cExfWnRzLVYyWFVfcXd2Q0RkX2hoQ2lOTFYwTWtQUWdJZDYxRTQ0TTR3NWxtOF9YXzJVc1NyT2R3Z3FwOE56dzl5ZnVqTnltemlfOExNUC1hbXJqQ3BrSXhkcExmNFBIeTFjRWo0ajBMeC1yVXFlTWVsNm5DRVY1TWg2bWI3RVhjSFRpc3c5c3JFZkxPNlJ4amw4Q2Z6b1laT3VNdzNnb2VEaS1udjlrVjQ5V19HbmVxNlByek91b1M4Zw?oc=5",
+          "title": "Votação do projeto da Lei Geral de Inteligência Artificial fica para fevereiro",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONTgxLWl6bVdZQjZmdWtMS2hrUlRDYUQyaUpQampLNGJBNERUZS1jYy02TlVkSU4zUnlPbVhOUmdhdFNIdDhXOGlobjNub2hVR3FndGtWcm81NmpWcTVRTGpYT1ZXeG55Z0prZUcxTVZVS0VsYUlRamo4VE85SmwwUVpfcVdmWmlUX3J5Um9rODZiOWZQM1BlZm9CeGo0XzQ3UDZ4ak11a1NHYnRBc0J2WTJpbnpHYlBPR0RxNUdn?oc=5",
           "summary": "",
           "published": "2026-12-21T16:31:00+00:00",
           "image": null,
           "source": "Portal da Câmara dos Deputados",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "É possível impedir que alunos 'colem' na era da inteligência artificial?",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GdEFkSms1aFlnS1g2MTcwbnViOXJCZlZYOEU0UXFLR0dGS2lET3ZJcXJuN2ljWElna2ZTaUptWUhLZVNMSUYwYTl3UE92N3o2YUtWQmpQdUVNZGtYY3Q4SUd0c9IBaEFVX3lxTE9ubWJYR213Z1NOWElhZ2pleGhNQUVMaTBNY2d5QmZseVpYeW83TzYxZ1k2Mjg5aGRkbHNudnNSeERCbDF0WEt5YlJHYS1YVFZHWkkya0Y3Q2h5QjVtbFctZURaUEQ3bUs0?oc=5",
-          "summary": "",
-          "published": "2026-12-21T16:25:50+00:00",
-          "image": null,
-          "source": "BBC",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Sem acordo, Câmara adia votação de projeto que regulamenta inteligência artificial para fevereiro",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd0RuenVvcUdwekV1Y0VVSWNaNWIybDB4b3NnZnBud0l0ZmphelF5eGFwcXhWb3ZwenV1RktXQXA5WjBxbTNPM3FzUzdJWEVUR0p6ekZrdFN3MFNBTVFncU1fazdBNmJNVUk4Y1lXdDVoVTlPRkVKMUxuV1Jwc21tSTdGRFdBalFndDBtcF9mb3NBd2gyS1RoUTRCZEN0SGd5NV8zemFSSTloU1ZIQ1g4VNIBvwFBVV95cUxOVUVDdGFNd1k4c2E0cTRMSExkdF96LVh5b1FULTQzb05OV1BMYXhHV2xzVXVIaTc2TUlCUUo1TFpJZVpYcmdOaDBsbFdyNWQ1UWFHVnpDN1FvTXIxYlFLdkk3R1lEM2s1VWVuT1pTd3VVS1NIcElyTjJXT1k3VXgyQ3B0bG5yTGNET0hBZEVQMko3LVUxYnF6cXJpZi1lVlluU1p0LVEtUDlsTGJZOVZMajRBZVJTc1pqVUwtbFRfOA?oc=5",
-          "summary": "",
-          "published": "2026-12-21T16:01:28+00:00",
-          "image": null,
-          "source": "O GLOBO",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -824,6 +824,16 @@
       "id": "dados",
       "label": "Dados e Fontes",
       "items": [
+        {
+          "title": "Da LGPD à IA: regulamentação de dados está deixando de olhar apenas para a privacidade",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRktValRyTWQ2ZjNSNHpwbjZ1MWZzdW45TUhkNkhRREhYLVhZT2xKU0tCZXJud0lzUXpWQ3RqWE9OeW9Fb2dhTDlENXlxVUtVRjJBbWxJXzBBTWFXLTJ4emlnS3BZNXVRcHZVNHF1S2dPMlpWY2d1b2FlT0t4R2FfcA?oc=5",
+          "summary": "",
+          "published": "2026-12-22T05:33:51+00:00",
+          "image": null,
+          "source": "Novo Momento",
+          "feed": "Google Notícias · ciência de dados",
+          "lang": "pt"
+        },
         {
           "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
           "link": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
@@ -891,16 +901,6 @@
           "published": "2026-12-21T11:01:25+00:00",
           "image": null,
           "source": "Portal UAI",
-          "feed": "Google Notícias · ciência de dados",
-          "lang": "pt"
-        },
-        {
-          "title": "Fortaleza medirá efeito de 28 mil árvores no calor com dados abertos",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUFNwOTh2Q3Y3MTFkcjJjaEZsb3lVUlphWDAtTGItNWc4NzQyMklSSjVaRG1uX3NSMVlJZVpMOGNFakM4bHdKandlNllSWWpyTUF5aThWUzVkU1Exek9aMUNBZzJ2TmtNNzBaaWh0cjc3WUE3QXExb3FjNXhGM1hWVkdMeGZWOHRiUGExNXp0R1N6R1o3eEtqdVJiNGp0SmFsMzlLb2lyRmhxTzTSAbABQVVfeXFMUFFjNUk0bkZKamtHWFVpUTd2RTI3MXR5NV91czN6MFk1ZGh0Skd5dS1STnZrTXpDNDU1d21RYXJlQXlyZkcyakFkRm5oWF9TQnVDRGlrN2t0V0E4RWQxeUNGYXdhbmF1NUgzTWk2X25YOE40M2JicHBsaEhDMnU5WTdqOEd4MlpDWkFZU3EwU0E1ek00V3RZMWVWZG9xeXU1VkpHY1h2YnhDZi1HbVR2bG4?oc=5",
-          "summary": "",
-          "published": "2026-12-21T01:40:00+00:00",
-          "image": null,
-          "source": "O Cafezinho",
           "feed": "Google Notícias · ciência de dados",
           "lang": "pt"
         },
@@ -1000,7 +1000,7 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "lang": "en",
       "ok": true,
-      "items": 13,
+      "items": 14,
       "error": null
     },
     {
@@ -1018,7 +1018,7 @@
       "url": "https://news.google.com/rss/search?q=(vagas+OR+mercado+de+trabalho)+(TI+OR+desenvolvedores)+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "lang": "pt",
       "ok": true,
-      "items": 15,
+      "items": 13,
       "error": null
     },
     {
@@ -1036,7 +1036,7 @@
       "url": "https://www.freecodecamp.org/news/rss/",
       "lang": "en",
       "ok": true,
-      "items": 1,
+      "items": 2,
       "error": null
     },
     {
