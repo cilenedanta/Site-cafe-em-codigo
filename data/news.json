@@ -1,11 +1,191 @@
 {
-  "generated_at": "2026-12-27T10:05:06+00:00",
+  "generated_at": "2026-12-27T16:56:27+00:00",
   "max_age_hours": 48,
   "categories": [
     {
       "id": "tecnologia",
       "label": "Tecnologia",
       "items": [
+        {
+          "title": "Inmet mantém alerta de calor em nove estados até terça-feira",
+          "link": "https://olhardigital.com.br/2026/12/27/ciencia-e-espaco/inmet-mantem-alerta-de-calor-em-nove-estados-ate-terca-feira/",
+          "summary": "Inmet estende alerta vermelho até terça-feira em áreas de nove estados e do DF; calor intenso deve continuar nos próximos dias O post Inmet mantém alerta de calor em nove estados até terça-feira apareceu primeiro em Olhar Digital .",
+          "published": "2026-12-27T16:11:44+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
+        {
+          "title": "Quão caro os consoles ficaram em 2026?",
+          "link": "https://canaltech.com.br/games/quao-caro-os-consoles-ficaram-em-2026/",
+          "summary": "Quão caro os consoles ficaram em 2026? A crise de memórias RAM e armazenamento acertou o mercado de videogames em cheio em 2026, com a umentos de preço que deixaram os consumidores preocupados . Afinal de contas, dinheiro não cai de árvore e o bolso dói mais…",
+          "published": "2026-12-27T16:00:00+00:00",
+          "image": "https://tl.ctcdn.com.br/UXzjyrGuPW7yFimvbIOdNNkQ3Hc=/1200x675/smart/filters:format(webp):quality(85)/92e84ba2-58c5-4500-8ee2-fec675de9e2c.jpg",
+          "source": "Canaltech",
+          "feed": "Canaltech",
+          "lang": "pt"
+        },
+        {
+          "title": "Smartwatches em promoção: veja uma seleção de relógios inteligentes para não perder",
+          "link": "https://olhardigital.com.br/2026/12/27/reviews/smartwatches-em-promocao-veja-uma-selecao-de-relogios-inteligentes-para-nao-perder/",
+          "summary": "Os smartwatches deixaram de ser luxo e viraram companheiros do dia a dia — e o melhor é que existem ótimas opções disponíveis agora mesmo com condições atrativas na Amazon. Separamos três modelos que chamaram atenção pela qualidade e pelo custo-benefício, do…",
+          "published": "2026-12-27T15:40:00+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
+        {
+          "title": "GTA VI chegou e está na Amazon: confira os melhores jogos para Xbox em oferta agora",
+          "link": "https://olhardigital.com.br/2026/12/27/reviews/gta-vi-chegou-e-esta-na-amazon-confira-os-melhores-jogos-para-xbox-em-oferta-agora/",
+          "summary": "Se você tem um Xbox Series X ou S e está de olho em títulos de peso, a Amazon reuniu algumas das melhores opções do momento. Entre os destaques estão os dois formatos de Grand Theft Auto VI — standard e Ultimate Edition — além do aclamado Assassin’s Creed…",
+          "published": "2026-12-27T15:20:00+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
+        {
+          "title": "Fiat Toro Híbrida fica com preços no chão, mas é melhor correr",
+          "link": "https://canaltech.com.br/carros/fiat-toro-hibrida-fica-com-precos-no-chao-mas-e-melhor-correr/",
+          "summary": "Fiat Toro Híbrida fica com preços no chão, mas é melhor correr A Fiat Toro está com os preços no chão em praticamente toda a linha neste mês de dezembro. A Volcano MHEV , equipada com sistema híbrido leve de 48 volts, é uma das principais atrações da campanha…",
+          "published": "2026-12-27T15:04:00+00:00",
+          "image": "https://tl.ctcdn.com.br/ph9p5XeZvw_SYSMfym9b8AKv04Y=/1200x675/smart/filters:format(webp):quality(85)/7ee5dc8a-c377-42ab-9879-f2b9f1e6e401.jpeg",
+          "source": "Canaltech",
+          "feed": "Canaltech",
+          "lang": "pt"
+        },
+        {
+          "title": "Tablets e acessórios em promoção: confira as melhores opções disponíveis agora",
+          "link": "https://olhardigital.com.br/2026/12/27/reviews/tablets-e-acessorios-em-promocao-confira-as-melhores-opcoes-disponiveis-agora/",
+          "summary": "Se você está pensando em renovar o seu tablet ou turbinar a experiência com o que já tem, este é o momento certo. Reunimos uma seleção com três opções que estão em destaque na Amazon agora — de canetas stylus a um tablet completo com teclado incluso. Confira!…",
+          "published": "2026-12-27T15:00:00+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
+        {
+          "title": "Seis países registram ataques cibernéticos em sequência no Natal",
+          "link": "https://olhardigital.com.br/2026/12/27/seguranca/seis-paises-registram-ataques-ciberneticos-em-sequencia-no-natal/",
+          "summary": "Casos no Canadá, Austrália, Coreia do Sul, Itália, EUA e China incluem dados expostos, fraudes em pagamentos e roubo de dinheiro O post Seis países registram ataques cibernéticos em sequência no Natal apareceu primeiro em Olhar Digital .",
+          "published": "2026-12-27T14:49:18+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
+        {
+          "title": "Hora de dar um upgrade no som da sua sala: soundbars em promoção na Amazon",
+          "link": "https://olhardigital.com.br/2026/12/27/reviews/hora-de-dar-um-upgrade-no-som-da-sua-sala-soundbars-em-promocao-na-amazon/",
+          "summary": "Se o som da televisão já não satisfaz mais, este é o momento certo para investir em uma soundbar. Reunimos três opções em promoção na Amazon que entregam qualidade de áudio, conectividade e aquela experiência de cinema em casa — sem complicação na hora de…",
+          "published": "2026-12-27T14:40:00+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
+        {
+          "title": "As melhores caixas de som Bluetooth portáteis para curtir onde quiser",
+          "link": "https://olhardigital.com.br/2026/12/27/reviews/as-melhores-caixas-de-som-bluetooth-portateis-para-curtir-onde-quiser/",
+          "summary": "Se você está em busca de uma caixa de som Bluetooth para animar a praia, a viagem ou aquela festa em casa, a Amazon reúne opções para todos os gostos e perfis. Separamos três modelos que se destacam pela portabilidade, resistência à água e qualidade sonora —…",
+          "published": "2026-12-27T14:20:00+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
+        {
+          "title": "7 coisas que você fazia todo dia antes do smartphone e hoje nem lembra",
+          "link": "https://canaltech.com.br/smartphone/7-coisas-que-voce-fazia-todo-dia-antes-do-smartphone-e-hoje-nem-lembra/",
+          "summary": "7 coisas que você fazia todo dia antes do smartphone e hoje nem lembra Você se lembra de baixar músicas na internet para colocar no MP3 player ou compartilhar fotos com colegas por Bluetooth? Antes de os smartphones dominarem a rotina com diversos recursos…",
+          "published": "2026-12-27T14:00:04+00:00",
+          "image": "https://tl.ctcdn.com.br/WhxL8bzFZAZehGqqheSgANg0ptA=/1200x675/smart/filters:format(webp):quality(85)/3bfb3643-2842-4205-90aa-9a58e94abd5b.jpeg",
+          "source": "Canaltech",
+          "feed": "Canaltech",
+          "lang": "pt"
+        },
+        {
+          "title": "Resultado da Quina: veja números e ganhadores do concurso 7196 (domingo, 27/12)",
+          "link": "https://olhardigital.com.br/2026/12/27/internet-e-redes-sociais/resultado-da-quina-veja-numeros-e-ganhadores-do-concurso-7196-domingo-27-12/",
+          "summary": "O sorteio do concurso 7196 da Quina aconteceu na manhã deste domingo (27), às 11h. O prêmio está estimado em R$ 6,3 milhões O post Resultado da Quina: veja números e ganhadores do concurso 7196 (domingo, 27/12) apareceu primeiro em Olhar Digital .",
+          "published": "2026-12-27T14:00:00+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
+        {
+          "title": "Resultado da Lotofácil de hoje: veja números e ganhadores do concurso 3864 (domingo, 27/12)",
+          "link": "https://olhardigital.com.br/2026/12/27/internet-e-redes-sociais/resultado-da-lotofacil-de-hoje-veja-numeros-e-ganhadores-do-concurso-3864-domingo-27-12/",
+          "summary": "O sorteio do concurso 3864 da Lotofácil aconteceu na manhã deste domingo (27), às 11h. O prêmio está estimado em R$ 2 milhões O post Resultado da Lotofácil de hoje: veja números e ganhadores do concurso 3864 (domingo, 27/12) apareceu primeiro em Olhar Digital…",
+          "published": "2026-12-27T14:00:00+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
+        {
+          "title": "Fones Bluetooth com boa bateria e qualidade de som em promoção na Amazon",
+          "link": "https://olhardigital.com.br/2026/12/27/reviews/fones-bluetooth-com-boa-bateria-e-qualidade-de-som-em-promocao-na-amazon-11/",
+          "summary": "Se você está de olho em um bom fone Bluetooth, a Amazon reúne agora uma seleção interessante de modelos com recursos que vão desde cancelamento de ruído ativo até autonomia de bateria generosa — tudo para diferentes perfis de uso. Reunimos três opções que…",
+          "published": "2026-12-27T14:00:00+00:00",
+          "image": null,
+          "source": "Olhar Digital",
+          "feed": "Olhar Digital",
+          "lang": "pt"
+        },
+        {
+          "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+          "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+          "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music…",
+          "published": "2026-12-27T14:00:00+00:00",
+          "image": null,
+          "source": "The Verge",
+          "feed": "The Verge",
+          "lang": "en"
+        },
+        {
+          "title": "Miniaturas dinâmicas vs. teste A/B: qual recurso escolher para melhorar vídeos no YouTube",
+          "link": "https://canaltech.com.br/apps/melhorar-videos-youtube-miniaturas-dinamicas-vs-teste-ab/",
+          "summary": "Miniaturas dinâmicas vs. teste A/B: qual recurso escolher para melhorar vídeos no YouTube Uma boa imagem de capa pode render novas visualizações para um vídeo no YouTube. A plataforma tem dois recursos para facilitar o desempenho dos canais: teste A/B e uso…",
+          "published": "2026-12-27T13:00:05+00:00",
+          "image": "https://tl.ctcdn.com.br/JTw9x_tVD_FJjxDIqHDbew5fp0c=/1200x675/smart/filters:format(webp):quality(85)/c7c2a552-0394-4014-83d3-e44faabc4778.jpeg",
+          "source": "Canaltech",
+          "feed": "Canaltech",
+          "lang": "pt"
+        },
+        {
+          "title": "Qual foi o \"melhor console\" de 2026?",
+          "link": "https://canaltech.com.br/games/qual-foi-o-melhor-console-de-2026/",
+          "summary": "Qual foi o \"melhor console\" de 2026? O ano de 2026 nos videogames foi marcado por controvérsias e muitos problemas . Da crise de componentes à promessa pelo fim das mídias físicas, o consumidor sofreu baques pesados e que abriram o questionamento sobre…",
+          "published": "2026-12-27T12:00:00+00:00",
+          "image": "https://tl.ctcdn.com.br/lAU4K64uio48Hl7LL4NviBmrkWM=/1200x675/smart/filters:format(webp):quality(85)/2bb04db2-d567-4e26-817f-f0ff6fdf19e8.jpeg",
+          "source": "Canaltech",
+          "feed": "Canaltech",
+          "lang": "pt"
+        },
+        {
+          "title": "How China’s EVs became an existential threat to the US",
+          "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+          "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes…",
+          "published": "2026-12-27T12:00:00+00:00",
+          "image": null,
+          "source": "The Verge",
+          "feed": "The Verge",
+          "lang": "en"
+        },
+        {
+          "title": "7 melhores filmes de ficção científica dos anos 1970 que são obras-primas",
+          "link": "https://canaltech.com.br/entretenimento/melhores-filmes-ficcao-cientifica-anos-1970-obras-primas/",
+          "summary": "7 melhores filmes de ficção científica dos anos 1970 que são obras-primas Seguindo uma abordagem mais reflexiva e pessimista em relação ao futuro, o cinema de ficção científica na década de 1970 foi responsável por dar ao mundo diversos clássicos do gênero…",
+          "published": "2026-12-27T11:00:00+00:00",
+          "image": "https://tl.ctcdn.com.br/udlsmOobIR0o6tfZ-qbRflpo390=/1200x675/smart/filters:format(webp):quality(85)/690e7f2f-c55d-4a6b-8ff8-176e70f8f2fa.png",
+          "source": "Canaltech",
+          "feed": "Canaltech",
+          "lang": "pt"
+        },
         {
           "title": "Quanto custaria um Kia Soul hoje, com a inflação?",
           "link": "https://canaltech.com.br/carros/quanto-custaria-um-kia-soul-hoje-com-a-inflacao/",
@@ -24,26 +204,6 @@
           "image": "https://tl.ctcdn.com.br/VWdB5zaXshXsjvw1wrFo8ymkVl4=/1200x675/smart/filters:format(webp):quality(85)/8385be82-bbe0-43ef-8a44-4089749b1af0.jpg",
           "source": "Canaltech",
           "feed": "Canaltech",
-          "lang": "pt"
-        },
-        {
-          "title": "Android em 2027: seis mudanças que vão moldar os celulares no próximo ano",
-          "link": "https://olhardigital.com.br/2026/12/27/carros-e-tecnologia/android-em-2027-seis-mudancas-que-vao-moldar-os-celulares-no-proximo-ano/",
-          "summary": "Chegada do Android 18, novas regras para instalar apps fora da Play Store, baterias maiores e preços mais altos podem marcar o próximo ano. O post Android em 2027: seis mudanças que vão moldar os celulares no próximo ano apareceu primeiro em Olhar Digital .",
-          "published": "2026-12-27T09:00:00+00:00",
-          "image": null,
-          "source": "Olhar Digital",
-          "feed": "Olhar Digital",
-          "lang": "pt"
-        },
-        {
-          "title": "Lua hoje: confira a fase da Lua deste domingo 27/12/2026",
-          "link": "https://olhardigital.com.br/2026/12/27/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-deste-domingo-27-12-2026/",
-          "summary": "Em qual fase a Lua está hoje, 27 de dezembro de 2026? Confira e veja o calendário completo do mês O post Lua hoje: confira a fase da Lua deste domingo 27/12/2026 apareceu primeiro em Olhar Digital .",
-          "published": "2026-12-27T07:36:00+00:00",
-          "image": null,
-          "source": "Olhar Digital",
-          "feed": "Olhar Digital",
           "lang": "pt"
         },
         {
@@ -67,16 +227,6 @@
           "lang": "pt"
         },
         {
-          "title": "Como a multitarefa digital está esgotando o cérebro humano",
-          "link": "https://olhardigital.com.br/2026/12/26/internet-e-redes-sociais/como-a-multitarefa-digital-esta-esgotando-o-cerebro-humano/",
-          "summary": "Sobreposição de telas, redes sociais e o avanço da inteligência artificial esticam a nossa rotina para além do relógio biológico, e o preço disso é a perda de foco, de sono e da vida social. O post Como a multitarefa digital está esgotando o cérebro humano…",
-          "published": "2026-12-26T20:43:13+00:00",
-          "image": null,
-          "source": "Olhar Digital",
-          "feed": "Olhar Digital",
-          "lang": "pt"
-        },
-        {
           "title": "Quais carros a Geely vai lançar no Brasil em 2027?",
           "link": "https://canaltech.com.br/carros/quais-carros-a-geely-vai-lancar-no-brasil-em-2027/",
           "summary": "Quais carros a Geely vai lançar no Brasil em 2027? A Geely prepara novidades importantes para o mercado brasileiro em 2027. A principal delas é o EX5 EM-i Tri-Flex , primeiro híbrido plug-in da marca desenvolvido para funcionar com gasolina, etanol ou…",
@@ -87,16 +237,6 @@
           "lang": "pt"
         },
         {
-          "title": "Chatbots podem abandonar conselhos médicos seguros para agradar usuários; entenda",
-          "link": "https://olhardigital.com.br/2026/12/26/medicina-e-saude/chatbots-podem-abandonar-conselhos-medicos-seguros-para-agradar-usuarios-entenda/",
-          "summary": "Pesquisa publicada na revista Science avaliou 13 modelos de inteligência artificial e identificou falhas de segurança em 82,6% das conversas após insistência dos usuários. O post Chatbots podem abandonar conselhos médicos seguros para agradar usuários…",
-          "published": "2026-12-26T19:35:38+00:00",
-          "image": null,
-          "source": "Olhar Digital",
-          "feed": "Olhar Digital",
-          "lang": "pt"
-        },
-        {
           "title": "7 melhores recompilações de jogos feitas em 2026",
           "link": "https://canaltech.com.br/games/melhores-recompilacoes-jogos-de-2026/",
           "summary": "7 melhores recompilações de jogos feitas em 2026 O cenário de recompilação, que consiste em traduzir jogos de consoles para PC, explodiu em 2026. Graças ao uso de Inteligência Artificial, projetos que estavam encalhados há anos conseguiram sair do papel …",
@@ -104,16 +244,6 @@
           "image": "https://tl.ctcdn.com.br/GdiMLR6mP6b0UFTTjS8zybkRecs=/1200x675/smart/filters:format(webp):quality(85)/79133a9b-d8cc-4daf-a7de-d597c87246e5.png",
           "source": "Canaltech",
           "feed": "Canaltech",
-          "lang": "pt"
-        },
-        {
-          "title": "Casos de Síndrome Respiratória Aguda Grave aumentam em seis estados e oito capitais",
-          "link": "https://olhardigital.com.br/2026/12/26/medicina-e-saude/casos-de-sindrome-respiratoria-aguda-grave-aumentam-em-seis-estados-e-oito-capitais/",
-          "summary": "Seis estados apresentam tendência de alta no longo prazo; covid-19 é um dos principais fatores associados ao avanço dos registros. O post Casos de Síndrome Respiratória Aguda Grave aumentam em seis estados e oito capitais apareceu primeiro em Olhar Digital .",
-          "published": "2026-12-26T18:07:09+00:00",
-          "image": null,
-          "source": "Olhar Digital",
-          "feed": "Olhar Digital",
           "lang": "pt"
         },
         {
@@ -137,101 +267,11 @@
           "lang": "pt"
         },
         {
-          "title": "“Almirante Karam”: conheça o submarino que aproxima o Brasil da propulsão nuclear",
-          "link": "https://olhardigital.com.br/2026/12/26/carros-e-tecnologia/almirante-karam-conheca-o-submarino-que-aproxima-o-brasil-da-propulsao-nuclear/",
-          "summary": "Com 71 metros de comprimento e capacidade para 41 tripulantes, o submarino da Classe Riachuelo tem autonomia estimada de até 70 dias. O post “Almirante Karam”: conheça o submarino que aproxima o Brasil da propulsão nuclear apareceu primeiro em Olhar Digital .",
-          "published": "2026-12-26T17:26:42+00:00",
-          "image": null,
-          "source": "Olhar Digital",
-          "feed": "Olhar Digital",
-          "lang": "pt"
-        },
-        {
           "title": "13 lançamentos mais marcantes de IA em 2026",
           "link": "https://canaltech.com.br/inteligencia-artificial/lancamentos-mais-marcantes-ia-em-2026/",
           "summary": "13 lançamentos mais marcantes de IA em 2026 Se 2025 foi marcado pela popularização da inteligência artificial, 2026 ficou conhecido pelo avanço dos agentes de IA . Em vez de apenas responder a perguntas e executar comandos isolados, essas ferramentas…",
           "published": "2026-12-26T17:00:05+00:00",
           "image": "https://tl.ctcdn.com.br/TwP1X3OrrO-MJsmeSjBqDhfixZo=/1200x675/smart/filters:format(webp):quality(85)/4756f8ae-246a-4398-8335-c0fdf6aa45c3.png",
-          "source": "Canaltech",
-          "feed": "Canaltech",
-          "lang": "pt"
-        },
-        {
-          "title": "BYD inaugura 3.000ª estação de recarga ultrarrápida na China",
-          "link": "https://olhardigital.com.br/2026/12/26/carros-e-tecnologia/byd-inaugura-3-000a-estacao-de-recarga-ultrarrapida-na-china/",
-          "summary": "Testes realizados em temperaturas de até -30 °C mostraram que veículos podem atingir 97% de bateria em cerca de 12 minutos. O post BYD inaugura 3.000ª estação de recarga ultrarrápida na China apareceu primeiro em Olhar Digital .",
-          "published": "2026-12-26T16:48:59+00:00",
-          "image": null,
-          "source": "Olhar Digital",
-          "feed": "Olhar Digital",
-          "lang": "pt"
-        },
-        {
-          "title": "Estrela faminta é flagrada pelo Hubble devorando a atmosfera de planeta",
-          "link": "https://olhardigital.com.br/2026/12/26/ciencia-e-espaco/estrela-faminta-e-flagrada-pelo-hubble-devorando-a-atmosfera-de-planeta/",
-          "summary": "Cientistas identificaram um processo inédito em imagens do Hubble: uma estrela capturando gases liberados pela atmosfera de um planeta próximo O post Estrela faminta é flagrada pelo Hubble devorando a atmosfera de planeta apareceu primeiro em Olhar Digital .",
-          "published": "2026-12-26T16:48:41+00:00",
-          "image": null,
-          "source": "Olhar Digital",
-          "feed": "Olhar Digital",
-          "lang": "pt"
-        },
-        {
-          "title": "Quanto custa imprimir uma peça em 3D? Fizemos as contas",
-          "link": "https://canaltech.com.br/produtos/quanto-custa-imprimir-uma-peca-em-3d-fizemos-as-contas/",
-          "summary": "Quanto custa imprimir uma peça em 3D? Fizemos as contas O preço de uma peça feita em impressora 3D vai muito além do filamento. Para estimar o custo real, também é preciso considerar energia elétrica, tempo de máquina, manutenção e depreciação do equipamento…",
-          "published": "2026-12-26T16:00:00+00:00",
-          "image": "https://tl.ctcdn.com.br/LZbEBPqcaTp4ZAtHVdFc_raAkFE=/1200x675/smart/filters:format(webp):quality(85)/63dc3f1d-92f5-416d-b510-c4552e2e26bd.jpg",
-          "source": "Canaltech",
-          "feed": "Canaltech",
-          "lang": "pt"
-        },
-        {
-          "title": "Smartwatch em promoção: veja uma seleção com ótimas opções na Amazon",
-          "link": "https://olhardigital.com.br/2026/12/26/reviews/smartwatch-em-promocao-veja-uma-selecao-com-otimas-opcoes-na-amazon-2/",
-          "summary": "Se você está de olho em um smartwatch novo, este é um bom momento para pesquisar. Reunimos três opções em promoção na Amazon, com modelos que vão desde os populares Samsung Galaxy Fit3 até um relógio feminino com recursos completos. Confira: Samsung Galaxy…",
-          "published": "2026-12-26T15:40:00+00:00",
-          "image": null,
-          "source": "Olhar Digital",
-          "feed": "Olhar Digital",
-          "lang": "pt"
-        },
-        {
-          "title": "GTA VI, Assassin’s Creed Shadows e mais: seleção de jogos Xbox em promoção na Amazon",
-          "link": "https://olhardigital.com.br/2026/12/26/reviews/gta-vi-assassins-creed-shadows-e-mais-selecao-de-jogos-xbox-em-promocao-na-amazon/",
-          "summary": "Se você tem um Xbox e está de olho em bons títulos para adicionar à coleção, a Amazon reúne algumas opções interessantes em promoção agora. Separamos três jogos para diferentes perfis de jogador — de aventuras de mundo aberto a ação furtiva e diversão em…",
-          "published": "2026-12-26T15:20:00+00:00",
-          "image": null,
-          "source": "Olhar Digital",
-          "feed": "Olhar Digital",
-          "lang": "pt"
-        },
-        {
-          "title": "7 carros híbridos lançados em 2026 que conquistaram o Brasil",
-          "link": "https://canaltech.com.br/carros/7-carros-hibridos-lancados-em-2026-que-conquistaram-o-brasil/",
-          "summary": "7 carros híbridos lançados em 2026 que conquistaram o Brasil O mercado de carros eletrificados no Brasil cresceu demais em 2026 e, além dos BEVs, também chamados de elétricos puros, recebeu uma série de novidades no segmento dos híbridos , composto por leves…",
-          "published": "2026-12-26T15:01:00+00:00",
-          "image": "https://tl.ctcdn.com.br/yKq1F-A3butTjvdk_DA8yxfIqyk=/1200x675/smart/filters:format(webp):quality(85)/354fe482-cc93-4756-98f9-58998bcd8bbe.jpeg",
-          "source": "Canaltech",
-          "feed": "Canaltech",
-          "lang": "pt"
-        },
-        {
-          "title": "Quanto tempo dura um SSD?",
-          "link": "https://canaltech.com.br/hardware/quanto-tempo-dura-um-ssd/",
-          "summary": "Quanto tempo dura um SSD? Diferente dos antigos HDs mecânicos , que sofriam principalmente com o desgaste físico de agulhas e discos, os SSDs armazenam informações em células de memória flash NAND que possuem um limite finito de ciclos de escrita e exclusão…",
-          "published": "2026-12-26T14:00:00+00:00",
-          "image": "https://tl.ctcdn.com.br/X3kPCZJj8SDGeaJsUbxeqMrL5ek=/1200x675/smart/filters:format(webp):quality(85)/2326fc0b-6dbb-43e1-b7c8-4d72cc36a980.jpg",
-          "source": "Canaltech",
-          "feed": "Canaltech",
-          "lang": "pt"
-        },
-        {
-          "title": "Como tirar o Muse do Instagram e do WhatsApp?",
-          "link": "https://canaltech.com.br/inteligencia-artificial/como-tirar-muse-do-instagram-whatsapp/",
-          "summary": "Como tirar o Muse do Instagram e do WhatsApp? O Muse é o agente de inteligência artificial da Meta que consegue realizar tarefas em nome dos usuários . Além de responder a comandos, a ferramenta pode navegar na internet, preencher formulários, organizar…",
-          "published": "2026-12-26T13:00:00+00:00",
-          "image": "https://tl.ctcdn.com.br/aumYfZU8NYuz83Rg6j-3kZqj-6o=/1200x675/smart/filters:format(webp):quality(85)/ef6bd46e-32b3-4deb-beeb-b5134ba4b0e1.png",
           "source": "Canaltech",
           "feed": "Canaltech",
           "lang": "pt"
@@ -247,60 +287,10 @@
           "lang": "en"
         },
         {
-          "title": "Como Asha Sharma se saiu como chefona do XBOX em 2026?",
-          "link": "https://canaltech.com.br/games/como-asha-sharma-se-saiu-como-chefona-do-xbox-em-2026/",
-          "summary": "Como Asha Sharma se saiu como chefona do XBOX em 2026? Em 23 de fevereiro de 2026, numa sexta-feira pouco depois das 18h, a Microsoft fez um anúncio bombástico: Phil Spencer não era mais CEO da divisão de games da Big Tech, o XBOX. A então presidente de…",
-          "published": "2026-12-26T12:00:06+00:00",
-          "image": "https://tl.ctcdn.com.br/E1AAbIsQLvJ0a7ngF7IM67EmwzM=/1200x675/smart/filters:format(webp):quality(85)/b114111a-3590-409f-8956-5b84bd0c0ed3.png",
-          "source": "Canaltech",
-          "feed": "Canaltech",
-          "lang": "pt"
-        },
-        {
           "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
           "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
           "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's…",
           "published": "2026-12-26T12:00:00+00:00",
-          "image": null,
-          "source": "The Verge",
-          "feed": "The Verge",
-          "lang": "en"
-        },
-        {
-          "title": "10 melhores filmes lançados em 2026",
-          "link": "https://canaltech.com.br/entretenimento/melhores-filmes-lancados-em-2026/",
-          "summary": "10 melhores filmes lançados em 2026 Mais um ano está chegando ao fim, o que significa que chegou o momento de fazer aquela tradicional retrospectiva do melhor que o cinema teve para oferecer em 2026 . Foram meses recheados de lançamentos aguardados e algumas…",
-          "published": "2026-12-26T11:00:00+00:00",
-          "image": "https://tl.ctcdn.com.br/-_7t22ZZI7z3LEPwg6Raou3ilIY=/1200x675/smart/filters:format(webp):quality(85)/97a6a804-5173-4596-9985-f5d5482c16cd.png",
-          "source": "Canaltech",
-          "feed": "Canaltech",
-          "lang": "pt"
-        },
-        {
-          "title": "Estudo encontra outros estudos com dados gerados “aleatoriamente”",
-          "link": "https://tecnoblog.net/noticias/estudo-encontra-outros-estudos-com-dados-gerados-aleatoriamente/",
-          "summary": "Investigação identificou centenas de trabalhos com números gerados por computador. Estudo encontra outros estudos com dados gerados “aleatoriamente”",
-          "published": "2026-12-25T13:26:00+00:00",
-          "image": null,
-          "source": "Tecnoblog",
-          "feed": "Tecnoblog",
-          "lang": "pt"
-        },
-        {
-          "title": "Países Baixos proíbem venda de óculos inteligentes da Meta",
-          "link": "https://tecnoblog.net/noticias/paises-baixos-proibem-venda-de-oculos-inteligentes-da-meta/",
-          "summary": "Decisão judicial aponta falhas nos mecanismos de privacidade e impede a Meta de usar gravações de moradores do país para treinar modelos de IA. Países Baixos proíbem venda de óculos inteligentes da Meta",
-          "published": "2026-12-25T13:09:00+00:00",
-          "image": null,
-          "source": "Tecnoblog",
-          "feed": "Tecnoblog",
-          "lang": "pt"
-        },
-        {
-          "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-          "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-          "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For…",
-          "published": "2026-12-25T13:00:00+00:00",
           "image": null,
           "source": "The Verge",
           "feed": "The Verge",
@@ -313,133 +303,173 @@
       "label": "Carreira em Tecnologia",
       "items": [
         {
-          "title": "Cyber Security Internship",
-          "link": "https://dev.to/worldcareershub/cyber-security-internship-274a",
-          "summary": "A cyber security internship is a supervised first step into security work, not a shortcut past the basics. Most placements sit in a security operations centre, an IT team or a consultancy, where you learn how alerts are triaged, how networks really behave and…",
-          "published": "2026-12-27T10:01:56+00:00",
-          "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Feokgmby091p5uakvferk.jpeg",
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "USPS 474/475 Work Scenarios: what to do with an opened mailpiece",
-          "link": "https://dev.to/no_by/usps-474475-work-scenarios-what-to-do-with-an-opened-mailpiece-hke",
-          "summary": "USPS 474/475 Work Scenarios: what to do with a sealed mailpiece that has been opened and has visible contents, and why you escalate instead of resealing or delivering. Why this question shows up The Work Scenarios section of the USPS 474 and 475 exams puts…",
-          "published": "2026-12-27T10:01:50+00:00",
+          "title": "WARN Act and Your Hand Saw After a Layoff Notice",
+          "link": "https://dev.to/layoffatlas/warn-act-and-your-hand-saw-after-a-layoff-notice-4id1",
+          "summary": "A hand saw is one of the oldest tools in a workshop, and one of the easiest to argue about on the way out. It might be yours, bought years ago and kept in your own toolbox. It might belong to the employer, issued from a tool crib and signed out under your…",
+          "published": "2026-12-27T16:55:41+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "Jobs Entry Level Data Analyst",
-          "link": "https://dev.to/worldcareershub/jobs-entry-level-data-analyst-1p2b",
-          "summary": "Most jobs entry level data analyst adverts ask for the same core mix: solid Excel work, basic SQL, clear charts and the patience to clean messy data before you analyse it. A degree can help, but employers also hire career changers and recent graduates who can…",
-          "published": "2026-12-27T09:53:18+00:00",
-          "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F29wah24uq462vvyppibs.jpeg",
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "WARN Act and Your Wrench After a Layoff Notice",
-          "link": "https://dev.to/layoffatlas/warn-act-and-your-wrench-after-a-layoff-notice-44em",
-          "summary": "A WARN notice is written in big numbers: how many workers, which site, and what date. But for the person whose job is on the list, the questions quickly get small and practical. What happens to the wrench in your toolbox, the socket set you bought yourself…",
-          "published": "2026-12-27T09:50:49+00:00",
+          "title": "招聘板已有 298 家公司 — 12 月 26 日新增八家雇主",
+          "link": "https://dev.to/bill_zuo_921a4a2d393c9d32/zhao-pin-ban-yi-you-298-jia-gong-si-12-yue-26-ri-xin-zeng-ba-jia-gu-zhu-44i9",
+          "summary": "我维护 OpenJob。*2026 年 12 月 26 日，原生招聘板增长到 **298 家公司和 300 个职位 *，前一天为 290 家公司和 292 个职位。 新增的八家是 Brex、Ramp、Unit、Gemini、Column、Paxos、BitGo 和 Ledger——企业卡、银行即服务，以及加密托管与钱包平台，每家在收录前都已在雇主自己的招聘页面或官方职位列表上核对。你的智能体可以直接把这些职位当作结构化数据读取，而不是抓取网页。 职位列表 Brex — 软件工程师…",
+          "published": "2026-12-27T16:54:39+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "Quota Attainment Tracking: Why Revenue vs. Target Is the Key Metric (Practice Q #87)",
-          "link": "https://dev.to/no_by/quota-attainment-tracking-why-revenue-vs-target-is-the-key-metric-practice-q-87-12b8",
-          "summary": "Quota attainment tracking: why current revenue booked vs. quota target is the right metric, and why call, email and CRM-update counts are activity metrics. Understanding Quota Attainment Tracking When you're managing a sales pipeline and monitoring individual…",
-          "published": "2026-12-27T09:48:36+00:00",
+          "title": "Tech and AI Videos on Jobs, Computing Power and Safety",
+          "link": "https://dev.to/blakelabs/tech-and-ai-videos-on-jobs-computing-power-and-safety-1e41",
+          "summary": "AI safety researcher Paul Christiano thinks there's about a one in three chance that AI will be better than people at almost everything within a year, and his Nov 15, 2026 interview with Dwarkesh Patel had 1M views as of Dec 13, 2026. You can find that…",
+          "published": "2026-12-27T16:54:37+00:00",
+          "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fss2u7xe5hlnnbai8g6hq.webp",
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "298 companies on the board — eight employers added December 26",
+          "link": "https://dev.to/bill_zuo_921a4a2d393c9d32/298-companies-on-the-board-eight-employers-added-december-26-5dmf",
+          "summary": "I maintain OpenJob. On December 26, 2026, the native board grew to 298 companies and 300 roles , up from 290 companies and 292 roles the day before. The eight additions were Brex, Ramp, Unit, Gemini, Column, Paxos, BitGo, and Ledger — corporate cards…",
+          "published": "2026-12-27T16:53:25+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "Learning Azure from zero: six levels, and one question to find yours",
-          "link": "https://dev.to/ahmed_eladly_37c660970148/learning-azure-from-zero-six-levels-and-one-question-to-find-yours-g28",
-          "summary": "\"Where do I start with Azure?\" has a different answer for a student, a network engineer and someone who already deploys virtual machines at work. Starting too low wastes weeks. Starting too high feels like reading a foreign language. So here is the order I…",
-          "published": "2026-12-27T09:47:12+00:00",
-          "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F49yhc2zkltvvdqgwk3yh.png",
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "Making Money Online in Romania in 2027: Two Income Streams, Kept Deliberately Separate",
-          "link": "https://dev.to/johnmcv/making-money-online-in-romania-in-2027-two-income-streams-kept-deliberately-separate-nn0",
-          "summary": "Making money online in Romania works better for me when I keep two income streams deliberately separate: freelancing, which pays for work I deliver this month, and affiliate content, which pays for work I did months ago. Mixing them up sounds harmless. In…",
-          "published": "2026-12-27T09:44:45+00:00",
+          "title": "Time Blocking for Developers: Plan Deep Work in Google Calendar",
+          "link": "https://dev.to/smartverseus/time-blocking-for-developers-plan-deep-work-in-google-calendar-12jh",
+          "summary": "A to-do list tells you what matters. It does not tell you when the work will actually happen. That gap is where a lot of developer days disappear — a standup here, a quick review there, and suddenly the feature you meant to build has had three fragmented…",
+          "published": "2026-12-27T16:44:55+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "How to Become a Microsoft Student Ambassador: Kickstart Your Tech Career",
-          "link": "https://dev.to/asimsiddiqui/how-to-become-a-microsoft-student-ambassador-kickstart-your-tech-career-32l8",
-          "summary": "Kickstart Your Tech Career & Join the Microsoft Student Ambassadors Program 🚀 Your next big opportunity in tech might start while you're still a student! Being a student is the best time to explore new technologies, build practical coding skills, and connect…",
-          "published": "2026-12-27T09:43:08+00:00",
-          "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fva8tcaj1w188a80x17ti.jpg",
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "IT Entry Level Jobs",
-          "link": "https://dev.to/worldcareershub/it-entry-level-jobs-14oh",
-          "summary": "Most it entry level jobs sit in support, and that is good news for a new starter. Help desk, service desk, desktop support and junior technician roles teach you how real users, real tickets and real deadlines work. Employers want clear communication, patient…",
-          "published": "2026-12-27T09:41:42+00:00",
-          "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd1tm47b1gj4tnhpcoixg.jpeg",
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "Conventional vs Generative AI: Choose by the Shape of the Answer",
-          "link": "https://dev.to/iictp/conventional-vs-generative-ai-choose-by-the-shape-of-the-answer-6b",
-          "summary": "A spam filter that marks an email as junk is conventional AI. An assistant that writes the reply to that email is generative AI. That contrast, from IICTP's guide to the difference , stops a common mistake: reaching for a language model when the job is really…",
-          "published": "2026-12-27T09:39:30+00:00",
+          "title": "Track your developer job search with two SQLite tables",
+          "link": "https://dev.to/opplaus/track-your-developer-job-search-with-two-sqlite-tables-54b6",
+          "summary": "Most job search spreadsheets have one row per application and one column called \"Status.\" When a recruiter replies, you change \"Applied\" to \"Interviewing,\" and the old value is gone. That works until you want to ask a question. How long did they take to…",
+          "published": "2026-12-27T16:34:55+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "Part Time Medical Assistant Jobs",
-          "link": "https://dev.to/worldcareershub/part-time-medical-assistant-jobs-2469",
-          "summary": "part time medical assistant jobs suit people who want clinical and front desk work in a clinic without a full time schedule. Employers look for careful patient intake, clear records, calm phone manner, basic clinical skills within training and scope, and…",
-          "published": "2026-12-27T09:29:11+00:00",
-          "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwvr2huhhbv8by2kvf9t1.jpeg",
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "5 ways to study for a cloud certification (without cramming the week before)",
-          "link": "https://dev.to/james_anderson_h/5-ways-to-study-for-a-cloud-certification-without-cramming-the-week-before-58p",
-          "summary": "A certification exam rarely goes wrong on exam day. It goes wrong three weeks earlier, when \"I'll start this weekend\" turns into forty browser tabs and one very long Sunday. Reading the docs again feels like studying, but it mostly tests whether the page…",
-          "published": "2026-12-27T09:20:36+00:00",
+          "title": "How do you ask for help without feeling like you are wasting someone's time?",
+          "link": "https://dev.to/userxnom/how-do-you-ask-for-help-without-feeling-like-you-are-wasting-someones-time-9if",
+          "summary": "I delay asking for help because I do not want to waste anyone's time. Then I waste three days of my own. What makes asking easier for me: say what I tried, ask one small question instead of my whole problem, and thank the person with what their answer…",
+          "published": "2026-12-27T16:34:18+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "4Litro celebram 20 anos de carreira com espectáculo hoje nos Prazeres",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORzFsUTlJS08zanFZazlrdXBoZ3VNbkx1TEk1YTJmNzB5ZzEzVVJqRlpGY2RiWDlBV1RUUUVYVTBMaUQwZVJqZ2FIcnlRNGVQcmVENG4tdTJwc1FxeVAyaW0tYW9GU3RMSlZKRl8xWDNITk1iTEtxQUNKUHhtTkRzT3RvazBicEIzYkNTcFp0NUgtUG45Sk56OXpLMlQ5cENvTTY2b3RaNlVtTEJ4QzczUmozZjlsUUdh?oc=5",
+          "title": "Four Linux mistakes I see in every beginner week",
+          "link": "https://dev.to/minamagdyrushdy/four-linux-mistakes-i-see-in-every-beginner-week-4l5a",
+          "summary": "I have been teaching Linux since 2019. My course has passed 53,000 learners, and if I wrote down every mistake I see in the first week with each of them, this would be two articles instead of one. The mistakes below are not about commands. Commands get…",
+          "published": "2026-12-27T16:30:07+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Remote Job Interview Prep: A Practical Checklist for Caribbean Applicants",
+          "link": "https://dev.to/caribbeanremotejobs/remote-job-interview-prep-a-practical-checklist-for-caribbean-applicants-2md8",
+          "summary": "Remote interviews reward preparation you can control. You cannot control who else applied, but you can control how clearly you communicate, how reliable you look on camera, and how well you understand the role before the call starts. This checklist is written…",
+          "published": "2026-12-27T16:21:38+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Why Nobody Uses Your Side Project in 2026 (and How to Get Your First 5 Users)",
+          "link": "https://dev.to/alanwest/why-nobody-uses-your-side-project-in-2026-and-how-to-get-your-first-5-users-2jn0",
+          "summary": "If your side project has no users, you have a lot of company. On December 26 a three-paragraph post called Tell HN: Everyone is building something and no one is using anything went to nearly 1,700 points and past 1,200 comments in about a day. That's a lot of…",
+          "published": "2026-12-27T16:10:01+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "الفرق بين اللاب وسيرفر شغال: أربع حاجات قبل أي تغيير",
+          "link": "https://dev.to/minamagdyrushdy/lfrq-byn-llb-wsyrfr-shgl-rb-hjt-qbl-y-tgyyr-37m3",
+          "summary": "في اللاب بتبوّظ الحاجة وتصلحها وانت مبسوط. في سيرفر شغال، نفس الغلطة بتوقف ناس عن الشغل، وبتتحاسب عليها. الفرق مش في الأمر اللي بتكتبه، الفرق في اللي بتعمله قبله. أربع حاجات بتفرق بين واحد جرب في اللاب وواحد اشتغل على سيرفر حقيقي. ١. بتعرف ترجع قبل ما تبدأ…",
+          "published": "2026-12-27T16:08:29+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "DEV.to feels human, while LinkedIn feels like a robot town.",
+          "link": "https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675",
+          "summary": "Yet, I am pretty sure DEV.to has far more bots (at least, you come across bots more often). I was trying to connect with people in my field using LinkedIn. But the experience was quite depressing. First off, LinkedIn doesn't let me search for what I wanted…",
+          "published": "2026-12-27T16:05:00+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Sem clube e sem anunciar o fim da carreira: Edinson Cavani afasta-se discretamente dos relvados",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOekNWZ1M3VE96VGZOV0xYZGdvY21iQmttMDZYWDdqYXM1aFdpUFNtUDRfRm5iQTM1WGhBZHFab0hGZ1ZUMTlyd2JzRGZPemJhdWxtdk5ZMzQxaHU5N3lJUkhMMnY0S3pwS1ZtSXNPekFqZHlmbi1OeHpoZ3lrVHF2Ul92S3pEcGMtMmJvQ3ZyR1EyQmxUQ1dmM0Z6N3J6U3dCSDkwUUc5bWtCWmFYaWJrSUViVnJvNEpQUnVNbWNGUjdNMlpobGMzVXJzYzBEV0tDa1VXaGNFMG5CUQ?oc=5",
           "summary": "",
-          "published": "2026-12-27T06:07:00+00:00",
+          "published": "2026-12-27T14:00:00+00:00",
           "image": null,
           "source": "LUSA",
           "feed": "Google Notícias · carreira em TI",
+          "lang": "pt"
+        },
+        {
+          "title": "Empresa de tecnologia abre 400 vagas de emprego em Pernambuco; veja como se candidatar",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcF9vbzFodmVVM2VZdnNHTmh1Sl9LZWhmNHhZNmRyekJRT3owd0hIaURNd2VxVjJSTWo4Ql9PSkozM21oVXNKM0ExeUFra2lMenVDdTh0WHFveWpRZnJTbC1SOHhtUUN1bWFULUMyZ1ptSXNIRkJvUDF5NVk0TWtUbjV3ZzdOYjUyeTRralk0dTdJalFuRDZGUExvcEJDY2Z2RnlqaXdEbVFYaHIxdlpPVmg4SHRsSHZveERyOGFqQ0NqS0doQ1pTZ1RaZGkzbTlieWZFa3p2SWdlX0x2N0Utd2pCWUlpMmRmVjVKNnpxVnh5MXNqS0tEUzlXNkl2eUFkRWp1YzM4Rk1JZEJHRTdaUg?oc=5",
+          "summary": "",
+          "published": "2026-12-27T13:20:00+00:00",
+          "image": null,
+          "source": "Terra",
+          "feed": "Google Notícias · carreira em TI",
+          "lang": "pt"
+        },
+        {
+          "title": "IA ameaça mais o emprego de mulheres do que o de homens no Brasil",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRU1XNU5OcXBWZ2lTYVJGd2lQeDh2cW9Tdnh0NGpyLWhhc3lBZ1JCRDlQckxmUkx0cS12U0NoSnJRVGxuYVpFZDJPRzdXRVpxZWZfZU92M29FUm9HZGwya2J6U0RpcEdPaVdPLWpvQmdzb0N4bTdMVGhDYlh4TnJHYmp1OVQ3c3FxRjN3VTZzWUQzZXY0dFJFUGdYdVg5eGFJbHoycFBxOGpmRHoyaEE?oc=5",
+          "summary": "",
+          "published": "2026-12-27T12:20:43+00:00",
+          "image": null,
+          "source": "TV Sim Brasil",
+          "feed": "Google Notícias · vagas tech",
+          "lang": "pt"
+        },
+        {
+          "title": "IA representa risco maior a cargos tradicionalmente ocupados por mulheres",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNb1M3bThKakQ0RzJmOTNmc1A1TkJVakt5TG8wUWlyaEo1VUVjOUlVUHF2UjZySlBJcUNZVFo1TnpKN0lHM2VkRjd6bk1aOTZnWUZpTGZqWkVEWGNyR204QXloR1J0QUxlWWp5TF9DZ2Q2UzNGaTljNUh4LUZmX1RSZmhKMTBsWlExTjNuNkdldVBaQ19hV2ZIVFRISzdTVTkwbHpWbWdhd1JWb3NQNHZyLXE1aldCcUZVSFczVFplSVY4S2YxSXNjQ3Boa9IB2gFBVV95cUxPQXlmeE41MXdNSVkwV0xxMU5OeEdObVU2bUpWOGpFdmdBeVEwMWV5eWVkSWxnUDA4NFoyTWk0aTJ2WGF3WG96QVR6eXY5cGItN1RRYnNfTjBabkUwSGJwTmt1UGJhU0lzaEZmSzhINUpFY0V0OUZOZDZyWXZMMjRrbngyUFVHa3BLU1pFVU1kM1BFVEN0aHVoR3lkdGNZLXc2aGI5TldkLWEtVHYtWFNHYTF1WEhleS1sRGh6M2pkY2V6dlg0OE9PRm93SUx6R1VlZ1BMQ3UyTUxkdw?oc=5",
+          "summary": "",
+          "published": "2026-12-27T10:15:00+00:00",
+          "image": null,
+          "source": "Valor Econômico",
+          "feed": "Google Notícias · carreira em TI",
+          "lang": "pt"
+        },
+        {
+          "title": "Modelo brasileiro da Apple inspira 19 centros no mundo",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2ZYeWVlMk9DYjZBNFo1SzNCNU1uaDFSbXhVc3lweGQ0MHF5dERhcFYyOHdoUG9BbFZJM19MWEtNdVBvMnBxNHdyV2E4dEZ6Rk1NYjlUTnNTM0dnNGpxTUV2b3gyX1lyczI3c0o5cUo3cDRlY2pEOWE3YzhlTW9TRHRDdnZTelZTajZBZ3dRdlE3VjBFeGhydmhqSQ?oc=5",
+          "summary": "",
+          "published": "2026-12-27T03:34:00+00:00",
+          "image": null,
+          "source": "Jornal Diário do Povo",
+          "feed": "Google Notícias · vagas tech",
           "lang": "pt"
         },
         {
@@ -459,6 +489,16 @@
           "published": "2026-12-27T02:25:30+00:00",
           "image": null,
           "source": "Estratégia Carreiras Jurídicas",
+          "feed": "Google Notícias · carreira em TI",
+          "lang": "pt"
+        },
+        {
+          "title": "Após 46 anos de carreira, Roupa Nova anuncia o fim da banda",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVTIzdHIwNlA5MWRrQkJKN0EtbmFvWmx3dDhsbFNqRW5fek84NWxJTzJ2TkticmFYcHpYV05Db1hiNXR4a2E2VUVSRG9BeW1kS2g4b2EzOTlDc2Y1S0o5RDdzaUxNLUl2WXNzM1pmMEVmcVZRSmdMTm94b1FwNXp4a0Ztblhld2FwZExkZExSajZzeEVzSTh5dFZR?oc=5",
+          "summary": "",
+          "published": "2026-12-26T22:24:00+00:00",
+          "image": null,
+          "source": "portal jornal do norte",
           "feed": "Google Notícias · carreira em TI",
           "lang": "pt"
         },
@@ -513,26 +553,6 @@
           "lang": "pt"
         },
         {
-          "title": "Ronaldo arrasado na Alemanha: «Triste fim de carreira no deserto»",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdmwxei1rSU1NNEl1aGVKX3RCM01VQUs0NWJFdTEtWkpZN1Vpb0tRUVM4T21KWkl0TnNVOTBiR2lOeWRaTEEtN0Jobi1say1EVUlvcnNFMkY2bFdzcHZrbjY5SVVOSEVBcXRpN1FaSXdDZEZmTVMxVl9OZ3V5bXhTVHV2OVRUWi1USHdzM2J1Smx3YTcwTGZueldzbk1xLW5GbExFeF9MbS1zYU1lZW5z?oc=5",
-          "summary": "",
-          "published": "2026-12-26T17:45:00+00:00",
-          "image": null,
-          "source": "SAPO Mag",
-          "feed": "Google Notícias · carreira em TI",
-          "lang": "pt"
-        },
-        {
-          "title": "Morreu José Manuel Lopes Cordeiro. PR destaca \"vasta carreira\" da referência na história do património industrial",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPV3hRdVJkQWx5V1Q0OXVVd2QzSUVYYzdIUWZoSmxzOGhHU29PdGhBalhyVldoSDJWaDhxVVdhZ3JyTXVQRnV1dmJLNlJtTlhtZ1ZoaFVrdzBVc1cxUWl2ZldJaEk1cjBfeVg1WVhWYUcwLV9UOFV1MjdzaG5yV05KMzVnZGp6WDZNb1E0NjN3bVlLUkstSVg1TldLbG1CM2UxTERuU25ZQTdKVFhiNmJVZmxnend3bGVZUFV5dFVtc1RGTjZsNGRBa0hiSExhUlFzQXZ2LTBIbWRWNnJzRDY2VU4zVl9yTkNScmZlaA?oc=5",
-          "summary": "",
-          "published": "2026-12-26T15:24:27+00:00",
-          "image": null,
-          "source": "24 Notícias",
-          "feed": "Google Notícias · carreira em TI",
-          "lang": "pt"
-        },
-        {
           "title": "Dados:Concurso com salário de R$17,7 mil coloca carreira em proteção",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNnhBdXFCZVhqVDFfVDN0Rko3RURsaVNGMUVYMGxPZ3U0UDIzNVRMZGxFcEJzMy1iR3NfMEFMazB1Zm11YzQ3U0FVUjRvVFEtVEtSVGZNSThmU09rM2dGN1JhVTV0bFRPMF8xOEplbmRUTjBhbEtDc1hveENFY1IzV0lub3FWcmVvWkhfM1Q5M2hGMTlz?oc=5",
           "summary": "",
@@ -550,16 +570,6 @@
           "image": null,
           "source": "GZH",
           "feed": "Google Notícias · vagas tech",
-          "lang": "pt"
-        },
-        {
-          "title": "Muitos engenheiros de tecnologia no Reino Unido e nos EUA estão abandonando seus empregos para se tornarem eletricistas ou mecânicos de automóveis.",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSnpVTUhJeXlIYmRuLXQzUHpfZ0lXZHRneG5rcUFKc2Z5SG9kZ0pxbmFLQUZLSmtkSEhkWHBxMTgyN0Z1azRqbC1BcFVxUEVtYTRoSmlUUUpkWFNVeTB1Y0FDekFyTnUxOGZjcDRVTkp3S3VLMEZTU1lSTjhjb2JfUkdCVTFJeUpUd1QwVU84UjlOZldzbERZ?oc=5",
-          "summary": "",
-          "published": "2026-12-26T12:48:44+00:00",
-          "image": null,
-          "source": "Vietnam.vn",
-          "feed": "Google Notícias · carreira em TI",
           "lang": "pt"
         },
         {
@@ -583,32 +593,12 @@
           "lang": "pt"
         },
         {
-          "title": "Desafios para jovens no mercado de trabalho com a ascensão da IA",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX0prTWp5bnpQdWUzZjlKWFVvZDNRZW9qaDVpRWM2a1VfVl82UXFnZzl0bE14ZUgyODUza3U5YUMxYzdwVk5wcGlaUTFJQkFRTzBhd0hNcXJZcGE2aVc0T3NzQWJlX3RMNk12VURnUnRERmZaUXRlSThzWE1LdUJfU2xNbDg2Z3Y5S1NvNi13d3VrUjJjSFFTcA?oc=5",
+          "title": "Reese Witherspoon diz que trajetória não existiria na era da inteligência artificial",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYWticHNZVklfZVZPSHNrQVNXTFFabkNqd2wwaHhwX3JTblpSbVFEeGUwMmVHNEE4SzdOZk5PLVJVX0dMLXJHai1lTWFMak1VbmtiWmJkTW5YTllDMVc4S1dtTVgzdjNZVGFLdjRfMXN0WDJqdlZkVF9uMG1oTm1TTU1SWFhQVWpPSlgzaUdvQ3RQWEhQZVBXanZkUUh3Sjk3bFh1U2tWQWF4a3dPVmxr?oc=5",
           "summary": "",
-          "published": "2026-12-26T08:15:14+00:00",
+          "published": "2026-12-26T11:02:21+00:00",
           "image": null,
-          "source": "boca.com.br",
-          "feed": "Google Notícias · vagas tech",
-          "lang": "pt"
-        },
-        {
-          "title": "Jovens temem que IA está roubando seus empregos - e estudos mostram que eles têm razão",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQd1FjcXBNVEx1U3VmcVhnLWFKbDI3d200Uzd4TDY5RWxIWGNMZ0VPZlpXRmp1RklwTXdaaTJNeDAwTFY2Y1lMM2RDVGxxNmE2WlVhQkppcVFRU0RsNUY1QmVlLVY4YXhSY1ZPbW5rRm1HN3dBWXRKUFVPc0JLSEZvRWJ3SmZxeEozZmhEOEZhU2V1andrZHpTVVh3amlDTktDMFVIS1F3QktFdVpFUWItLUhaZzhSVjdWZkU3R0o0M0RPT0xNM3hfLXl2cmF2M01ENWxCWUdkUW8xMWlKckxxTXdtcnYyZ3c4?oc=5",
-          "summary": "",
-          "published": "2026-12-26T07:10:37+00:00",
-          "image": null,
-          "source": "CNN Brasil",
-          "feed": "Google Notícias · vagas tech",
-          "lang": "pt"
-        },
-        {
-          "title": "Adapte-se à tecnologia para construir o futuro.",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJUFJMWXpMZkVhSTM2ZXpRR0pxMGVkREFVYkxDT0U0NmRFM0JaNU1EZGJHa0VHT3JrQjFFbXZ4TUtGRzZlTF82RHFaSTFUZUNfbXI0REx4a3BmWVVPeVJodTR1NjNSeFp6c3lhQlNyZFJQSmpmanZGRlNNbw?oc=5",
-          "summary": "",
-          "published": "2026-12-26T05:41:05+00:00",
-          "image": null,
-          "source": "Vietnam.vn",
+          "source": "Agora Litoral",
           "feed": "Google Notícias · carreira em TI",
           "lang": "pt"
         }
@@ -619,22 +609,112 @@
       "label": "IA e Impactos",
       "items": [
         {
-          "title": "Hackers usam inteligência artificial para atacar mais de 50 empresas de pagamento na China",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLWxUZ3pNS1BsMGdtOGRtT1VDa1BldUhWa0wzaFZ4NU5GLWlUMHdVWVA3R1VNdWM4UHdWc0lZbElnMnFEOE1ZNW41NEpNVVM4RHlsWnFsUVZrcVk5UnVTaVdlcjZWVFJBUy02UXZpYVI3RENaS2lhYkRHMDdsSUpIMHV2TFZRQWxvLVE?oc=5",
+          "title": "SK Hynix antecipa produção de nova geração de chips de memória para inteligência artificial",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmVkdjJiLTFXbW11XzBOWkIzSjdFRHAzTlJ3dWt4Tld1UEhzeEhPdkJWY2pQM1VJMjN0anl6cWNTc1hhUzdpOVpTMzZ2aGR5aFJTbzhTNTY2ZGVWT2djazRPWXB2eFJWem9uUzQtU2Z1MFk0N1lzWkp5bDczZVNIM2VwR3drRm9GVmlydVIwLXYteWZwUERvUDZRdWpJODBKQ2xHZFRPSW1lNjl4cGRWY1VjRUh4SmZCMXc?oc=5",
           "summary": "",
-          "published": "2026-12-27T10:00:00+00:00",
+          "published": "2026-12-27T16:40:00+00:00",
           "image": null,
-          "source": "Diário da Manhã",
+          "source": "Times Brasil | CNBC",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
         {
-          "title": "O que os brasileiros mais pediram para a IA do Google em 2026? Veja os cinco prompts mais usados",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeHBjRDRoZW9adTV3X3ZYRGZHTEVCYmJJcFVOclRhVjR4WFFEbE12TEtEVENVbTBzT0VmV2dadnlJU3pzZWlSbmlrT3RsbWF3WW15Mks2ZlBPNzMzc1A3SHZwc3F6ZjIydGVZcGxod1pwN2U3OUF3NVQ4cjdGZnZsTFA4T2dpdWsyRnZLQm5sWG40RC1Eck82UVFUN0g5WHdpakItOFlwTEVVMEgzWFpidkdFaGo1U3FFS0p2SlV2RzNIRmlNc1RGQg?oc=5",
+          "title": "Brasil prevê investir R$ 23 bilhões em inteligência artificial e desenvolver tecnologias próprias até 2028",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbk9YX3lIcU5jaUdreEYwZlVRYl9yVi1ialAzNE1JT2NHd3BsZzVHVmJsZDBBeFhpbEFTRDhFbGVTWVdfbWZyNVVvT3pXdVVmQWVHMm5xMG1SbmZxaU9vZUJUb1J5YmRDTHd1NUNTMi10RWt2VnI4UXlQckFRVmdjbWpqV3lnN0hFT3ZmZkh4TVpILVFBMDlyNnNQYWstcWtGeWRvX0ZGQmhGeHV6N3VfVDhJZlV4NlVvRUxnUnVHazdrZGxocHZBZA?oc=5",
           "summary": "",
-          "published": "2026-12-27T09:47:33+00:00",
+          "published": "2026-12-27T15:29:00+00:00",
           "image": null,
-          "source": "CNN Brasil",
+          "source": "Âncora 1",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "GTA 6 vira argumento contra o uso de inteligência artificial nos games",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdTNwMVdidFhXM1d4Yl9kNE5lTmhzdC0wR3J3N0MycUoySzFFcTBLUWU3QjU5S3dqakFNMDBlRk5RSWN0VnlXNjA1djhkcW5lQlEzcjdHckUycmhNMVVMcFhiWHZ0RFg3NkNUaURVT0hxRWNFZU5DTUUwLUVQUmJkS0Q0N1RiTTR2MTVpM0dqTjNHS0VjOFB3c0tjSXlqR2U4RUtjQ0ZpeDlnRkdySE5BeWxrVDhlcGZZTFBkU3FCNA?oc=5",
+          "summary": "",
+          "published": "2026-12-27T14:16:00+00:00",
+          "image": null,
+          "source": "Metrópoles",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Embrapa reúne 65 tecnologias digitais e acelera chegada da inteligência artificial ao campo",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWjRQR0lqdlNxX0ZnMWxTR2RxQlE1Qm5hbE04TWgta0NOR0I1MDdDV2dhZkZ4S1N2YzRlbTJWZklieElRYVVEZkxMMFdZLTJBMWZkNkpzZ283REdhcU9UWGllTXhKVXhUblhqdjFVVW9YUm4zS3FGRVJFOFRIWWpPSk0xVWp5UnZ5bWh6REN3THN2QVQwOHh5dHhia3IxM3R0MHlubkU2R1ByTk1JVUx6alp6WVJYS0QtejFIdi1SME1YeHFuMldITg?oc=5",
+          "summary": "",
+          "published": "2026-12-27T14:07:08+00:00",
+          "image": null,
+          "source": "Expressão Notícias",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "O desafio maior da inteligência artificial",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZWphU213ek55blhkYi1LdkVvWmV6aUlTRE5EMHJPQ0FZd3FsTUk1ZmxUUkFIUlhvQzRRMUMzeVRzZXVqajBoZEJlQi1KSlNVV3dDMVhBQUcyWkozOHlsRTE4a2FUcFBpUVdzMlJ2aDV5STdMTW5LeVU0YlJjTExKUTc0MGFoenRsSU4zeWNTalFSRVl0eVhLaS1FcGJWdHRjNml3?oc=5",
+          "summary": "",
+          "published": "2026-12-27T14:05:00+00:00",
+          "image": null,
+          "source": "Gente de Opinião",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Sua IA alucina e pode te fazer tomar más decisões, mas nem sempre a culpa é dela; veja 3 sinais",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX1JlclRYb3VuRkpXdHNmMDlxVTlkR003R1NZVnJQSHBrX3EwWTBiSjZpajJJeTRKbFFBY3hvTk9aSm5IWE8yYUFwUmFEWUozb1VfWldZMmh0YVZwbG9XVVFwdmdJckxYQlNVMTJqeDJNTWtCQjEwRTZ6eVdkOEJINGZFbHVaelVsUFJJQlJ2NnhpQQ?oc=5",
+          "summary": "",
+          "published": "2026-12-27T14:00:00+00:00",
+          "image": null,
+          "source": "CartaCapital",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Inteligência artificial já ajuda carros elétricos a frear de forma mais eficiente",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb01aMExCS3VRbXNBRVVCbWJQcTNyQ1pmUG1DeFVfQVJTNEpUMWNqRHo0eWdCcjZ6bGRZMmJwVlk3ZXVJRTFRMzdtSzNoSktKNC1qZHM2cjZpb09qTlFuWVkwYVlJTUFDVEFVZGdHWFcyUHMxN0Rodm84N2RtT19tNldBZjl0bUtpcmtsVUhVcDhCQm1UWEcwNVhHUWdwVDNKUGZMamE0MGlQbWlwTGVGYUptUkl5UnR1ZGs3ZmFpMA?oc=5",
+          "summary": "",
+          "published": "2026-12-27T12:00:00+00:00",
+          "image": null,
+          "source": "Guru dos Carros",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Ex-Megadeth, Jeff Young dispara contra a inteligência artificial: “Parece Frankenstein ou Exterminador”",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ1NDOWp3NXNXOS1HcTByWVRMU0kwYks2THdoRnl1bjUydTd5QldQdWNWTThuRWV4QmthWXZkbFpUT3AycDlrc1NKOTlpVW14cFU3bVB0OTdyXzR3MVNiUWJpX3h1VmMyLWhNS1NpdnNyUmR0OXpSOFIzVWdDM3NOcWt3cFRwM3V0TzZGTlVfQks5SVREd3g4V1A1a1J2Yk1DMi1zdmsxSkxpZ0k5dWxVenZVREF6ZFFycFFSN0hDbzF3eTZWektRdtIByAFBVV95cUxOQ1NDOWp3NXNXOS1HcTByWVRMU0kwYks2THdoRnl1bjUydTd5QldQdWNWTThuRWV4QmthWXZkbFpUT3AycDlrc1NKOTlpVW14cFU3bVB0OTdyXzR3MVNiUWJpX3h1VmMyLWhNS1NpdnNyUmR0OXpSOFIzVWdDM3NOcWt3cFRwM3V0TzZGTlVfQks5SVREd3g4V1A1a1J2Yk1DMi1zdmsxSkxpZ0k5dWxVenZVREF6ZFFycFFSN0hDbzF3eTZWektRdg?oc=5",
+          "summary": "",
+          "published": "2026-12-27T10:30:00+00:00",
+          "image": null,
+          "source": "Mundo Metal",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Ruy Carneiro propõe usar inteligência artificial para prevenir fraudes no setor público",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV21IaGtsVmdnZHYyMF84Q3dWTEktQVZyNzNXZWFaSXRBN0FoYnlRbDY0TkZ3ei1nODYzNzZuVTZNYTk1UFczSS1wQncwRlpJaUh4bGFSZ0RTd3ItcWRPam1rV0VZNlFzYU5vX295SXJKVjhCSWhadnViRHdZeUJSdzlIMnRFc3hHVXVwN0toU2hUczdRRF93MkRXNzhTd1pXOWRDQ3BfUmt0MW01NHp6ZQ?oc=5",
+          "summary": "",
+          "published": "2026-12-27T10:26:22+00:00",
+          "image": null,
+          "source": "Podemos",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Brasileiro cria linguagem que revoluciona o uso da inteligência artificial na matemática",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa0g2b1QzQ1NLZjlzOVFacWp2aTN3cmVlY1dhMEpsXzllbDN5MThvV0ZOSlhGNDhGY3hzWl9PSG5zLXVuRHcyZjZRSU03TlRydmhhZUpJOFFOV1lmSFlWSXBDMVdqWWtZeUV2anU5MDhHNXpQSk9uanEtZmdmNU9tTWdaaFdjQnhXTDk1OXRQRzdIMVhQdk51RXVnbFVZYkRta3dwOVJuZE9ZZktXNS1adXBwVkttNnNMcElqcURreU56cVVydERjTUJTNA?oc=5",
+          "summary": "",
+          "published": "2026-12-27T10:23:31+00:00",
+          "image": null,
+          "source": "Brasil 247",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Estamos desaprendendo a pensar? Especialistas explicam como a inteligência artificial pode afetar o raciocínio",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaThkSmxMNVBwcnVERUx4bDdkdTltTDdLV0JDN2xsUjdKSm54U3V4b1duTHRuMDN6Q0c4UE5uZldBX1hsOEw2XzdRU0xmdHVXaEFvX0lXVWN1QzFjX3hlV3NXeEpXLTZLNW5JZkhxcFBFSVNIWlV1aE93VThYNjB4bkRfYUNoZXFlUEZRazlLV0ljYnY2V0JZcF94Q0ZYN2kyVUxwQWZYOFh6Y2VJNHUzZVZPMnZZNXJXcTdhS0dCX3ZkdG8zSGd2ODQzdHBsVWFpaXc4QlJNb1hEa1pMUE5BLTJZRzE?oc=5",
+          "summary": "",
+          "published": "2026-12-27T09:01:00+00:00",
+          "image": null,
+          "source": "Ranking Pesquisa",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -659,72 +739,12 @@
           "lang": "pt"
         },
         {
-          "title": "Ruy Carneiro propõe usar inteligência artificial para prevenir fraudes no setor público",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV21IaGtsVmdnZHYyMF84Q3dWTEktQVZyNzNXZWFaSXRBN0FoYnlRbDY0TkZ3ei1nODYzNzZuVTZNYTk1UFczSS1wQncwRlpJaUh4bGFSZ0RTd3ItcWRPam1rV0VZNlFzYU5vX295SXJKVjhCSWhadnViRHdZeUJSdzlIMnRFc3hHVXVwN0toU2hUczdRRF93MkRXNzhTd1pXOWRDQ3BfUmt0MW01NHp6ZQ?oc=5",
+          "title": "Linguagem criada por brasileiro vira peça-chave da revolução da IA na matemática",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX0lKSXl5S1BScVl1WEpxcjh3Y3IydVRMZ0NxVExsSG1zRXA5RFdveE9JbHZEdzIxUXRablhIbGxZbjMtMnBEMGFadUhiYnhGcjNpeE5XQmdWcHBZSDM4WGVHdkpMLVdmRzRhLXJyMlo1cDVYZTNtMFdLYWQ4aGg1eWVaN2tudUc5X0NET1piaWs3OGstVmdlV0QzT3RXcWNWaWFKVFBTZm5VV1dPeFgwdDFfNlY2WFRZdnh3dHBibFpITjhHaUNmUXVVRUo?oc=5",
           "summary": "",
-          "published": "2026-12-27T08:01:29+00:00",
+          "published": "2026-12-27T09:00:00+00:00",
           "image": null,
-          "source": "podemos.org.br",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Criminosos aplicam golpe com IA em empresas chinesas",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaUsyZE9qMUJoNld2dVVpMkxieURWSWJaV0dOVDVpWllnRUtYY0kyaDdjVjYzdmRISWxwRlNwWURPTFZ3TXFuQkpUNERiY0hPY1R0NkxycnA0aWFrWTZESGdzamhxSER5czE2dnlkT2MtTUFpYXVHSEtnWW5odENfV2hrOHMyYTNoSU5fbEl4bTJDMVZPVVBfNldzWTdUeDlGc3F5NjM4TmpmaHpvQ1NnVDloaEVaSnIwRHpPejF30gHDAUFVX3lxTE5uYTNCTWwxSDQwUWlvRXlKLWNlSFFBMVBWMG03YWFzM29DeEtmYV80Qk1DUjdva3J5TzVjZk1OcURxdEtwd0NSeGFYck9zX19QVnRCdXJfMDlfWmJ5ZjhFeFRBcVRqS1ZrV1E3ZUJyYkhFVDVwNmhJdFJPVEo0TDJIMnc5eU5pUmV2aGVqNEFKMExLM25wcHVETXJGSmVJc2RVRVJNSkx0VXFDenhkM051eTFTYllMSXdJU2VYOVBFenRtcw?oc=5",
-          "summary": "",
-          "published": "2026-12-27T07:06:00+00:00",
-          "image": null,
-          "source": "Tribuna do Paraná",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Empresas de Shenzhen desenvolvem robôs de tênis movidos por inteligência artificial",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUjE4YWlKOXlaUlJMTGt3NVU0cGdoX01lNFZWMVdnTDU0dkh2a0FWUEVqOGNBeWpIVS1jY1oxV21FNFpLZWN2QlhQczQ4TjROSHRQOTlZeERzVGlESlJ2aDhzbDNTQnZoc3RENTBleGhFRUl5OTRUX29pZTdwRTF4ZFlLSWRHMFlm?oc=5",
-          "summary": "",
-          "published": "2026-12-27T03:18:34+00:00",
-          "image": null,
-          "source": "新华网",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Inteligência artificial e cérebro: estamos terceirizando nosso raciocínio?",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaG9XbTIxSVpkU2ctVTU2ZmloNkVHc3lZSmVhYlNxakxWLVdha05QNnQ1dnR0cFdyaU84dmVQRWRSV2o1M1VPMDdubVB4bDM0MDE1QVVGOFdQZ2dqYWs2WlVjTFJXNnZXdUdDWkgxMi05UnlkLW11SVpmTmlZaVI2eQ?oc=5",
-          "summary": "",
-          "published": "2026-12-27T02:12:40+00:00",
-          "image": null,
-          "source": "Novo Momento",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Especialista defende acolhimento psicológico na adaptação à inteligência artificial",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOempUT1lSUWxQUEVjWTljVGlkTzREZ1k5YUhSSjR6cTVSdHFqOVVvV0wxOTh2eE42MVlkTVYyTDVtbjlKRVFTdGJrMmlnOXUyM2RUVU1NQXdCU0Y0ekdIMTlIVUREN1Q4UnJpMk5NZ293cUVmY1k2TkJ5ZmZqSFlWYUU1cV81NEtqN3htVWRheHprSzhESW1GVDlDV1ltQXAyME1MdFdmTjZwbUpveG9GR19BN0xvY2JTTWh2QjdFMUoxMVJrZHdTVg?oc=5",
-          "summary": "",
-          "published": "2026-12-27T01:30:35+00:00",
-          "image": null,
-          "source": "CBN Goiânia",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Antes de falar em inteligência artificial, arrume o cadastro",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYkR1ZldaSDZyeHlpZWxYN19Fb1NaRVRTRjViZHdnWGVUcUtPQUNxb3pBdFQwLTlBdVZ0RV9SdkQ0RHMxLUUtT2VHWkg1dmRDcTd1ejlpWTgteVB3dFpDdXNqTzBIbzZvdVY4eG9WLUJwMWJQcWRxYTBjNXh6WHlvVHRicDgzaGZFTzdhazZFYi1kSUJ1QndKbHZ3TkFGOGRKM0xkOWlMRzY?oc=5",
-          "summary": "",
-          "published": "2026-12-26T22:15:00+00:00",
-          "image": null,
-          "source": "Capital News",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Congresso terá comissão sobre proteção de dados e inteligência artificial",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUw3eEx5WnJPLVBSVGJMSkhxZ2xtOFNLOVpNQ2JWSzhRSjhscWFldFJZZ2hNdThIREdpdHFLVmRSMW1wekNSVUhCaVhDdnV0TGhMbjkzdGN5LXNlX2JXdkQ4NE1QMHNmWjQxeXhXSmlvMWhQMlBValdiVk1OMl9SRTBwSHZ4cXpiR1FaUlByRHAycU0wMHlxZTA5R2lQNFNRX1ZpU0RIMEFiNW53d1dPUjFXSmpCQdIBtgFBVV95cUxNYmczdU9UMkRucmtKeXJrazU0N2dWZ3poQWtIYjhpWlpuS0RqTnRuVnRrdU81V1E2RTBxZzFIdkpqazQ2UjFVTkFxWXo1dXUyWXAzOUNQMkxOMDVXQllvbXQ5MkQ0RnZpdHVYd2tlN1pJVGpXa3VmWVR2bzNRUE5xbXJhbVpyb3duSFpEaFZNc1BNdFZDNjZ4RWp2NFFUZWVkdkN6TmxyZDVRT2NZc0hrYnN5dFVmdw?oc=5",
-          "summary": "",
-          "published": "2026-12-26T22:09:00+00:00",
-          "image": null,
-          "source": "diariodigital.com.br",
+          "source": "Folha de S.Paulo",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -737,36 +757,6 @@
           "source": "A Notícia do Ceará",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
-        },
-        {
-          "title": "Hacker usa inteligência artificial para atacar instituições financeiras e gasta apenas US$ 30, revela Microsoft",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTFh5X3VSbjQ1cmFTVndyUVpZVE9rVkNCaTR0WU9OWlBmSXE3Ul9kd2hBX0oyNHE3amp5dEJvZWRyRUJUVElTMjRxc0JfeV9OM1djY1dTT0xjWlhmaFluUjdwcTRwcFVBNXhTblk5NUpOOUw2ZXFSZXF6cUxTQTVkT1JkcWZRSWVfMFRGMVg0VVRMaXh3Z2p1ZGkxbUM2TmtiUEtDS00zVUZ2NTB1N3hB?oc=5",
-          "summary": "",
-          "published": "2026-12-26T18:00:00+00:00",
-          "image": null,
-          "source": "Times Brasil | CNBC",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "O que é e como usar o Tako, a inteligência artificial do TikTok [iPhone e iPad]",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYlF3WnNqTjhSX0t5ODh3NnhCcUVocTdrZjNtd1h6NnpTR2FkeVZNbnJWWHVUS3FmOVI1ajFVQm5sU3N0X1BMMGJtS1pZSVA2Q3ItNDBncjJGWTIzQUJlMG9CeXM5UktHMmhBdFVOZmdnb0NIUEpmSmlzRVl4eUlNZ2FoOER5bkM2b2hSaVU3QlItWHZhN1hNUjQxWWVsdWs1dlBhOHZ5NE91NWdzcTVFdl9kVS01WFhQVUw1Yg?oc=5",
-          "summary": "",
-          "published": "2026-12-26T15:00:00+00:00",
-          "image": null,
-          "source": "MacMagazine",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "A inteligência artificial não abolirá as classes sociais",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdlhzMVVIRF9lVHpZSlR4YW51R0tkSmx5M1M3c0FOOG12eUFJVWdLbHp0LVRHR3UzdG5BN21fcjd1UzZ5YjhwRm96cU9nbFU1M1hsaTFaOThYU3R2NTJTN2NkRnhmTk5yOWxlTHBLODdEV1gySFFValpWNTdUY0ZYUHVEUFI2TDcydXlFMA?oc=5",
-          "summary": "",
-          "published": "2026-12-26T13:59:20+00:00",
-          "image": null,
-          "source": "BNC Amazonas",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
         }
       ]
     },
@@ -775,10 +765,70 @@
       "label": "Dados e Fontes",
       "items": [
         {
-          "title": "Alckmin destaca crescimento do setor automotivo e avanços da política industrial brasileira — Planalto",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM2plOW8tc3RfNnRRRnNSY2ZJcWh2Q2daNWRBYW9jTzBYU3JXcVFfZi14X3FYdmROSTdwV05kZjhINk9XRUZES21FNHk5a3N3QzhkaDE0bFItTzdIa1lndGFvMGYxRjJtSU0takZnTERORHE4WGNXeUxwVHRia0U5a19IQzhTd1loSWQ2aEtSQzJReWc5dDlYbWZoYmpod3QzTGtnNERLN093VEl3MHBpVXFralVRWkdIQkdCc2JuOHNrSFJHRmF0MGF6OG1xbHJoZno4YXVnVFZqdw?oc=5",
+          "title": "Suspeito de incendiar casa de ex-companheira no bairro Messejana é preso em flagrante pela Polícia Civil",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY01aQ2tZRkhVeUhCd0JrMmVyaXdNWWtYYU4wV3otNU1WazBjV29JSlMtOUlISlBIZFhRR1l1MnJXazRHbldLR0hHNU1GbE1EZ3Mxc0puOHl3UTRYc3MxcDJYZ0dORVp3cXJGajRhNFVseWc1SWlMQ3praVI0cnctNzk3ZmVvRlo1MlltdG1PVzBtRXRVcGJPejMySWp5azhncThHQ2pYTldQY3hfQWtuYXVtOG41MGtwT05KbE05S2FLRWktVUxHYmxfWXVRV1FEc2RqTGpCS002cGpN?oc=5",
           "summary": "",
-          "published": "2026-12-26T19:17:00+00:00",
+          "published": "2026-12-27T14:52:05+00:00",
+          "image": null,
+          "source": "Governo do Estado do Ceará",
+          "feed": "Google Notícias · ciência de dados",
+          "lang": "pt"
+        },
+        {
+          "title": "Agenda regulatória da ANPD prioriza IA e segurança digital",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoajJyWU80bkNDZWl2bE54eFljMjgybGtYa25FLVBXbjJrQXJsSEVlTUt5T2pCa3c2WEZzN3JvdUI3NTFQYkd1OVNZNlAtYWlPQXB3YWY2M3hiMmh2dFVfU0xndTEtOGlrTmk2U0V2YVQ?oc=5",
+          "summary": "",
+          "published": "2026-12-27T13:18:48+00:00",
+          "image": null,
+          "source": "Claudio Dantas",
+          "feed": "Google Notícias · ciência de dados",
+          "lang": "pt"
+        },
+        {
+          "title": "Brasil assume compromisso internacional de pôr as cartas na mesa",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdGpLOGdRbXBsdkg4OWEzZGpzalhtZF8wSng5VXJMTktVZDZQNDhoVUtFTmlvMUtScUNPZkJ2NEc3MEF6Y1V3blBfYVl3QVo2VE1SR2JJZnd4eGFWbDNaS2l2VjYyTnVHMkpjeUlna2t2NDExLWd1ZGN2UURZYUJmb0dWbFdSNmhxdEUzVjhBSlozY2hqTVBOY3VFbWtzLVk4eDBEVmdXOHRQN01sWHVOMV8xWTk4YU9oczZJZ08wbWxJNHg4?oc=5",
+          "summary": "",
+          "published": "2026-12-27T13:07:00+00:00",
+          "image": null,
+          "source": "Agência Cidades",
+          "feed": "Google Notícias · ciência de dados",
+          "lang": "pt"
+        },
+        {
+          "title": "Corpo de Bombeiros atua em acidente de trânsito em Canindé",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdE5HYnZPR210bF9WNFlQOERjSW02YjhwUXJ6cFBiRVFnbFNJMnNZQldvUVRPR0kzdDBUSDZjbl8wcDdZOW4wekMtNTZJeVl5YS1STG5HYmdPUC1YRFFvcmNqVGxPNF93Rzc3ZG12ZXg2a0h6bjBkNTh3aEZSVzY2VU44aU05VGk5SmpKamRGbG4yV3VucF9iRHZYODRKZ21YeFprNA?oc=5",
+          "summary": "",
+          "published": "2026-12-27T12:39:59+00:00",
+          "image": null,
+          "source": "Governo do Estado do Ceará",
+          "feed": "Google Notícias · ciência de dados",
+          "lang": "pt"
+        },
+        {
+          "title": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
+          "link": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/",
+          "summary": "A practical comparison of three open-source detectors and a local LLM, based on 79 emails to a made-up customer support inbox. And why the polite attacks are the ones that get through. The post Prompt Injection Detectors in Practice: Testing Three Models on a…",
+          "published": "2026-12-27T12:24:00+00:00",
+          "image": null,
+          "source": "Towards Data Science",
+          "feed": "Towards Data Science",
+          "lang": "en"
+        },
+        {
+          "title": "Nota de pesar pelo falecimento do pastor Genival Bento",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc0p6ZkVpeEFoNkRmbHZpMnFBRnphYkYxNnR2bVJQM2xGVlZCNzRTMzhlY3NJNFZKQTU0MTZ2YTVodURxbW9qSkZ3bm1DR0QtSHBIUFljeFFZRUg4T2xvVW5HTnJKTy1ES2dYem96b3JSR1RUVHY0ajhET24ybXNQM0FDRElNRG8zczMzZ2FIS0pSajlPbkcyRnl4VUFFOFNMVTBKYlYxdUpRT0Z6U1dIdQ?oc=5",
+          "summary": "",
+          "published": "2026-12-27T12:17:00+00:00",
+          "image": null,
+          "source": "Assembleia de Deus no Estado de Alagoas",
+          "feed": "Google Notícias · ciência de dados",
+          "lang": "pt"
+        },
+        {
+          "title": "Presidente Lula anuncia Fátima Bezerra como nova ministra das Mulheres",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcHRWRlJsc3dGcEQyNFlQZ3R6T09EOFdWak9zOEd3eHJpdWxqaFZvNWRUdnYzcFlXR0dYMTdRTTBld0RQNmtSUVNtV29Ea0hUdWlQSzV2ZzRNejdsblF6eGpwYmdLdVJyRnZpX3JtWGJsVF84MUdubmx5Um9BWjJteDFVcG9faWdDcFA4N2c3aFhOZ1BqUHdETE5KY2d2WmliSVpVb0R6Z0o2cVR3VUZEaHM0VS0zOGZUMWZkTkxPUk40cVdhZXRWWVN1czU2b0NzMndSREp0MnNMWGZIZ1NBUkln?oc=5",
+          "summary": "",
+          "published": "2026-12-26T21:24:15+00:00",
           "image": null,
           "source": "www.gov.br",
           "feed": "Google Notícias · ciência de dados",
@@ -826,7 +876,7 @@
         },
         {
           "title": "Abastecimento de água em Blumenau melhora neste sábado, dia 26",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR2JNVFdtbnZsNGtPZDVHS1cyWjc1X2VDZlItLWthU2NQNUVPZnVwd0lDQUpHZFZQZU90R2lyYlZYMS1aaHE5d1BrcFdyMGlZV09XUmNNQlk0SThXM2FfX1dLV2RUWUtZMDU3SUtrS0s3UlI4OWxRVEVIVkFQNlBobEN3SmM1WVJ0dEFOT0UycklpekNVd2hVRmxtbUJKZ0Nr?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbVJQY0pmdWFBWnpJZHZRcXhaTml5eG45NWdYb1IwcXBjWldxZ3V0M3JYUV8yWVcwLXVGcE1zY0RCdHFEOEs2YmZtRldUS1pjR1RmaEdyUS1vcmlLYmRxNzJJbG5wdHVqR1pSTTQ3SGVXbXFpTW4waDJYV1E1WU5nTHcycHJjbXk0ZGZJYm9DUzlvSUtkbTN6SUF6TQ?oc=5",
           "summary": "",
           "published": "2026-12-26T12:33:20+00:00",
           "image": null,
@@ -863,46 +913,6 @@
           "source": "SAMAE - Blumenau",
           "feed": "Google Notícias · ciência de dados",
           "lang": "pt"
-        },
-        {
-          "title": "Concurso ANPD: linha do tempo das mudanças na LGPD",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ1lERG9NNlhwa0liQ3EwUFpwUERyYjkyWHJ3aVk2M08wZUs5YmFYNEp4S21uNk91ZXZ6VWlJWkJ6YmlvMnRqb2ZzMHZBUDV1UUp0bmlIV1ZXZDBHLUNJLUlJcU9EY0w1bk95RE9memYxLVNBZEtzTXVRR1NlX3VCejJqMU1oX1c3eGhTdXJPV0w?oc=5",
-          "summary": "",
-          "published": "2026-12-25T12:00:00+00:00",
-          "image": null,
-          "source": "Blog Gran Cursos Online",
-          "feed": "Google Notícias · ciência de dados",
-          "lang": "pt"
-        },
-        {
-          "title": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
-          "link": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/",
-          "summary": "Skills as commands, plain files as memory, a graph for cross-file questions, and a shot review page, drawn from 634 lessons and shared on GitHub. The post 4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts appeared first on Towards Data…",
-          "published": "2026-12-25T12:00:00+00:00",
-          "image": null,
-          "source": "Towards Data Science",
-          "feed": "Towards Data Science",
-          "lang": "en"
-        },
-        {
-          "title": "CBMCE reforça segurança no fim de ano com Operação Festas Seguras",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUU05LW55NmdQc2gyblhOUUhacE1yNlpiUl8yWG5VYzk0Vm5qLTBNLWtrYXdFZmFsSmxsRWs3dXpzZkc2Tk45XzFMTjFfbXNSb0drSXRPY0NpNjcxS0w4Z2lwM1AxNl8wdjdGSUtQX0VBSjNZRjYwNXZIRnZXOWNOeFB2UkdDZ1VxdkN6bWF0NWwtMUlEVkY5RzZPQUZDejBPUVBCaE55QmZ5RU1tUGc?oc=5",
-          "summary": "",
-          "published": "2026-12-25T11:52:49+00:00",
-          "image": null,
-          "source": "Governo do Estado do Ceará",
-          "feed": "Google Notícias · ciência de dados",
-          "lang": "pt"
-        },
-        {
-          "title": "Nota oficial sobre incêndio em estabelecimento comercial",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWER2eXNTX0REZGM0NWJXa0xmN3prU0VZNklRU0tPelNkbXdRQ290TEx1MWFOODYzbFltVk9yOXhDS2VZQzc1U2p5UEgtR0NDUF9zSC1TaEFTVFhnOE0xQ254OTlLcU05dWRIVFAwZlBOb054VDVmMnF5QmlBX2syZU12dXlKeU1KVDhWQlpMRVcxTVg4WWdJMzFoZk5RRHBjY1E?oc=5",
-          "summary": "",
-          "published": "2026-12-25T11:42:06+00:00",
-          "image": null,
-          "source": "Governo do Estado do Ceará",
-          "feed": "Google Notícias · ciência de dados",
-          "lang": "pt"
         }
       ]
     }
@@ -914,7 +924,7 @@
       "url": "https://tecnoblog.net/feed/",
       "lang": "pt",
       "ok": true,
-      "items": 3,
+      "items": 0,
       "error": null
     },
     {
@@ -941,7 +951,7 @@
       "url": "https://www.theverge.com/rss/index.xml",
       "lang": "en",
       "ok": true,
-      "items": 5,
+      "items": 4,
       "error": null
     },
     {
@@ -950,7 +960,7 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "lang": "en",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "error": null
     },
     {
@@ -1031,7 +1041,7 @@
       "url": "https://news.google.com/rss/search?q=(%22ci%C3%AAncia+de+dados%22+OR+%22dados+abertos%22+OR+LGPD)+when:3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "lang": "pt",
       "ok": true,
-      "items": 10,
+      "items": 12,
       "error": null
     },
     {
