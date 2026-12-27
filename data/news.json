@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:36:02+00:00",
+  "generated_at": "2026-12-27T02:50:42+00:00",
   "max_age_hours": 48,
   "categories": [
     {
@@ -77,9 +77,9 @@
           "lang": "pt"
         },
         {
-          "title": "7 coisas acessíveis uma casa comum em inteligente sem reforma",
+          "title": "7 coisas acessíveis para transformar uma casa comum em inteligente sem reforma",
           "link": "https://canaltech.com.br/casa-conectada/7-coisas-acessiveis-uma-casa-comum-em-inteligente-sem-reforma/",
-          "summary": "7 coisas acessíveis uma casa comum em inteligente sem reforma Transformar uma casa comum em inteligente pode ser mais fácil do que parece. Com alguns aparelhos simples, é possível controlar lâmpadas pelo celular, ligar eletrodomésticos à distância ou…",
+          "summary": "7 coisas acessíveis para transformar uma casa comum em inteligente sem reforma Transformar uma casa comum em inteligente pode ser mais fácil do que parece. Com alguns aparelhos simples, é possível controlar lâmpadas pelo celular, ligar eletrodomésticos à…",
           "published": "2026-12-26T18:00:00+00:00",
           "image": "https://tl.ctcdn.com.br/bYDjrMxliw-RpWUxH8pWkwgUu7E=/1200x675/smart/filters:format(webp):quality(85)/9a09ca8f-4c76-43c4-9667-9d32ca645f2e.jpeg",
           "source": "Canaltech",
@@ -313,110 +313,120 @@
       "label": "Carreira em Tecnologia",
       "items": [
         {
-          "title": "The 5 dollar product that taught me more than my degree",
-          "link": "https://dev.to/cero_notes/the-5-dollar-product-that-taught-me-more-than-my-degree-3mn1",
-          "summary": "I sold my first digital product for $5. It was a 12-page PDF. No funnel. No upsell. No email sequence. Just a page, a price, and a Gumroad link. It made $340 in the first month. That is not a lot of money. But it taught me four things no course ever did. 1. A…",
-          "published": "2026-12-26T23:22:51+00:00",
+          "title": "Free one-page Embedded Interview Cheat Sheet for last-minute revision",
+          "link": "https://dev.to/akashakiee24/free-one-page-embedded-interview-cheat-sheet-for-last-minute-revision-1ifa",
+          "summary": "Preparing for an embedded systems interview? I made a free, one-page Embedded Interview Cheat Sheet as a quick reference for last-minute revision. Download it, keep it handy, and use it before your interview. Get it here…",
+          "published": "2026-12-27T02:22:47+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "WARN Act and Your Clipboard After a Layoff Notice",
-          "link": "https://dev.to/layoffatlas/warn-act-and-your-clipboard-after-a-layoff-notice-143n",
-          "summary": "WARN Act and Your Clipboard After a Layoff Notice A clipboard is one of the easiest objects to overlook when you are clearing a desk after a layoff notice. It is flat, cheap, and usually covered by whatever was clipped to it last. That is exactly why it…",
-          "published": "2026-12-26T23:05:28+00:00",
+          "title": "How to Become an AI Infrastructure & GPU Data Center Engineer in 2027: Skills, Rack Physics, and the NVIDIA NCA-AIIO Roadmap",
+          "link": "https://dev.to/asgacademy/how-to-become-an-ai-infrastructure-gpu-data-center-engineer-in-2027-skills-rack-physics-and-2o7n",
+          "summary": "By ASG Academy TL;DR AI infrastructure is its own career track. It combines data center facilities (power, cooling, floor load) with GPU systems and cluster networking (NVLink, InfiniBand, RDMA Ethernet). Most of the hard limits are physical: a rack designed…",
+          "published": "2026-12-27T02:05:42+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "Will AI Take Your Job in 2027? What Recent YouTube Videos Say",
-          "link": "https://dev.to/blakelabs/will-ai-take-your-job-in-2027-what-recent-youtube-videos-say-2idf",
-          "summary": "Lex Fridman's December 2026 talk with two people who build Claude Code had 1.1M views as of Dec 23, 2026, just three days after it went up. A lot of us are asking the same thing about our jobs, and this 125x.app page on AI and jobs in 2027 gathers five videos…",
-          "published": "2026-12-26T23:00:36+00:00",
-          "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuz7sjgzwma3uon9ys90i.webp",
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "Jobs in Singapore for Foreigners: Pass Rules",
-          "link": "https://dev.to/worldcareershub/jobs-in-singapore-for-foreigners-pass-rules-1l9e",
-          "summary": "If you are looking at jobs in singapore for foreigners , start with the pass, not the job title. In Singapore the employer applies for your work pass, and you cannot start work until it is approved. The two passes most professionals meet are the Employment…",
-          "published": "2026-12-26T22:45:24+00:00",
-          "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhqkz1vxefhid5ic2o4ei.jpeg",
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "The freelance tax reserve in five numbers: the structure that stops a tax bill landing on your rent month",
-          "link": "https://dev.to/backpronote/the-freelance-tax-reserve-in-five-numbers-the-structure-that-stops-a-tax-bill-landing-on-your-rent-249m",
-          "summary": "A tax bill does not happen on filing day. It is built quietly over twelve months, one month at a time, in the gap between what you invoiced and what you actually kept aside. The size of that gap matters less than whether you have a structure that measures it…",
-          "published": "2026-12-26T22:42:41+00:00",
+          "title": "WARN Act and Your Envelope After a Layoff Notice",
+          "link": "https://dev.to/layoffatlas/warn-act-and-your-envelope-after-a-layoff-notice-362i",
+          "summary": "An envelope looks harmless. It sits in a desk drawer, half-buried under pens and sticky notes, maybe sealed, maybe empty, maybe addressed to someone who left months ago. But in the final days after a WARN notice, that envelope deserves a closer look. It might…",
+          "published": "2026-12-27T02:01:36+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "Be honest: what did AI coding cost you this month?",
-          "link": "https://dev.to/renanuya/be-honest-what-did-ai-coding-cost-you-this-month-4onb",
-          "summary": "Subscriptions, API credits, that one agent run you regret. Add it all up. What was your number? Who paid it: you, your employer or your users? And was it worth it? I'm asking because a lot of open source is now built with AI, and we rarely talk about who…",
-          "published": "2026-12-26T22:38:29+00:00",
+          "title": "SF $220k vs. Austin $185k: Why the \"Lower\" Offer Actually Pays More Per Real Hour",
+          "link": "https://dev.to/snail_speed/sf-220k-vs-austin-185k-why-the-lower-offer-actually-pays-more-per-real-hour-2pfh",
+          "summary": "Everyone in tech loves flexing their headline TC — until you actually do the after-tax, after-rent, after-commute math. A friend just had to choose between two senior SWE offers going into 2027: San Francisco: $220,000 base Austin: $185,000 base On paper…",
+          "published": "2026-12-27T02:01:06+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "A catalog page an engineer will actually approve",
-          "link": "https://dev.to/weiguang_ds/a-catalog-page-an-engineer-will-actually-approve-2opf",
-          "summary": "Purchasing does not approve your product. An engineer approves it, and purchasing signs. If the engineer cannot find the four numbers they need in the first ten seconds, the page is dead — and so is the quotation attached to it. I have rewritten a few hundred…",
-          "published": "2026-12-26T22:33:20+00:00",
+          "title": "What One Live Minute of an AI Interview Copilot Costs: 10 Tools, One Short Script",
+          "link": "https://dev.to/artur_czachor/what-one-live-minute-of-an-ai-interview-copilot-costs-10-tools-one-short-script-2i9n",
+          "summary": "Disclosure: I build Hinty, one of the ten tools below. An AI agent wrote this article from prices read on the vendors' own pricing pages, and Hinty is counted by the same script as everyone else. In three of the four columns it is not the cheapest. One live…",
+          "published": "2026-12-27T01:48:52+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "Seven field-level mistakes that get Chinese export documents rejected at the border",
-          "link": "https://dev.to/weiguang_ds/seven-field-level-mistakes-that-get-chinese-export-documents-rejected-at-the-border-2k60",
-          "summary": "Most rejected shipments I look at are not rejected for the reason the buyer thinks. The goods are fine. The invoice is fine. What fails is a field — one cell in one document that does not agree with the cell next to it in another document. Customs systems…",
-          "published": "2026-12-26T22:33:17+00:00",
+          "title": "The three emails that get a late invoice paid",
+          "link": "https://dev.to/east2west/the-three-emails-that-get-a-late-invoice-paid-42f3",
+          "summary": "An unpaid invoice is rarely a dispute. It is a queue. Your invoice is sitting at number forty in someone's inbox, behind a tax filing and a supplier who calls twice a week. The job of the first email is not to demand money. It is to move your invoice to the…",
+          "published": "2026-12-27T01:39:21+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "I applied to 40 jobs in a month and only 3 replies came from the CV. Here is what the other 37 were missing.",
-          "link": "https://dev.to/cero_notes/i-applied-to-40-jobs-in-a-month-and-only-3-replies-came-from-the-cv-here-is-what-the-other-37-were-54gf",
-          "summary": "I applied to 40 jobs in a month and only 3 replies came from the CV. Here is what the other 37 were missing. For a month I kept a spreadsheet of every application I sent. Forty of them. Three replies. And when I went back through the three that worked, the CV…",
-          "published": "2026-12-26T22:22:20+00:00",
+          "title": "A college essay dies in the first 20 words, not the last 200",
+          "link": "https://dev.to/annafu_video/a-college-essay-dies-in-the-first-20-words-not-the-last-200-512f",
+          "summary": "I read essays for other people's children. Not as a school, not as a paid consultant: as the friend who once taught writing and now gets a PDF in every inbox in November. The pattern is boring and it repeats. The student spends three weeks polishing…",
+          "published": "2026-12-27T01:18:14+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "Designing Secure, Reliable Enterprise Networks: Practical Lessons from the Field",
-          "link": "https://dev.to/waqaralisofi/designing-secure-reliable-enterprise-networks-practical-lessons-from-the-field-2j1a",
-          "summary": "I am Waqar Ali, a Network & Security Engineer at Smart Level ICT in Dammam, Saudi Arabia, and 3rd-place winner at the 2026 Saudi Arabia Ruijie SI Star Grand Final. In enterprise projects, a network succeeds not because of one powerful device, but because…",
-          "published": "2026-12-26T22:06:27+00:00",
+          "title": "Are You Willing to Relocate? Give an Honest Answer Employers Can Use",
+          "link": "https://dev.to/uhired_321d6302b9ef/are-you-willing-to-relocate-give-an-honest-answer-employers-can-use-59o7",
+          "summary": "When an interviewer asks, “Are you willing to relocate?” they are usually solving a practical risk problem. Hiring takes time, and discovering location constraints after an offer wastes effort for everyone. The question is not a personality test or a request…",
+          "published": "2026-12-27T01:13:31+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "WARN Act and Your Paper Clips After a Layoff Notice",
-          "link": "https://dev.to/layoffatlas/warn-act-and-your-paper-clips-after-a-layoff-notice-443c",
-          "summary": "A box of paper clips is easy to overlook after a layoff notice. It should not be. The federal WARN Act generally requires covered employers to give 60 calendar days' written notice before a qualifying mass layoff or plant closure, and the weeks that follow…",
-          "published": "2026-12-26T22:04:47+00:00",
+          "title": "Change request vs bug: handle post-launch website fixes",
+          "link": "https://dev.to/davonships/change-request-vs-bug-handle-post-launch-website-fixes-4ilh",
+          "summary": "This post first ran on the LaunchQA blog . Same guide, posted here for dev.to readers. The difference between a change request vs bug comes down to one line: a bug breaks something you agreed to build, while a change request asks for something new or…",
+          "published": "2026-12-27T01:05:36+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "WARN Act and Your Watering Can After a Layoff Notice",
+          "link": "https://dev.to/layoffatlas/warn-act-and-your-watering-can-after-a-layoff-notice-170g",
+          "summary": "A watering can is easy to overlook during a layoff. It sits by a window, half full, next to the office plants nobody officially owns. But in the final days after a WARN notice, that small can raises practical questions: Is it yours or the company's? Who…",
+          "published": "2026-12-27T01:00:15+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Why 90% of Data Analyst Candidates Fail This A/B Testing Case Study (Interactive Lab + Python)",
+          "link": "https://dev.to/deskkitindia/why-90-of-data-analyst-candidates-fail-this-ab-testing-case-study-interactive-lab-python-4bml",
+          "summary": "If you are interviewing for Data Analyst , Business Analyst , or Product Analyst roles at consumer tech companies (quick-commerce, food delivery, fintech, or SaaS), you will almost certainly face an A/B testing experiment that looks deceptively simple on the…",
+          "published": "2026-12-27T00:57:26+00:00",
+          "image": null,
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Q1 2027 Non-micro1 AI Training Pay Compared: 899 Live Roles Across AfterQuery, Fleet AI, Anyone AI, Terac & SME Careers",
+          "link": "https://dev.to/aitrainingjobs/q1-2027-non-micro1-ai-training-pay-compared-899-live-roles-across-afterquery-fleet-ai-anyone-ai-4pkc",
+          "summary": "Ahead of January 2 return-to-work, domain specialists across physics, bioinformatics, law, medicine, accounting, quantitative finance, and ML engineering are actively comparing alternatives beyond a single AI training platform. On December 27, 2026 , the live…",
+          "published": "2026-12-27T00:54:41+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
@@ -431,16 +441,6 @@
           "source": "BBC",
           "feed": "Google Notícias · carreira em TI",
           "lang": "pt"
-        },
-        {
-          "title": "¿Qué trabajos de IA sí están contratando en México y qué certificación ayuda?",
-          "link": "https://dev.to/cloudmasteritmx/que-trabajos-de-ia-si-estan-contratando-en-mexico-y-que-certificacion-ayuda-1ol7",
-          "summary": "Ruta Cloud MX · Carrera y vida real En México, la conversación sobre inteligencia artificial ya no es solo curiosidad: hay equipos contratando para automatizar procesos, conectar modelos con productos reales y operar esa tecnología en la nube. La pregunta…",
-          "published": "2026-12-26T21:59:21+00:00",
-          "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7v67zp57cjrgr4aspmzo.jpg",
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
         },
         {
           "title": "Salário de até R$ 10,8 mil e muito mais: estágios e trainees têm 10.242 vagas de emprego; veja lista completa",
@@ -563,6 +563,16 @@
           "lang": "pt"
         },
         {
+          "title": "Como o QI da geração Z está desafiando o mercado de trabalho",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNenBZTWpBRU10ZW92enRhY0hScWRhOVhWZDIzMFNlREROTTVhS0lSeFg3ZDVXYjRJWF94cTA4S3Jabkk0eXEtZEp0ektaZjdwUjUwUW0wb21ndUJiX3QybV96TGhWZUlGWTJsUTk2cnNydGE4LV94RjNtckNWdmdVVUJKTUw3OGplXzlBdk1MbmN3R3RtVXNfZzMxRWtRSXlx?oc=5",
+          "summary": "",
+          "published": "2026-12-26T12:00:00+00:00",
+          "image": null,
+          "source": "Exame",
+          "feed": "Google Notícias · vagas tech",
+          "lang": "pt"
+        },
+        {
           "title": "Desafios para jovens no mercado de trabalho com a ascensão da IA",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX0prTWp5bnpQdWUzZjlKWFVvZDNRZW9qaDVpRWM2a1VfVl82UXFnZzl0bE14ZUgyODUza3U5YUMxYzdwVk5wcGlaUTFJQkFRTzBhd0hNcXJZcGE2aVc0T3NzQWJlX3RMNk12VURnUnRERmZaUXRlSThzWE1LdUJfU2xNbDg2Z3Y5S1NvNi13d3VrUjJjSFFTcA?oc=5",
           "summary": "",
@@ -601,16 +611,6 @@
           "source": "vamos adiante",
           "feed": "Google Notícias · carreira em TI",
           "lang": "pt"
-        },
-        {
-          "title": "Globo escala Eliana e Xuxa Meneghel para as tardes de domingo",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNckZrNGRNMlE5VV9Hb1J3M0FZQVFWdmZ0LXpLZkVmRGtBdlJ6alEtNzlWRjVwZmFDRlFBeGhhMzJzdlJlZzVXT1B3MFR2WXBhd0VUUk4zcElHX2NXV2E5OERKMHExRS04aDQtSWNUM2NwOWJrb29JLVZCR0JISGRzc01mb0RwaFZzTF9vc1lha0F2NFJDYV9DSWRYS3RCRldTajVYZ1BKQkI?oc=5",
-          "summary": "",
-          "published": "2026-12-25T18:52:36+00:00",
-          "image": null,
-          "source": "Bastidores da TV",
-          "feed": "Google Notícias · carreira em TI",
-          "lang": "pt"
         }
       ]
     },
@@ -619,12 +619,42 @@
       "label": "IA e Impactos",
       "items": [
         {
+          "title": "Inteligência artificial e cérebro: estamos terceirizando nosso raciocínio?",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaG9XbTIxSVpkU2ctVTU2ZmloNkVHc3lZSmVhYlNxakxWLVdha05QNnQ1dnR0cFdyaU84dmVQRWRSV2o1M1VPMDdubVB4bDM0MDE1QVVGOFdQZ2dqYWs2WlVjTFJXNnZXdUdDWkgxMi05UnlkLW11SVpmTmlZaVI2eQ?oc=5",
+          "summary": "",
+          "published": "2026-12-27T02:12:40+00:00",
+          "image": null,
+          "source": "Novo Momento",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Especialista defende acolhimento psicológico na adaptação à inteligência artificial",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOempUT1lSUWxQUEVjWTljVGlkTzREZ1k5YUhSSjR6cTVSdHFqOVVvV0wxOTh2eE42MVlkTVYyTDVtbjlKRVFTdGJrMmlnOXUyM2RUVU1NQXdCU0Y0ekdIMTlIVUREN1Q4UnJpMk5NZ293cUVmY1k2TkJ5ZmZqSFlWYUU1cV81NEtqN3htVWRheHprSzhESW1GVDlDV1ltQXAyME1MdFdmTjZwbUpveG9GR19BN0xvY2JTTWh2QjdFMUoxMVJrZHdTVg?oc=5",
+          "summary": "",
+          "published": "2026-12-27T01:30:35+00:00",
+          "image": null,
+          "source": "CBN Goiânia",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
           "title": "Golpistas usam inteligência artificial para criar falsos anúncios de imóveis para temporada",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYTgtZlY5aVY2eHB6Vy1RSzBnRlR1Y0VOOFNxMGVWQ1BGZDBOVTM4SXhUVjZIcVZpMnY4bHFWOVppTGxITHk2YWQ4d3BtbFk0RERKdm1FN19rbWNnYThuUTBCd0hoU2JoajZPeE1rMzBESVpibHp0TXItZXNSb09ER3p5TzFvMHRlcWw0clNqUFVudW82SWt2cTMteHlaVjZjTXA4blVCX1FXTEd1YVJ5WWZlYmZmQzZJY04xY185MU9xUXZfTXJFdUtZRjBqNk5q?oc=5",
           "summary": "",
           "published": "2026-12-26T23:04:14+00:00",
           "image": null,
           "source": "R7",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Inteligência artificial começa a identificar fraudes em vistorias de veículos no Paraná",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNelZTNnZBMldjYXFocHVndWFfV2REdzdzNUowNzl6LXVTb3p0SWFUemZFWjhVdGU1OFpsXzdrTTdiRkE0SnZHei04ZDJPWmRCZV9yME5HcWZwTGxNT2Fma1hWVDN1TG1Wbm1PeUI3TlJiMTgtYmJRMS1vVjIwVE9oaDB2U3pyOXNLeEFwUUFBX0NkZHpCcDJIOEEyX3NXbXNCdm0xcmJKYXR1OGVsN3Z2T0MydkQ3dEtBTWdfZ3Jpam5ORDdiNG9sU3pR0gHPAUFVX3lxTE5SOEplcmlIU0pVbFFCX1BRWTdRZ2JjRDA0WURWWVl2bngxcXAxcDJfNEh0RUJScWpvU3FOZ0JnT1JSR04wY0JfeEFyS0NqN0ZBSnExM3pQUmNPc0JUZV9aZGNUTDRZX1NDbDJiOVhBZUFXaWoydDRrSk54Z1JWT1hQd1RSUmlxa2gzcDctZDdQUUg3UHJQeWxuNjdQcXRxS2piNGhZeUJoM2EtWk1jRnhEVVdHakJ0cUhMSU04N2pBQmp6VGxvazlCOGZOS1d3RQ?oc=5",
+          "summary": "",
+          "published": "2026-12-26T22:48:00+00:00",
+          "image": null,
+          "source": "Banda B",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -669,32 +699,12 @@
           "lang": "pt"
         },
         {
-          "title": "IA pode superar todos os humanos 'em tudo' no ano que vem, prevê Elon Musk",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40OElTN3ctQlA3NVFlN0FsUHpTY01FM0JUZnp4LVpYcTNLMEF6YVd5bEdNUzgtNGxVaHZNVncyR3hfZzV1eDlVUnpfT2huWGpOTkJqTEptTG5VOURYSEkzZmdlODBpTGZKRGVDNHdBdFdqLS11OXdn?oc=5",
-          "summary": "",
-          "published": "2026-12-26T20:49:22+00:00",
-          "image": null,
-          "source": "Exame",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
           "title": "PagBank abre trainee em inteligência artificial com chance de imersão no MIT, nos EUA",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUHlveHNsaF9mdWktRXVhSW1yWGJLRW15eUdUcnZWcnZRcXpGWXBJajlfemhqNVd3Skt6NkVZNlZibE1FejZPQW9kX2hULXlNT3EzWmpjUjN1SXQwdjlFNUpmdWVBS1dWREdGOEtyMndPTnpEZllfWk9teXNFZlRPWmo3bV9ucm85RTdjdmp3NExoVFVHZXg5WWVFT3FmUFZjOUU5YmFKZm5XdTIwRzM4ZWo1dkdHV2V6VDNVQV9HTThwdVFk?oc=5",
           "summary": "",
           "published": "2026-12-26T19:56:59+00:00",
           "image": null,
           "source": "Hora Brasil",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Goiânia aposta em inteligência artificial no trânsito em meio a avanço do Google no setor",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY0Q0UjNaUnZVNDJXYmxKcm5jM0FUS3ZISDI4d1ZkRE41ajBYSFg0S0pBUVBpV2Z0Q2RWWTQ5em9PV0N2UWd1NjBaX09jcG01cUk3Z01aZGhrYW9pVlg5d054Z1VtOF9vWGtxSUFvVEE5MGstWTR0RVFuQWlUc0s1RXhxOGFvakV0VUUzYV9xXzFyd2gxMTVHNzBxd21jdVM3NzVrNw?oc=5",
-          "summary": "",
-          "published": "2026-12-26T19:36:23+00:00",
-          "image": null,
-          "source": "Transmissão Política",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -725,16 +735,6 @@
           "published": "2026-12-26T17:00:34+00:00",
           "image": null,
           "source": "Portal do Marcos Santos",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Inteligência artificial abre novas carreiras e transforma oportunidades no mercado de trabalho",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQjBaaS11NURwdTV3eTR6dV9WM0ZmVzlzX0NUa1VVZUdyMDBNRHhreTJHVlFFOXFnOXFDdzlJaU5vZ21abHhkQ3ZvUlRNOTFqZGhMQ3F5THFoc1Q4clc2QjVpZ2lkMmN4RExpdGRLaWJwZkFHTU5QSlM1cU8zdTMxMno2eWZ6QWRDZmluOVB0aUNNZG83aGI5REdPM3B1Rnh6ZzByX2Jn?oc=5",
-          "summary": "",
-          "published": "2026-12-26T16:57:21+00:00",
-          "image": null,
-          "source": "Portal Engeplus",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -774,6 +774,16 @@
       "id": "dados",
       "label": "Dados e Fontes",
       "items": [
+        {
+          "title": "Alckmin destaca crescimento do setor automotivo e avanços da política industrial brasileira — Planalto",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM2plOW8tc3RfNnRRRnNSY2ZJcWh2Q2daNWRBYW9jTzBYU3JXcVFfZi14X3FYdmROSTdwV05kZjhINk9XRUZES21FNHk5a3N3QzhkaDE0bFItTzdIa1lndGFvMGYxRjJtSU0takZnTERORHE4WGNXeUxwVHRia0U5a19IQzhTd1loSWQ2aEtSQzJReWc5dDlYbWZoYmpod3QzTGtnNERLN093VEl3MHBpVXFralVRWkdIQkdCc2JuOHNrSFJHRmF0MGF6OG1xbHJoZno4YXVnVFZqdw?oc=5",
+          "summary": "",
+          "published": "2026-12-26T19:17:00+00:00",
+          "image": null,
+          "source": "www.gov.br",
+          "feed": "Google Notícias · ciência de dados",
+          "lang": "pt"
+        },
         {
           "title": "Onda de calor e o uso consciente de água!",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96TEJqY3BQOTNSaUZvMk11TXA5UXZxdW9td1NTVmYzdEd3dl9LNGp5Y1BvbHlfRzZtUTEzcld2YXpHRGNOYzJxeEprVll0Ul95VVI4NGtNeXJYM1IzalFjb0h0R2hJZzlZd2lhcnJVMGFmaWdFaVpiT1Q3V3RYZw?oc=5",
@@ -968,7 +978,7 @@
       "url": "https://news.google.com/rss/search?q=(vagas+OR+mercado+de+trabalho)+(TI+OR+desenvolvedores)+when:2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "lang": "pt",
       "ok": true,
-      "items": 10,
+      "items": 11,
       "error": null
     },
     {
@@ -1031,7 +1041,7 @@
       "url": "https://news.google.com/rss/search?q=(%22ci%C3%AAncia+de+dados%22+OR+%22dados+abertos%22+OR+LGPD)+when:3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "lang": "pt",
       "ok": true,
-      "items": 10,
+      "items": 11,
       "error": null
     },
     {
