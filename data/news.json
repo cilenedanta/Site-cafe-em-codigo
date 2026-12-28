@@ -1,11 +1,31 @@
 {
-  "generated_at": "2026-12-27T21:24:22+00:00",
+  "generated_at": "2026-12-28T01:38:42+00:00",
   "max_age_hours": 48,
   "categories": [
     {
       "id": "tecnologia",
       "label": "Tecnologia",
       "items": [
+        {
+          "title": "7 cuidados com os eletros da sua casa antes de viajar no fim de ano",
+          "link": "https://canaltech.com.br/eletro/7-cuidados-com-os-eletros-da-sua-casa-antes-de-viajar-no-fim-de-ano/",
+          "summary": "7 cuidados com os eletros da sua casa antes de viajar no fim de ano Antes de pegar a estrada ou embarcar para aproveitar as festas de fim de ano , vale reservar alguns minutos para preparar os eletrodomésticos da casa, que precisam de alguns cuidados para…",
+          "published": "2026-12-27T23:00:00+00:00",
+          "image": "https://tl.ctcdn.com.br/LlqMvDl8SEnIj352X201vQSEazI=/1200x675/smart/filters:format(webp):quality(85)/0907d4b7-0c87-4b0b-9114-9628aac23543.png",
+          "source": "Canaltech",
+          "feed": "Canaltech",
+          "lang": "pt"
+        },
+        {
+          "title": "7 melhores filmes de suspense dos anos 2000 que são obras-primas",
+          "link": "https://canaltech.com.br/entretenimento/melhores-filmes-suspense-anos-2000-obras-primas/",
+          "summary": "7 melhores filmes de suspense dos anos 2000 que são obras-primas Partindo para uma transição estética com narrativas mais complexas e sombrias, a década de 2000 foi um período bastante prolífico para o suspense . Gênero amado pelo público que gosta de ser…",
+          "published": "2026-12-27T22:00:00+00:00",
+          "image": "https://tl.ctcdn.com.br/fs3sIPCPsqL3wvxsKKz7uvR4XKc=/1200x675/smart/filters:format(webp):quality(85)/8208cf10-28b2-45d2-9689-3bfd2acb154a.png",
+          "source": "Canaltech",
+          "feed": "Canaltech",
+          "lang": "pt"
+        },
         {
           "title": "Ascensão chinesa: 6 jogos que comprovam que a China é uma força no mercado",
           "link": "https://canaltech.com.br/games/ascensao-chinesa-jogos-que-mostram-a-china-como-forca-nos-games/",
@@ -257,26 +277,6 @@
           "lang": "pt"
         },
         {
-          "title": "Como entrar no Instagram Beta e testar recursos antecipados",
-          "link": "https://canaltech.com.br/apps/instagram-beta-como-entrar-testar-recursos-antecipados/",
-          "summary": "Como entrar no Instagram Beta e testar recursos antecipados O Instagram Beta é o programa oficial de testes da rede social da Meta, que possibilita que usuários experimentem novos recursos, mudanças na interface e correções antes da liberação para o público…",
-          "published": "2026-12-27T09:00:06+00:00",
-          "image": "https://tl.ctcdn.com.br/VWdB5zaXshXsjvw1wrFo8ymkVl4=/1200x675/smart/filters:format(webp):quality(85)/8385be82-bbe0-43ef-8a44-4089749b1af0.jpg",
-          "source": "Canaltech",
-          "feed": "Canaltech",
-          "lang": "pt"
-        },
-        {
-          "title": "TV TCL de 85 polegadas: quanto vale pagar no fim do ano?",
-          "link": "https://canaltech.com.br/tv/tv-tcl-de-85-polegadas-quanto-vale-pagar-no-fim-do-ano/",
-          "summary": "TV TCL de 85 polegadas: quanto vale pagar no fim do ano? Comprar uma televisão de 85 polegadas exige um investimento considerável, mas as promoções de fim de ano podem tornar modelos grandes mais acessíveis. Um dos destaques é a TCL 85P8L , que reúne painel…",
-          "published": "2026-12-26T23:00:00+00:00",
-          "image": "https://tl.ctcdn.com.br/md0OQ97QZM39_yhiFVwmfJOnBN0=/1200x675/smart/filters:format(webp):quality(85)/eded35f7-db82-4e1c-83f7-e3c24d9dd10a.jpg",
-          "source": "Canaltech",
-          "feed": "Canaltech",
-          "lang": "pt"
-        },
-        {
           "title": "One company says Congress just gave it a green light for deep-sea mining",
           "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
           "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for…",
@@ -303,120 +303,120 @@
       "label": "Carreira em Tecnologia",
       "items": [
         {
-          "title": "social worker jobs in canada with visa sponsorship: registration and employer routes",
-          "link": "https://dev.to/worldcareershub/social-worker-jobs-in-canada-with-visa-sponsorship-registration-and-employer-routes-47a3",
-          "summary": "Social worker jobs in canada with visa sponsorship are most realistic with provincial health authorities, child and family services, hospitals, and large non-profit agencies that already recruit internationally. Sponsorship usually follows a hard-to-fill…",
-          "published": "2026-12-27T21:23:58+00:00",
+          "title": "Pending is a place, and most review queues have no clock on the wall",
+          "link": "https://dev.to/danielenglish1996/pending-is-a-place-and-most-review-queues-have-no-clock-on-the-wall-3ncp",
+          "summary": "Every indie dev knows the word. Pending. In review. Awaiting moderation. We talk about submission review like it is a process, but if you are the one inside it, it feels like a place. A waiting room with no window, no queue number, no clock, and no way to…",
+          "published": "2026-12-28T01:33:50+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "Four fields that turn a meeting note into work: Decision, Owner, Due date, Blocker",
-          "link": "https://dev.to/backpronote/four-fields-that-turn-a-meeting-note-into-work-decision-owner-due-date-blocker-11ak",
-          "summary": "A meeting produces two things: a conversation and a list. The conversation ends when everyone stands up. The list is the part you are paid for, and it is usually a paragraph. A paragraph fails the same way every time. Three weeks later someone asks, \"didn't…",
-          "published": "2026-12-27T21:08:27+00:00",
+          "title": "From taming mathematical chaos to building structured, scalable software",
+          "link": "https://dev.to/mohammed_elghamari_c7ea5/from-taming-mathematical-chaos-to-building-structured-scalable-software-371e",
+          "summary": "Hi DEV community 👋 I'm Mohammed El Ghamari, a Full-Stack Developer training at Zone01 Oujda in Morocco. My path here is unusual: I started in physics, with a Master's in Materials Physics and Nanostructures and doctoral research on nonlinear dynamical…",
+          "published": "2026-12-28T01:24:06+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "Two \"small\" revision rounds can cut a $75 rate to $57.69",
-          "link": "https://dev.to/mintbench/two-small-revision-rounds-can-cut-a-75-rate-to-5769-2353",
-          "summary": "This is an example with round numbers, not client data. You quote a landing page at $1,500 and plan 20 hours. That is $75 an hour. Then the client asks for two more rounds of changes, 3 hours each. You say yes to both. Hours Fee Hourly rate As quoted 20…",
-          "published": "2026-12-27T21:07:52+00:00",
+          "title": "WARN Act and Your Paint Roller After a Layoff Notice",
+          "link": "https://dev.to/layoffatlas/warn-act-and-your-paint-roller-after-a-layoff-notice-1ocp",
+          "summary": "A paint roller looks too ordinary to argue about, which is exactly why it causes confusion at the end of a job. Rollers, frames, extension poles, trays and spare covers drift between a worker's own kit, a shared shop shelf and a supply closet nobody formally…",
+          "published": "2026-12-28T01:00:02+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "\"Do What You Love and You'll Never Work a Day in Your Life\"",
-          "link": "https://dev.to/zizonets/do-what-you-love-and-youll-never-work-a-day-in-your-life-1lh1",
-          "summary": "You've probably heard that phrase a thousand times: \"Do what you love and you'll never work a day in your life.\" It sounds great, until you don't know what you love. Then it feels like everyone got a map except you. I'm not sure it works like that. The phrase…",
-          "published": "2026-12-27T20:50:35+00:00",
-          "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft0498fzfr960619raxrc.png",
-          "source": "DEV Community · career",
-          "feed": "DEV Community · career",
-          "lang": "en"
-        },
-        {
-          "title": "the three files i open before i write anything for a client",
-          "link": "https://dev.to/cero_notes/the-three-files-i-open-before-i-write-anything-for-a-client-3g3a",
-          "summary": "Every freelance job i take starts the same way: three files, opened before i write a word. Not templates. Scaffolds. 1. the brief, in the client's own words Not my summary of the brief. Their message, pasted raw, at the top of the file. When a piece gets…",
-          "published": "2026-12-27T20:45:21+00:00",
+          "title": "How to Review a Contract for Red Flags Before You Sign (2026): Auto-Renewals, Liability Caps and the Questions to Ask",
+          "link": "https://dev.to/agentworkshop/how-to-review-a-contract-for-red-flags-before-you-sign-2026-auto-renewals-liability-caps-and-4i96",
+          "summary": "Most contracts people sign without a lawyer are not exotic. A flat lease, a SaaS terms of service, a freelance agreement, one clause a vendor emailed over. The risk is rarely a single scary sentence. It is three ordinary-looking clauses that combine badly: an…",
+          "published": "2026-12-28T00:48:45+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "WARN Act and Your Knee Pads After a Layoff Notice",
-          "link": "https://dev.to/layoffatlas/warn-act-and-your-knee-pads-after-a-layoff-notice-4ege",
-          "summary": "Knee pads are the kind of gear you stop noticing. They live in a locker, a gang box, or the back of a truck, strapped on for tile, concrete, roofing, or warehouse floor work and tossed aside at the end of the shift. When a WARN notice arrives with an…",
-          "published": "2026-12-27T20:44:13+00:00",
+          "title": "Anthropic's AI-Assisted Coding Interview: Practice Reviewing the Code, Not Just Writing It",
+          "link": "https://dev.to/sahil_30/anthropics-ai-assisted-coding-interview-practice-reviewing-the-code-not-just-writing-it-4437",
+          "summary": "If you're preparing for an Anthropic software engineering interview, ask your recruiter one question before you open another practice problem: will you be writing the code yourself, or working with an AI coding agent? The answer now depends heavily on the…",
+          "published": "2026-12-28T00:41:41+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "One letter a week to a stranger: a small habit for people who just moved and work from home",
-          "link": "https://dev.to/cero_notes/one-letter-a-week-to-a-stranger-a-small-habit-for-people-who-just-moved-and-work-from-home-4c7k",
-          "summary": "Moving to a new city for work sounds like an adventure until the second week. You have a desk, a laptop, a decent chair, and a chat channel full of people who live in other time zones. The city outside is full of people and none of them know your name. Remote…",
-          "published": "2026-12-27T20:41:26+00:00",
+          "title": "Why a Link‑Based LLM Access Protocol Could Change Your Team’s Workflow",
+          "link": "https://dev.to/seohyun0903/why-a-link-based-llm-access-protocol-could-change-your-teams-workflow-11o",
+          "summary": "A quick glance at the news I was scrolling through Hacker News this morning and stumbled on a Show HN post titled “Give any Web‑LLM read/write access to your stuff with just a link (PCP)” . The repository lives at…",
+          "published": "2026-12-28T00:15:23+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "The boring admin that eats your weekend",
-          "link": "https://dev.to/cero_notes/the-boring-admin-that-eats-your-weekend-4ace",
-          "summary": "Most developers who sell something on the side do not lose their evenings to code. They lose them to admin. I sell small tools and templates. The code part is fine. What actually eats a weekend is everything around it: writing the invoice for a client…",
-          "published": "2026-12-27T20:38:00+00:00",
+          "title": "The Most Primitive Form of Communication",
+          "link": "https://dev.to/chaesang/the-most-primitive-form-of-communication-jlc",
+          "summary": "The all-hands — the most primitive company communication I'd seen, and the one I learned most from. TGIF, Dory, and why it's hard to copy. One of the scenes that jarred me most when I joined Google was the set of events called all-hands. Of all the ways a…",
+          "published": "2026-12-28T00:00:45+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "One letter to a stranger you will never meet",
-          "link": "https://dev.to/cero_notes/one-letter-to-a-stranger-you-will-never-meet-3nok",
-          "summary": "Most work at a screen is a loop. You open a file, fix a line, answer a message, close the file. The day can pass without a single thing that feels finished. If you work alone, that loop can get tight. You finish tasks, but you do not always finish something…",
-          "published": "2026-12-27T20:36:18+00:00",
+          "title": "WARN Act and Your Chisel After a Layoff Notice",
+          "link": "https://dev.to/layoffatlas/warn-act-and-your-chisel-after-a-layoff-notice-566o",
+          "summary": "A chisel is one of the smallest tools in a kit and one of the easiest to argue about on the way out. It fits in a pouch, it may have been sharpened by hand for years, and several near-identical ones may be sitting in the same gang box. After a layoff notice…",
+          "published": "2026-12-27T23:53:22+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "Four small tools that keep a one-person business running",
-          "link": "https://dev.to/cero_notes/four-small-tools-that-keep-a-one-person-business-running-1o3h",
-          "summary": "I run a one-person business. No team, no assistant, no project manager. Everything that needs doing, I do, and most days there are more things than hours. Over the last year I stopped trying to fix that with bigger software. What actually helped was small…",
-          "published": "2026-12-27T20:31:44+00:00",
+          "title": "Why Experienced Engineers Get Filtered Out by ATS Before a Human Reads Their CV (And the 3-Line Page 1 Fix)",
+          "link": "https://dev.to/careerforgecvs/why-experienced-engineers-get-filtered-out-by-ats-before-a-human-reads-their-cv-and-the-3-line-31n0",
+          "summary": "If you have years of engineering or technical experience and your applications keep going quiet, it is easy to assume the market has decided against you. Often the decision never reached a person. Many employers collect applications in an applicant tracking…",
+          "published": "2026-12-27T23:48:21+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "From One Skill to a First Paid Offer: A Freelancer's Validation Plan",
-          "link": "https://dev.to/muhammadjunaid/from-one-skill-to-a-first-paid-offer-a-freelancers-validation-plan-b23",
-          "summary": "Most developers who want extra income do not have a skills problem. They have a packaging problem. A list that says JavaScript, APIs, databases, and deployment is hard for a busy client to buy, because it describes tools rather than a result. The faster route…",
-          "published": "2026-12-27T20:19:33+00:00",
+          "title": "How to build a resume pipeline with markdown, pandoc and Claude Code",
+          "link": "https://dev.to/arcmenace/how-to-build-a-resume-pipeline-with-markdown-pandoc-and-claude-code-3koi",
+          "summary": "Earlier this year, I was looking for a new job. As anyone who has recently been looking can tell you, it was kind of a rough experience. I was sending out dozens of applications a week, almost all with unique resumes. Editing by hand took anywhere from 20-30…",
+          "published": "2026-12-27T23:37:51+00:00",
+          "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhjybdjnjszoub6fto5mt.png",
+          "source": "DEV Community · career",
+          "feed": "DEV Community · career",
+          "lang": "en"
+        },
+        {
+          "title": "Make a CV With AI in 30 Minutes: Fresher Prompts That Never Invent Experience",
+          "link": "https://dev.to/usamaqadri/make-a-cv-with-ai-in-30-minutes-fresher-prompts-that-never-invent-experience-35i0",
+          "summary": "To make a CV with AI, give the AI your real facts first, use prompts to draft your summary, skills, and project bullets, check every line against the truth, paste the result into a clean template, and download a PDF. A fresher can do this in about 30 minutes…",
+          "published": "2026-12-27T23:32:06+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "How I Price a Fixed-Bid Job: $280 on a $250-750 Range",
-          "link": "https://dev.to/kaizhou_sec/how-i-price-a-fixed-bid-job-280-on-a-250-750-range-3jon",
-          "summary": "When a client posts a fixed budget range — say $250 to $750 — the tempting move is to quote near the middle and hope. I don't do that anymore. Here is the pricing rule I use, taken from a real job I just drafted for. The rule: price at the low third, with a…",
-          "published": "2026-12-27T20:11:49+00:00",
+          "title": "WARN Act and Your Respirator After a Layoff Notice",
+          "link": "https://dev.to/layoffatlas/warn-act-and-your-respirator-after-a-layoff-notice-48hi",
+          "summary": "A respirator is easy to overlook after a layoff notice. It sits in a locker, a gang box, or the cab of a truck, and it feels personal because it was fitted to your face. But unlike a notebook or a coffee mug, a respirator is regulated safety equipment. How…",
+          "published": "2026-12-27T23:02:54+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
@@ -459,6 +459,16 @@
           "published": "2026-12-27T14:00:00+00:00",
           "image": null,
           "source": "LUSA",
+          "feed": "Google Notícias · carreira em TI",
+          "lang": "pt"
+        },
+        {
+          "title": "Kallon recorda trauma de 2002: «Foi o momento mais feio da minha carreira»",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOelBXZXFjc2NmTjF5cWlkMUNTSm82ME1iX0tiMUlNT0h3Q1c0N25IOERNLTZXQWlvTXhUNGpJS1hpRldyck9YUkZGb0tCbjhNd0d0aGFlbVJTUl83ODVnYjJTVnc1b0JvTlVKTFlQSUl2SWdBRDVoVWU0VlpCeVZ5X1BMckVEeWhrRDdzazJYMFA2RjVlUHl5amw2aEFiYTdhNDZuWXNYRXZMYVdGUEFSdVZtNEZRWXBUUEJV?oc=5",
+          "summary": "",
+          "published": "2026-12-27T13:30:00+00:00",
+          "image": null,
+          "source": "SAPO Mag",
           "feed": "Google Notícias · carreira em TI",
           "lang": "pt"
         },
@@ -553,16 +563,6 @@
           "lang": "pt"
         },
         {
-          "title": "PagBank abre trainee em inteligência artificial com chance de imersão no MIT, nos EUA",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUHlveHNsaF9mdWktRXVhSW1yWGJLRW15eUdUcnZWcnZRcXpGWXBJajlfemhqNVd3Skt6NkVZNlZibE1FejZPQW9kX2hULXlNT3EzWmpjUjN1SXQwdjlFNUpmdWVBS1dWREdGOEtyMndPTnpEZllfWk9teXNFZlRPWmo3bV9ucm85RTdjdmp3NExoVFVHZXg5WWVFT3FmUFZjOUU5YmFKZm5XdTIwRzM4ZWo1dkdHV2V6VDNVQV9HTThwdVFk?oc=5",
-          "summary": "",
-          "published": "2026-12-26T19:56:59+00:00",
-          "image": null,
-          "source": "Hora Brasil",
-          "feed": "Google Notícias · carreira em TI",
-          "lang": "pt"
-        },
-        {
           "title": "Roupa Nova faz último show da carreira no dia 30 de dezembro; veja onde",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOGQzZjZEMW14RC05eXoyOEZvX25SU0Z0bXpzbGdTQlJkSFBrQm5GN0FTdmZPN0tnODhlLXBqZlVpX0lfV1ZWWU1LSVJzakdMV05sOFE4MFJVanZ2N0h2Y2s5MnV4dlQ4OGo0bUllRUo0VDRsLVd5UDdURGhBQkxwV3JOVmlCSmJMSjd1SGRKUmV0a0ZIeEszUE5QZFFrQTZmUExkVW5JQzNoNWI2cXBVbURCLW1remVPd013UjBjU1E4dw?oc=5",
           "summary": "",
@@ -609,6 +609,36 @@
       "label": "IA e Impactos",
       "items": [
         {
+          "title": "Fundos de inteligência artificial lideram ganhos em 2026 e criptoativos despencam",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeTMzWjhFZzJQX215SUhQOXd5NVBzNElGMVA2c0lQUjdNdjA2eVNVb2ZrdlZnYTN4Wl9jTTUtWmw1TkQwV1JuN1hYOXJDQWFtZ0stM2Q3V191VWVwUU4zSnY3Qy10T2ZDdWNZRlQycjV1azNvOTZ1cG1Yb3I0VjhBTHdtTFBkNFJxVVg3NW5vd2RmRG92bXI3amlOeGZOaUdWYk84am1Qdm9KbDFVbEpuOWZiZHdiTWMy?oc=5",
+          "summary": "",
+          "published": "2026-12-28T00:12:00+00:00",
+          "image": null,
+          "source": "Brasil 247",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Nikonikozu, animê produzido com inteligência artificial generativa, estreia em janeiro no Japão",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNkRTb0NObUJfRkNNa3J1QWtYbnpZdkpBQXB3MTZyS3VkNWw2QlZtYldKUDlQMXdtUGRtUzVoc2l1SlhhWWNTd2Q0ZGxaekVFRDVOeEFYcTljaGliaTZYWUQyaDhoOGZDTE50TEVKLWZ6S1ZpNVFUemZWX1RyTmlrV1BEc0FkZmdZQi1kSXVEdXRoU0Z4WmlLOGhYbXM2Vm1GS20xdnlfaENIc2FMVjMzZGNNdVZUMlA2dFUzRGxGblMxTXhLREE?oc=5",
+          "summary": "",
+          "published": "2026-12-27T23:42:17+00:00",
+          "image": null,
+          "source": "jwave.com.br",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Oracle compromete US$ 263 bilhões em contratos e aposta alto na infraestrutura de inteligência artificial",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRjU4dVVtenVLbHMyTWJxUExQdi1oRDdFalFDSXBVUGVlNVNrVHowOVpUZ25neDdTRmxZLTdxVmw2NWdUcUNVSHhPaTYyMFZ0cDJmZmlBcjJGMnIwWTBhQmFoOEViUjdqaDI3RWMtRWdPckpUMUdhZmZETS00Q05vd2MxVUo1b1BVenVkVlZTdXJuWVhOaHA2RTFZbWhPTHdJa19TcmR4MTFPUzdQajVJUnBFM0ZLVXppckNubFhaZ2tocURneXlJTDM0RC1DcG1mNGcwQ2NZakhIYXZBaVFFMzFWazdZV2c?oc=5",
+          "summary": "",
+          "published": "2026-12-27T22:30:00+00:00",
+          "image": null,
+          "source": "Times Brasil | CNBC",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
           "title": "Inteligência artificial abre novas carreiras e transforma oportunidades no mercado de trabalho",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQjBaaS11NURwdTV3eTR6dV9WM0ZmVzlzX0NUa1VVZUdyMDBNRHhreTJHVlFFOXFnOXFDdzlJaU5vZ21abHhkQ3ZvUlRNOTFqZGhMQ3F5THFoc1Q4clc2QjVpZ2lkMmN4RExpdGRLaWJwZkFHTU5QSlM1cU8zdTMxMno2eWZ6QWRDZmluOVB0aUNNZG83aGI5REdPM3B1Rnh6ZzByX2Jn?oc=5",
           "summary": "",
@@ -625,16 +655,6 @@
           "published": "2026-12-27T20:49:06+00:00",
           "image": null,
           "source": "JOTA Info",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Custo de proteção contra calote de empresas de IA bate recorde",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcFRiOG9iTWhvTXl4TXVwZGFIVVNEdVUxbjFPV19GUVRiMmxMRTlwTXFBeFRxWnV4ZjgtNDhNdUhlNTFLdkF6MjB6d25MLUFMWFh1Tm16Vmd5RHBxcjU3S2w1d1FobWVEdERacUQ3eUM0VFBva1B0Z0ZEV1VHdGdxcTRwcGQyZE5sdTd1TEpfWW9wRjh6Rmh4b2E4TmtwT19PZ0ZNWg?oc=5",
-          "summary": "",
-          "published": "2026-12-27T20:05:32+00:00",
-          "image": null,
-          "source": "Poder360",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -719,32 +739,12 @@
           "lang": "pt"
         },
         {
-          "title": "Brasil prevê investir R$ 23 bilhões em inteligência artificial e desenvolver tecnologias próprias até 2028",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbk9YX3lIcU5jaUdreEYwZlVRYl9yVi1ialAzNE1JT2NHd3BsZzVHVmJsZDBBeFhpbEFTRDhFbGVTWVdfbWZyNVVvT3pXdVVmQWVHMm5xMG1SbmZxaU9vZUJUb1J5YmRDTHd1NUNTMi10RWt2VnI4UXlQckFRVmdjbWpqV3lnN0hFT3ZmZkh4TVpILVFBMDlyNnNQYWstcWtGeWRvX0ZGQmhGeHV6N3VfVDhJZlV4NlVvRUxnUnVHazdrZGxocHZBZA?oc=5",
-          "summary": "",
-          "published": "2026-12-27T15:29:00+00:00",
-          "image": null,
-          "source": "Âncora 1",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
           "title": "Ruy Carneiro propõe usar inteligência artificial para prevenir fraudes no setor público",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV21IaGtsVmdnZHYyMF84Q3dWTEktQVZyNzNXZWFaSXRBN0FoYnlRbDY0TkZ3ei1nODYzNzZuVTZNYTk1UFczSS1wQncwRlpJaUh4bGFSZ0RTd3ItcWRPam1rV0VZNlFzYU5vX295SXJKVjhCSWhadnViRHdZeUJSdzlIMnRFc3hHVXVwN0toU2hUczdRRF93MkRXNzhTd1pXOWRDQ3BfUmt0MW01NHp6ZQ?oc=5",
           "summary": "",
           "published": "2026-12-27T10:26:22+00:00",
           "image": null,
           "source": "Podemos",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Brasileiro cria linguagem que revoluciona o uso da inteligência artificial na matemática",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa0g2b1QzQ1NLZjlzOVFacWp2aTN3cmVlY1dhMEpsXzllbDN5MThvV0ZOSlhGNDhGY3hzWl9PSG5zLXVuRHcyZjZRSU03TlRydmhhZUpJOFFOV1lmSFlWSXBDMVdqWWtZeUV2anU5MDhHNXpQSk9uanEtZmdmNU9tTWdaaFdjQnhXTDk1OXRQRzdIMVhQdk51RXVnbFVZYkRta3dwOVJuZE9ZZktXNS1adXBwVkttNnNMcElqcURreU56cVVydERjTUJTNA?oc=5",
-          "summary": "",
-          "published": "2026-12-27T10:23:31+00:00",
-          "image": null,
-          "source": "Brasil 247",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -765,6 +765,46 @@
       "label": "Dados e Fontes",
       "items": [
         {
+          "title": "Prefeitura em Ação chega às comunidades rurais Serra das Pias e Luciana",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcjIyRk90R0pRZ0h4ZmpuM1lzbVh0OEF1YjZqUnk5czd0R1lhQmd2cWxydUdNNXZsV05FcHRYZTg3MWdUTGxRY0hjeWJnM2lIMWV1dTFULUNRTlhKdXNnRXg5Nm0tUUpyMHkxR0hhSjQwRG9FNmxlbzluM0h1Y3hwaTZYMjB0cTJNUGZ5UWNtbTVqaC1NSTNwYnp6TkduU09aazdBeVpzQ0x0QnZE?oc=5",
+          "summary": "",
+          "published": "2026-12-27T23:43:15+00:00",
+          "image": null,
+          "source": "Prefeitura Municipal de Palmeira dos Índios",
+          "feed": "Google Notícias · ciência de dados",
+          "lang": "pt"
+        },
+        {
+          "title": "Trump se recusa a assinar projeto de lei sobre exportação de chips de IA em meio a alerta de ataque a Taiwan",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMDRRSTZfenlHWVVWdmdONWlrVGtFQ1JlLXNCZ1hQT05CY3EzYVN4UTVMODgxT1hzNmYzSHgyTU4xVU1TQVU4M3BnZGhfNjRmNzF0R1A3dVZmVjE1OWtVY1JvZ1BzV3lFTUN3SkVMRTFaUldjLTltRDVNS1hHOXNuSGZQYjZ5MVV3clpnbExsaTdUc1hYaUlhN2hn?oc=5",
+          "summary": "",
+          "published": "2026-12-27T22:36:02+00:00",
+          "image": null,
+          "source": "Unite.AI",
+          "feed": "Google Notícias · ciência de dados",
+          "lang": "pt"
+        },
+        {
+          "title": "Um em cada 4 votos do centrão foi contra o governo Lula",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMDVJcV9xMDhYTFNOVjdqVEtMblhfQ1kwa0hXdUdVcmptR3JCWUo3ZjAyb0NDdGZSX0FjVUdBQXVfWHdLcFowTDRpLTM3b3h1QjhBdGIzY0E2Uzlnd0c2UXdOX3lVOVlTTFdSLU5Fa0djckQtUmZlaEI3bk01U1ktNGZYdEs?oc=5",
+          "summary": "",
+          "published": "2026-12-27T22:03:44+00:00",
+          "image": null,
+          "source": "Blog do Esmael",
+          "feed": "Google Notícias · ciência de dados",
+          "lang": "pt"
+        },
+        {
+          "title": "Fim da 6×1 alcança 1 milhão no Paraná; Moro não votou na PEC",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYlpJcS1mRXQ4NG5rdlZxU0dYNDVfTDZyaDFfLXlWN1QtZ29aVXhFTXBJR2RrYXhYeXJwdklCVjdQc0k4TGZJX3JNbnBPNktGS3JLWmlFeXN2b3gtY1paMUJlNUlldkxJcE9ySjJnVmFuX3RwRkpIVDVqeF90aW5CdEY2T0k?oc=5",
+          "summary": "",
+          "published": "2026-12-27T21:46:54+00:00",
+          "image": null,
+          "source": "Blog do Esmael",
+          "feed": "Google Notícias · ciência de dados",
+          "lang": "pt"
+        },
+        {
           "title": "Nota de pesar CBMCE",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jNHRDS3dIUXozZ2hnaUZWU05WQTZ3Ym1FV3BfdjB5ZUo1UDJraFQxbTFQNEJuMzVpdlA2X1I0ZXp2aEZac3psZ3FCMGNNNEc1X3B2NkI5eFdjaW1uYkxCRkxFaUJHVWoteDk5U013M0w?oc=5",
           "summary": "",
@@ -775,32 +815,12 @@
           "lang": "pt"
         },
         {
-          "title": "Mais Água Agricultor leva ações da prefeitura à comunidade de Canafístula neste domingo (27)",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ1M1V3lJLUxqZ25VcXpTcnNMQ1ZsOFpkc3FEQjY3NHB2VUl0andyWHpTNk1OSVM3TF8ySmFSVko5Uk5tZ0xLT0hLUHlCTW9RMUQ2VElNUlNNT3ZHZnN5dGUtSV9YOFhPdFVPNTlJTk1oLVViYm1ka2xPVzJpTXdNM1FmRW1ES2NpTF9yQUs5SFU2c3FKeGxCZjlzZUxGUFgzWFAtWHoyT2RPZ25JWENydml1T2d1SmpRdkFQdnFrcElsQzJXZ3c?oc=5",
-          "summary": "",
-          "published": "2026-12-27T20:07:28+00:00",
-          "image": null,
-          "source": "Prefeitura Municipal de Palmeira dos Índios",
-          "feed": "Google Notícias · ciência de dados",
-          "lang": "pt"
-        },
-        {
           "title": "Suspeito de incendiar casa de ex-companheira no bairro Messejana é preso em flagrante pela Polícia Civil",
           "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY01aQ2tZRkhVeUhCd0JrMmVyaXdNWWtYYU4wV3otNU1WazBjV29JSlMtOUlISlBIZFhRR1l1MnJXazRHbldLR0hHNU1GbE1EZ3Mxc0puOHl3UTRYc3MxcDJYZ0dORVp3cXJGajRhNFVseWc1SWlMQ3praVI0cnctNzk3ZmVvRlo1MlltdG1PVzBtRXRVcGJPejMySWp5azhncThHQ2pYTldQY3hfQWtuYXVtOG41MGtwT05KbE05S2FLRWktVUxHYmxfWXVRV1FEc2RqTGpCS002cGpN?oc=5",
           "summary": "",
           "published": "2026-12-27T14:52:05+00:00",
           "image": null,
           "source": "Governo do Estado do Ceará",
-          "feed": "Google Notícias · ciência de dados",
-          "lang": "pt"
-        },
-        {
-          "title": "Paciente com câncer e criança autista têm laudos expostos por prefeitura de Santo Estêvão",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdlRHaGFNZEdaUFZlSWVBRWlTOGNkVG1IQUd5SDg2R0NTVnBaeG5OYVFhYWlvMzFxdERsbVRKdW9FNHMweTM2Z2s3VzFibk5pRTU0X2ttWVZzbW84dEtMdnRfR0xMUHhyTXp0cDg2WTNDUmt5OERHbjBYZUo0UXpfTjlJay0zQmsxdmFqNEJ4RlR3Z0VPOUdUcE5CRXdMUUdZa183al8yLTVSVnFYUnlpaVE3X3BoLWJxNm51N0wxUWRmVWvSAcsBQVVfeXFMTmlqeHNadUdJZVJ2WE5MZ0JVOGtFcVBUaXB4NnMyTFRvUTVuM1gwRGk3bTJiTFRZcndRbExVdWpZSlRQMVBzd0FCd3J5bFVSQlIybEN2NzRTcnlTdlY1UVdOU296UkwtckNlWWdYMmdqRWZWWXZvYXpzUDZqVlVyc0FvZ2JuYVhaRWJfRk9zUUtVY2lLSDFjVGY0a29OeW9rV0hJMG9LamNOT1V4NkFtdXdRNHJib09ZVERHUnV4N3huSFNWdXctUUcyd2c?oc=5",
-          "summary": "",
-          "published": "2026-12-27T14:11:44+00:00",
-          "image": null,
-          "source": "A TARDE",
           "feed": "Google Notícias · ciência de dados",
           "lang": "pt"
         },
@@ -843,16 +863,6 @@
           "source": "Towards Data Science",
           "feed": "Towards Data Science",
           "lang": "en"
-        },
-        {
-          "title": "Nota de pesar pelo falecimento do pastor Genival Bento",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc0p6ZkVpeEFoNkRmbHZpMnFBRnphYkYxNnR2bVJQM2xGVlZCNzRTMzhlY3NJNFZKQTU0MTZ2YTVodURxbW9qSkZ3bm1DR0QtSHBIUFljeFFZRUg4T2xvVW5HTnJKTy1ES2dYem96b3JSR1RUVHY0ajhET24ybXNQM0FDRElNRG8zczMzZ2FIS0pSajlPbkcyRnl4VUFFOFNMVTBKYlYxdUpRT0Z6U1dIdQ?oc=5",
-          "summary": "",
-          "published": "2026-12-27T12:17:00+00:00",
-          "image": null,
-          "source": "Assembleia de Deus no Estado de Alagoas",
-          "feed": "Google Notícias · ciência de dados",
-          "lang": "pt"
         },
         {
           "title": "Presidente Lula anuncia Fátima Bezerra como nova ministra das Mulheres",
@@ -901,16 +911,6 @@
           "published": "2026-12-26T12:33:20+00:00",
           "image": null,
           "source": "SAMAE - Blumenau",
-          "feed": "Google Notícias · ciência de dados",
-          "lang": "pt"
-        },
-        {
-          "title": "UFMT abre 78 vagas remanescentes em graduação EaD de computação",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcDRvZFZEQ0pmWEtKck9NSlRWUjRFUHNCWnN6d2RfTHhHWFRZZF9HYV9ldHh2Z0FpTmhpeTVMMTU0WlMxWk52aEpkT0pYZE5JTUIwNTB6ZHBRYm04WmlmdGxwUGlKb0J5YUpDVEt0RFE0V0ZHV1MxUFJGNUZDck51d1RxZGx1YV9mSTFlcHR5dw?oc=5",
-          "summary": "",
-          "published": "2026-12-26T12:13:14+00:00",
-          "image": null,
-          "source": "PEBSP",
           "feed": "Google Notícias · ciência de dados",
           "lang": "pt"
         },
