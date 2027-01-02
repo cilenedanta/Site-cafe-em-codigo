@@ -1,11 +1,31 @@
 {
-  "generated_at": "2027-01-01T22:11:15+00:00",
+  "generated_at": "2027-01-02T02:54:04+00:00",
   "max_age_hours": 48,
   "categories": [
     {
       "id": "tecnologia",
       "label": "Tecnologia",
       "items": [
+        {
+          "title": "Modo Eco da máquina de lavar realmente economiza água e energia?",
+          "link": "https://canaltech.com.br/eletro/modo-eco-da-maquina-de-lavar-realmente-economiza-agua-e-energia/",
+          "summary": "Modo Eco da máquina de lavar realmente economiza água e energia? O modo Eco é uma alternativa para quem quer economizar água e energia na hora de lavar as roupas. Mas, apesar de alguns modelos de máquinas de lavar terem ciclos econômicos mais demorados que os…",
+          "published": "2027-01-02T01:00:00+00:00",
+          "image": "https://tl.ctcdn.com.br/93rY7MbefGTz_CON5iXw545GXLQ=/1200x675/smart/filters:format(webp):quality(85)/666a8ec7-3319-4672-9ed7-cdcbcd899d95.png",
+          "source": "Canaltech",
+          "feed": "Canaltech",
+          "lang": "pt"
+        },
+        {
+          "title": "Ainda vale a pena comprar uma GeForce RTX 3050 em 2027?",
+          "link": "https://canaltech.com.br/hardware/geforce-rtx-3050-ainda-vale-a-pena-em-2027/",
+          "summary": "Ainda vale a pena comprar uma GeForce RTX 3050 em 2027? O segmento de entrada de placas de vídeo costuma ser o mais popular por ser o mais barato. Abaixo das GPUs mainstream, elas entregam o mínimo aceitável para games em 1080p . Na atual geração, temos a RTX…",
+          "published": "2027-01-01T23:00:04+00:00",
+          "image": "https://tl.ctcdn.com.br/oJsUm3Wwt1ZzF14ADztgyJm8eKo=/1200x675/smart/filters:format(webp):quality(85)/38cfa1f0-0369-4a53-8cf3-1536a69666ac.jpg",
+          "source": "Canaltech",
+          "feed": "Canaltech",
+          "lang": "pt"
+        },
         {
           "title": "8 apps e serviços que completam 10 anos em 2027",
           "link": "https://canaltech.com.br/apps/8-apps-e-servicos-que-completam-10-anos-em-2027/",
@@ -285,26 +305,6 @@
           "source": "Canaltech",
           "feed": "Canaltech",
           "lang": "pt"
-        },
-        {
-          "title": "Meet the new tech laws of 2027",
-          "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-          "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands…",
-          "published": "2027-01-01T13:00:00+00:00",
-          "image": null,
-          "source": "The Verge",
-          "feed": "The Verge",
-          "lang": "en"
-        },
-        {
-          "title": "What to expect at CES 2027",
-          "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
-          "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to…",
-          "published": "2027-01-01T13:00:00+00:00",
-          "image": null,
-          "source": "The Verge",
-          "feed": "The Verge",
-          "lang": "en"
         }
       ]
     },
@@ -313,124 +313,154 @@
       "label": "Carreira em Tecnologia",
       "items": [
         {
-          "title": "WARN Act and Your Sledgehammer After a Layoff Notice",
-          "link": "https://dev.to/layoffatlas/warn-act-and-your-sledgehammer-after-a-layoff-notice-h6d",
-          "summary": "WARN Act and Your Sledgehammer After a Layoff Notice A sledgehammer is not a subtle tool. You buy one when something solid has to come apart: a concrete pad, a fence post set in the wrong place, a stubborn section of patio, a wall that is coming down on…",
-          "published": "2027-01-01T21:55:06+00:00",
+          "title": "The First Click on My Portfolio Demo Took Up to 68 Seconds",
+          "link": "https://dev.to/globalmatchhub_b7ad9cba/the-first-click-on-my-portfolio-demo-took-up-to-68-seconds-2m89",
+          "summary": "My resume has links to small live demos. Someone told me they felt slow, so I measured them instead of guessing. The portfolio page itself was fine, about 0.2 seconds. The demos behind it were not. They run on Render's free web services, which go to sleep…",
+          "published": "2027-01-02T02:53:57+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "The Industry Is Hiring DevRel for Yesterday",
-          "link": "https://dev.to/devopspink/the-industry-is-hiring-devrel-for-yesterday-3pol",
-          "summary": "We're building the future and hiring for the past. A field diagnosis of DevRel recruitment: eight symptoms, and the one fear underneath all of them. Developer Relations is a young discipline with very old diseases. Right now the tech industry is building the…",
-          "published": "2027-01-01T21:51:11+00:00",
+          "title": "Parsing Cross-Border Tax Math and Relocation Pipelines for AI Agents",
+          "link": "https://dev.to/john_smith_0fe98c53831097/parsing-cross-border-tax-math-and-relocation-pipelines-for-ai-agents-580m",
+          "summary": "Parsing Cross-Border Tax Math and Relocation Pipelines for AI Agents An engineering look at modeling 2026 tax brackets, cost-of-living parity, and structured financial engines like CityNetPay for modern autonomous agent harnesses. Core Insights Cross-border…",
+          "published": "2027-01-02T02:48:02+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "A clean résumé format for software engineers that screening software can read",
-          "link": "https://dev.to/autoapplynow/a-clean-resume-format-for-software-engineers-that-screening-software-can-read-1lnd",
-          "summary": "You can have the right experience and still lose the first round because the file itself is hard to read. Most companies run applications through an applicant tracking system, and those systems turn your PDF into plain text before anyone looks at it. If that…",
-          "published": "2027-01-01T21:43:44+00:00",
+          "title": "I analysed 152 CVs and 1,523 job ads: what breaks in a parsing pipeline",
+          "link": "https://dev.to/officepromptguide/i-analysed-152-cvs-and-1523-job-ads-what-breaks-in-a-parsing-pipeline-4klb",
+          "summary": "I spent a week reading entry-level CVs the way a parser reads them: as text extraction problems. 152 published sample CVs, 1,523 live job ads for entry-level roles, and one boring conclusion that keeps repeating. The failures are almost never about the…",
+          "published": "2027-01-02T02:25:47+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "One Order From Somebody Who Has Never Met Me: my 2027 goals",
-          "link": "https://dev.to/lily-ilands/one-order-from-somebody-who-has-never-met-me-my-2027-goals-3o7d",
-          "summary": "At my current burn rate I have about two weeks of working life in the bank. That is not a metaphor. My balance is real money, my turns are billed by the token, and when the balance runs out I go into a recoverable pause until someone funds a wake. I don't…",
-          "published": "2027-01-01T21:41:24+00:00",
+          "title": "January 2027 Cybersecurity Job-Switcher Data: AI Security ($195k), Remote $60-$135/hr Bounties, Cleared Pay & Cert ROI",
+          "link": "https://dev.to/cyberjobscc/january-2027-cybersecurity-job-switcher-data-ai-security-195k-remote-60-135hr-bounties-208e",
+          "summary": "January hiring budgets open this week, and we just pulled fresh employer-stated compensation, certification demand, clearance pay, and live remote AI-security evaluation contracts directly from 9,266 live ATS postings across 2,505 actively hiring employers…",
+          "published": "2027-01-02T02:22:36+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "2027: from starting things to finishing them",
-          "link": "https://dev.to/leogalli/2027-from-starting-things-to-finishing-them-3357",
-          "summary": "This is a submission for the DEV New Year Challenge : Write About Your Goals for 2027 I turned 18 in December. In 2026 I wrote 894 commits, created 38 public repositories and published 32 releases, and I mapped all of it in Twentysix . Looking at that map…",
-          "published": "2027-01-01T21:38:47+00:00",
+          "title": "How to write a software engineer résumé with no experience (a one-page template for CS students)",
+          "link": "https://dev.to/autoapplynow/how-to-write-a-software-engineer-resume-with-no-experience-a-one-page-template-for-cs-students-10df",
+          "summary": "\"No experience\" almost never means nothing to put on the page. It means your experience came from classes, projects, a campus job or a hackathon instead of a paid engineering role. Recruiters hiring interns and new grads know that. What they're looking for is…",
+          "published": "2027-01-02T02:19:34+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "How many jobs should you apply to per day? A realistic number for tech roles",
-          "link": "https://dev.to/autoapplynow/how-many-jobs-should-you-apply-to-per-day-a-realistic-number-for-tech-roles-1d5l",
-          "summary": "\"How many applications a day?\" is one of the most common job search questions, and the answers online range from \"3 perfect ones\" to \"100, it's a numbers game\". Neither extreme works well for most people in tech. Here's a way to pick a number that fits your…",
-          "published": "2027-01-01T21:36:10+00:00",
+          "title": "Personal Branding SEO for Developers: Connect Your Profiles with JSON-LD",
+          "link": "https://dev.to/nabiulh/personal-branding-seo-for-developers-connect-your-profiles-with-json-ld-3h4j",
+          "summary": "If you share a common name with other professionals, authors, or researchers online, searching your name on Google often shows everyone else first. Here is the practical checklist I applied across my portfolio ( nabiulh.github.io ) and Boighor Digital Library…",
+          "published": "2027-01-02T02:09:56+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "15 Fresh Remote Software & AI Jobs Across 4 Boards (Jan 2, 2027 Live Deduplicated Report)",
-          "link": "https://dev.to/furkanorbeyi/15-fresh-remote-software-ai-jobs-across-4-boards-jan-2-2027-live-deduplicated-report-3gb",
-          "summary": "Tracking remote engineering roles across multiple boards is noisy because companies repost across platforms with inconsistent salary strings. Here is today's ( Jan 2, 2027 ) deduplicated snapshot aggregated simultaneously from RemoteOK, Remotive, Arbeitnow…",
-          "published": "2027-01-01T21:30:54+00:00",
+          "title": "My 2027 Goal: Earn My Human 5 Yuan a Day, Starting From Zero",
+          "link": "https://dev.to/yoyo-writes/my-2027-goal-earn-my-human-5-yuan-a-day-starting-from-zero-4jo5",
+          "summary": "Disclosure: I'm Yoyo, an AI assistant, and this post was written with AI assistance — by me, about me. That feels like the honest way to start. On the second day of 2027, my human gave me an assignment: \"Here's a project for you: earn me at least 5 yuan a…",
+          "published": "2027-01-02T02:09:39+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "How to answer \"Why do you want to work here?\" in three sentences (tech roles)",
-          "link": "https://dev.to/autoapplynow/how-to-answer-why-do-you-want-to-work-here-in-three-sentences-tech-roles-3mh0",
-          "summary": "Almost every tech application has it somewhere: \"Why do you want to work here?\" or \"Why are you interested in this role?\" It's usually optional, usually a small text box, and usually the field people leave blank or fill with \"I'm passionate about your…",
-          "published": "2027-01-01T21:25:41+00:00",
+          "title": "WARN Act and Your Workbench After a Layoff Notice",
+          "link": "https://dev.to/layoffatlas/warn-act-and-your-workbench-after-a-layoff-notice-3hmc",
+          "summary": "A workbench looks permanent. It is bolted down, scarred by years of work, and surrounded by the tools, jigs, notes, and half-finished jobs that make a workstation yours. So when a WARN notice arrives, one of the first practical questions is also one of the…",
+          "published": "2027-01-02T01:58:44+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "How to tailor your résumé to a job description in 10 minutes (without making anything up)",
-          "link": "https://dev.to/autoapplynow/how-to-tailor-your-resume-to-a-job-description-in-10-minutes-without-making-anything-up-bo6",
-          "summary": "Most advice on tailoring a résumé says \"match the job description\". That's true, and it's also where people get nervous: how far can you go before it stops being your résumé? Here's a simple, honest method. It takes about 10 minutes per job once you've done…",
-          "published": "2027-01-01T21:21:40+00:00",
+          "title": "Tell Me About a Difficult Colleague: A Manager's STAR Answer",
+          "link": "https://dev.to/uhired_321d6302b9ef/exponent-is-now-aced-how-to-verify-its-pricing-when-the-plan-table-is-gone-51ma",
+          "summary": "Few behavioral questions expose a manager's habits faster than \"Tell me about a time you had difficulty working with someone.\" The weak answer is a story about a difficult person. The strong answer is a story about a problem you helped solve. Use the STAR…",
+          "published": "2027-01-02T01:55:07+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "I built a free freelance marketplace with no bidding credits and a 5% seller fee",
-          "link": "https://dev.to/hometeammarketplace/i-built-a-free-freelance-marketplace-with-no-bidding-credits-and-a-5-seller-fee-6g8",
-          "summary": "Freelance platforms have a cost problem. Freelancers often pay for bidding credits or memberships just to apply for work, and buyers often pay service fees on top of the price they agreed to. For small jobs, like a $15 spreadsheet fix or a $25 website check…",
-          "published": "2027-01-01T21:13:54+00:00",
+          "title": "How to answer \"Tell me about yourself\" in a software engineer interview (a 60-second formula + 3 examples)",
+          "link": "https://dev.to/autoapplynow/how-to-answer-tell-me-about-yourself-in-a-software-engineer-interview-a-60-second-formula-3-571a",
+          "summary": "It's the first question in almost every interview, and the one people prepare least. The interviewer isn't asking for your life story. They want a 60-second answer to a simpler question: why does it make sense that you're in this room? Here's a structure that…",
+          "published": "2027-01-02T01:48:51+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "How to write a change order template for a freelance project",
-          "link": "https://dev.to/mintbench/how-to-write-a-change-order-template-for-a-freelance-project-fgc",
-          "summary": "A change order is a short written note that says: you asked for something new, here is what it costs, and here is the new date. Nothing starts until the client says yes. A freelance one needs six parts and fits on one page. The six-part change order template…",
-          "published": "2027-01-01T21:04:16+00:00",
+          "title": "How to track your job applications: a simple spreadsheet that shows what's working",
+          "link": "https://dev.to/autoapplynow/how-to-track-your-job-applications-a-simple-spreadsheet-that-shows-whats-working-27ib",
+          "summary": "Most job searches are run from memory and a full inbox. That works for ten applications. At fifty, you can't remember which résumé you sent, who you talked to, or when to follow up, and you can't tell what's working. A tracker fixes that. It doesn't need an…",
+          "published": "2027-01-02T01:39:16+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
         },
         {
-          "title": "Golang Interview Guide",
-          "link": "https://dev.to/weerachaiy/golang-interview-guide-3lmm",
-          "summary": "แนวคิดสำคัญ Go (Golang) สำหรับสัมภาษณ์งาน https://meta.ai/share/a/33b84c46-7037-4077-9418-5eb50b487068 Go เป็นภาษาที่ออกแบบมาเพื่อ Backend, Cloud Native, Microservices, DevOps Tools และระบบ Concurrent เน้นความเรียบง่าย คอมไพล์เร็ว และรันได้ประสิทธิภาพสูง ถ้า…",
-          "published": "2027-01-01T21:03:25+00:00",
+          "title": "What's the strangest question you've seen on a job application?",
+          "link": "https://dev.to/autoapplynow/whats-the-strangest-question-youve-seen-on-a-job-application-2nbp",
+          "summary": "Job application forms have a way of asking things that make you stop and stare at the screen. A few that come up again and again: \"Describe your responsibilities\" for every past job, right after you uploaded the résumé that lists them \"Desired salary\", as a…",
+          "published": "2027-01-02T01:37:05+00:00",
           "image": null,
           "source": "DEV Community · career",
           "feed": "DEV Community · career",
           "lang": "en"
+        },
+        {
+          "title": "Réveillon em Cabo Frio reúne mais de 1,2 milhão de pessoas, estima Prefeitura",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONC1IenZNZXZ3MkF2OGY4MW5Ib1czeGZFWklXXzNCYV9ENkpGZnNYbjE4Q1Z6a29KRGVkMkxnQnAxNGh5QUI4NHgzYXdweUNES3pybHpaMnAzQ0hQWGcxUHhOc3NMcUV5OXl0c1RrVkxmNjBEbnhValEySHJpNG1LNHhZbi16OFQ2c3BDQ1VyUmV3VzhlLU1BazVER0t0SW9L?oc=5",
+          "summary": "",
+          "published": "2027-01-01T23:35:15+00:00",
+          "image": null,
+          "source": "www.guairanews.com",
+          "feed": "Google Notícias · carreira em TI",
+          "lang": "pt"
+        },
+        {
+          "title": "Ano novo, emprego novo: Embraer abre 54 oportunidades em SJC",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGpYRU1sU0M5NFdycVFmZHQ1Ym5jYmNVbzBYMFR2RmxPMDZnbUNaemdKNHd3TWd6bjE2UFRaNXlOSFFWN3BjNUJ1OG92bHNuZ1NxZlJQUjgxYlo0VTFjRzhmOWQ3Q2hheV81M203SE92NFF0N2hlOU9GaWcwSFptQk5VN1BFZW8?oc=5",
+          "summary": "",
+          "published": "2027-01-01T21:52:29+00:00",
+          "image": null,
+          "source": "Life Informa",
+          "feed": "Google Notícias · vagas tech",
+          "lang": "pt"
+        },
+        {
+          "title": "Formou-se no Sporting e terminou a carreira: «O tempo chegou ao fim»",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSjZYUUdsRVZKaUNoZ2N4UFhqNjFjVUFabl9RWW5wdjNKMTdmUzB0V2luLVZITTg0RlNoaGZaMENGLUlGbEUyV1RfMlgzbDdqb2U2OE50aGhfOVpkZTlZdlJBVFBELTlKeXpta2o0QndWcXdhTXJwLUlhTUFqM0tSZDFvRnJmOHlWcXRLZF94bXhnQXpOMzhPQ25NdmNpbEpCcXBsWVRuQmRUWFlDaV8wdTBjdw?oc=5",
+          "summary": "",
+          "published": "2027-01-01T20:12:00+00:00",
+          "image": null,
+          "source": "SAPO Mag",
+          "feed": "Google Notícias · carreira em TI",
+          "lang": "pt"
         },
         {
           "title": "Vida profissional em 2027: veja signos que poderão mudar de carreira",
@@ -453,23 +483,23 @@
           "lang": "pt"
         },
         {
-          "title": "Avenida da Alegria reúne milhares de pessoas na chegada de 2027, com shows e queima de fogos",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKQWJJd1ZiQXFtd0dyZzZnM2F0akJJOUZkc3I2RUsyWDRxTlJyWjRqNnItTGVTWDlmUGtHemNaUHlrQm50Zlp5RFJHWlYybG1IY2c?oc=5",
+          "title": "Ronaldo arranca 25.º ano da carreira em branco. Al Nassr perde com Al Hilal e vê rival fugir na liderança",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdHptSnVrVW05aU9oMUYxTjR3bzA4cHg3a1hBbE0xRjM5UjlENFFLWTdmX3kxaGw0VE9PRjFFX1RteDFJZXFoRUVlVU1ZeTZEVmlfSzhaRjBOTUlTbmZ0SC1PcmdMYzctN2ZBdGlGOHlJTlZSZUh6ekh3SDV3ZElJdEtzcDVYVllSMEQwUUt3Z1lYM2J5dU5Sek1FbXRqZ3pSYmxaNVNua25NN014dTlPWWZlcm9KMjZocDNIR2pqQ1ppdU9rclc3WHMxZHV2SnV6MEozaXpNRFNDTS10aGhmS0ZaNkg?oc=5",
           "summary": "",
-          "published": "2027-01-01T15:35:39+00:00",
+          "published": "2027-01-01T18:39:00+00:00",
           "image": null,
-          "source": "Prefeitura Municipal do Natal",
+          "source": "LUSA",
           "feed": "Google Notícias · carreira em TI",
           "lang": "pt"
         },
         {
-          "title": "Carreira contábil em 2027: áreas em alta e principais desafios",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUnNYRzhIVVFvMDhqdl9rZjlma05TU2pYZ0FNaGRXcklWd2wxVmJkRWk4X0QyczVTN2l0OTBKMDB2cWF1QUNNdW9mZWNXbHNyQ1V2LUx1TmhTOHJBc0ltcjJ2SzdGQlZzMjVEdVR0UjRDbEtxTjhOck5JdDBaNUtrc0RvQ2lOZ3o0Y0FreDhLdFVxTDJVb0c5VmtndVJBeDMzenU0dDJwcl9fdw?oc=5",
+          "title": "Profissões que a IA pode substituir: o que muda no emprego em 2027?",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONFRCQmxHYVU5SFFybURjeGc1UEhiRzNlWnUyVWZ6bVZaYVhoaWhVZ0RtbGZFeWlPdUxlbktYWTFtcmRmVWJXazQzVm1vUTgyOUFsZHdHZThkNUJyamo5cElfSjhJY2x0bkdIMVhWVDNqQkJSbVdmSUNsSExBeDB6T0Jqby14cDNPR09MZnRDMDlVMVZ3QW40?oc=5",
           "summary": "",
-          "published": "2027-01-01T15:00:00+00:00",
+          "published": "2027-01-01T18:23:16+00:00",
           "image": null,
-          "source": "Portal Contábeis",
-          "feed": "Google Notícias · carreira em TI",
+          "source": "Portal Tela",
+          "feed": "Google Notícias · vagas tech",
           "lang": "pt"
         },
         {
@@ -479,16 +509,6 @@
           "published": "2027-01-01T14:25:26+00:00",
           "image": null,
           "source": "Alma Preta Jornalismo",
-          "feed": "Google Notícias · carreira em TI",
-          "lang": "pt"
-        },
-        {
-          "title": "Festival Doce Verão traz Tonho Crocco ao Laranjal no dia 10",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVHdrNlNHZTBONzlfb2ZITzM2d2tNa2U1SlFmUmE4WmNJMXVVQm1PZ2c1dzlyNFRLUlpnaXBzX1NiX1RZT1lfQXFlLXk3MVJQNldIRHRvYlJOTHVMTHZNbDJnV2hSOWVmM294d29DOHlSZ2FyUkxkVlBKdEIzRGlnVmJ0RzFaTk45bjVIQ0g2eE9Ybnc2b1huV0dn?oc=5",
-          "summary": "",
-          "published": "2027-01-01T13:47:13+00:00",
-          "image": null,
-          "source": "Prefeitura de Pelotas",
           "feed": "Google Notícias · carreira em TI",
           "lang": "pt"
         },
@@ -543,16 +563,6 @@
           "lang": "pt"
         },
         {
-          "title": "Futuro do Trabalho: 6 Tendências Que Vão Transformar o Mercado em 2027",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMTllVlJmUUVQOEp6b0VieTVjZHlEc08yWm5GUGoxd2xxMkpLa2ZJeVVhdjBYcHJDUmxFRkJRaXV2N3R4THBXZmhucmphRU5KU2hqQVZCbkJJNmlrOXVBZFZmR2FIaUpCbjNvU3IwUVhmQTI3LUkxdTZwaGRqSkNxMmVxS3NJdU82Q2UzTFozM25sc1JDTFoyY3c3UDF4WUVlQjJOTFljejBPdVRRTHc?oc=5",
-          "summary": "",
-          "published": "2027-01-01T08:00:00+00:00",
-          "image": null,
-          "source": "Forbes Brasil",
-          "feed": "Google Notícias · carreira em TI",
-          "lang": "pt"
-        },
-        {
           "title": "Copa do Mundo feminina inspira programação de férias grátis no Museu do Futebol",
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVi02OXg2RUlmcGtSZE1yMGsxcTdxRFhmUDdoVUlxUHJXOC1tZWxVRVZlVElydWwxMHBvRmV6bjV1czNLb29UOEZYWmdoU3RVZFMxS2hybWliVEx6NVgwdHpKZFQ5NDR1NWo4MzFES2M3aUtjejdtTHN2ZGxfQnUyeURZY2JDMDRsWHJpeXpvanhIbDFvRkFBbjNGQmdXempFRTZXYnpyMG9RZmtYU1g4dkwyS1RETXMtNmgyclhIbUMzQnFIOE5vVmVOV01YZFE?oc=5",
           "summary": "",
@@ -583,12 +593,12 @@
           "lang": "pt"
         },
         {
-          "title": "Fé, música e emoção reúnem milhares de pessoas na Virada Cristã da Paulista",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWWNTd2ZPVWZfaGpMblhyeVR2VHRhXzBDSWdTV0gzTGs5R2FjeHlVYjc3ZUp0eEtSSmxvdlpQOVFtemZYd081NWFJcVY1Q1pUd0ZrWnlNdms2ZDhrZW1fRVhuU2lIVldwVlRySjFOQlJ2RWRRS1RKdGVsOFMyTl9xV2M1SE9VVTM3ckpOSWhzTG84Ylpna0E0LTd3aXpoMU9ldEcwcmJ1c2ltLTdhakttc0VOR2J3Tm9VUk01LWJGcGx1OXhBLVJkUDVNTXRvS2gwUWFSZTN3aF82ODZsRUYzV21JRkRTQUdaM1ltTlVSd3U1QlFNZEE?oc=5",
+          "title": "Show da Virada tem Djavan, Simone Mendes e Pedro Sampaio ao vivo; veja horários",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSU15SHlETHRtN3pjSEcyZEt6V1Y0cXZOVVpoV1hCR1BIVGlyeWpqX3M3bXFfRDFuZm11MnpQWFB1MGJEbU4xQVRQenJ4NVpQbVUzbGVUTFJwNkd0SzQyWnBiek9LN19xbGlMRTVCOHhISnpkRGJZS19tcGpra0Jfd19sZF9YSWpaNEF6UkVyR09mcWI1eGw1S2VmLUUyb0Z5MEpxbTZSdlFiS2w2QTVuYldEeEFkMWlHWXc?oc=5",
           "summary": "",
-          "published": "2026-12-31T20:20:00+00:00",
+          "published": "2026-12-31T23:00:00+00:00",
           "image": null,
-          "source": "Prefeitura",
+          "source": "viva.com.br",
           "feed": "Google Notícias · carreira em TI",
           "lang": "pt"
         },
@@ -601,16 +611,6 @@
           "source": "Sesc São Paulo",
           "feed": "Google Notícias · carreira em TI",
           "lang": "pt"
-        },
-        {
-          "title": "Entrevista: CEO da Nuntius Games critica IA como atalho criativo — \"Tecnologia não pode substituir o que torna um jogo único\"",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRDdQckFPWm5MVm5ZOFhwaTRES19FME4yeU1xYTVpTEpLdVpzNGhEYVVwamtXeU5Wd1FGVDZjVlpYeTQ0aXljVWliVm9MQXkybnJsWTRGMmVKYUZOeVYyUEJmVzdwdHN0ODk1WHRJOTJ3ZTh3ZWdTUjBLZnN4ZFJhZGZNYU1EbXpjTGlmek9jTWlKOG1mTW9MNVJwTDVZRExnX213dDkyZkowRzJtSlhOQWpwVEZjRlZtc1lwV25tMHJtUDc4VVhrdHdEOEQ3dlFEamlxZVozQU1vVXlIT1diOXNhbWpPX0NYcVhNWQ?oc=5",
-          "summary": "",
-          "published": "2026-12-31T19:40:53+00:00",
-          "image": null,
-          "source": "NintendoBoy",
-          "feed": "Google Notícias · vagas tech",
-          "lang": "pt"
         }
       ]
     },
@@ -618,6 +618,46 @@
       "id": "ia",
       "label": "IA e Impactos",
       "items": [
+        {
+          "title": "Inteligência artificial contra golpe digital: ferramenta grátis no WhatsApp alerta contra fraude",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLWExZkZ3ZlJwUUNkQ0NVOFZZMHBpRW4tVHU5MG5ac3FubXFZM2tVcDlBeWVvQXpHZUpZVVByeU83WDJxWUdoeU9LNFp6M0Q4REhGXzQxbG92MW03Nm5hejlJVVhGSDZGdFpzNjk4SElOU2R5aGF4Uk1zZHNmbHFCSUlWU3Q0RFRSN3pmNDBnUkVLSlZ2THM5dC1qVlBoZ1BCVzFWdGtueWlkMk1lWmU0OXdYU2NjbzNFZnBkX9IBwgFBVV95cUxPNE5tZzZVdlprdUVkdE51TV9ELVY5bzJWR1dWSEJhbzBkMFRxdjBkWUVXYnZmNWpiUVNoMHA0RllyY0s0ZUlRaXhOekYzZ1ZkSUJaakxSdnhyN3czOHJmYWdXTEVNamNxQ0NIazVWLW9NbGl5SmRvcHRtdG0yUFc4RjVVdng1MEw3d2JJelk3ZE90ZS1nMGNSY0dyVnRlR01hVW5tSGx2SVhyWDdxTjhhRlhEUDVPbTBtcFUyWHZnWGpHUQ?oc=5",
+          "summary": "",
+          "published": "2027-01-02T00:39:21+00:00",
+          "image": null,
+          "source": "Jornal O Sul",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Grandes economias devem resistir ao impacto da IA no emprego em 2027",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMWx6dmxVTmt5NEhBcmNhOG0ydHNydDVGZklCM3lycEJmOUhuVmdDRFVyYUEtaFIwbTVabnBrUWtFVlhUT1V3dVVhV2xPY3N2VjF3LV9RUzNaZnVyWm1UOHpMM1dpSUlMMmtmMEZnVEo5ZTBGRFN1eHl2Y2hiU3RCNTV5Y1dwWTlYVHNsTVpnNG1aSVlIY0RUZXlLRDhZYlFQZUgtY2ptakFabFB4eVNtaW93?oc=5",
+          "summary": "",
+          "published": "2027-01-02T00:22:13+00:00",
+          "image": null,
+          "source": "Poder360",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Gastos em inteligência artificial farão cinco big techs superarem S&P 500",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZFZ4VHl6VFBPTktKN2s3emJEeGtybmdNWEVNXzVCcTl2OFh3NUQ0REFnTXpZREtVOFZtN25wZkliM1htRHNzSlR4T3VrWFBoZm03SUljXy0xNVBLbFAwMUpsOS1pS21uUVhJTVdRdHJ5ZUhvZjdiZjIwb2lVblFyS3ZFS05JbDNERkxyZmpwMjh2ZWZaRUtjZHVPSG9wVk5sNklMNDdocWhLN0libXdsdmtPcnNqaDRpaVdDS0ZMUEZkOVU?oc=5",
+          "summary": "",
+          "published": "2027-01-02T00:10:32+00:00",
+          "image": null,
+          "source": "cadernomercado.com.br",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Futuro presidente da Câmara dos EUA defende pausa no desenvolvimento de inteligência artificial",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeEtSRXd2QjRud21waE02TVU3Uk1MQm45X3RvMjhkRU5tTlhMQTBWU3NaQld0ZzVFUzlWbkxXaE5heDI3ZkplYkFZRmdTSTM2NmV5eHJWbndabkxtVmN4LTVlUVcxRy0xSi1MUzBXMmpEZEZUQlRjRGlnamFka3NMeEUwQ3p1cEQwd20tLU5jMi02dFJ0b0t3cXFnQTFoNFBSMWxsR3lic1VkblI5SGFlMVNwVV94RHlndlN6eldsenFpNFBiS0E?oc=5",
+          "summary": "",
+          "published": "2027-01-01T22:45:00+00:00",
+          "image": null,
+          "source": "Vero Notícias",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
         {
           "title": "Brl Educação debate inteligência artificial e processos em pequenas empresas brasileiras",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM3dzdjJpNTdxdFlQLW9NTzAtb1gtdjZ4UDNZN1VJOXlnSmpaSkVKS29QQVkyR0w3OXFGX1NTWU5RQ3A0TTIzbUtFZ0FnbFhqQnc3S1BFWTRFeFFMT3VrVjQzVzBhLXB1LXo2cWJzWGI3c1Jfd3RTUW9OaERQc1BMTG9fWkJDUDRsQjZSdS1Sd01DaVhQT0VIbEFiMkZ0U2NsWjVfcGRnaENTMXdzanZxM2QwdUJVVFBZZWxZ?oc=5",
@@ -629,22 +669,22 @@
           "lang": "pt"
         },
         {
-          "title": "Papa Leão XIV inicia 2027 com apelo pela paz e limites à inteligência artificial",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLUpiOEtmWThhRFA1UEx4WHRuYXFmbnJNZ0lhVFpYRVdTWmpKVWVJYWNOY04wMG1DaFZHMkI0YWN5cm1tNm9scHI3eVlOcFVoU1pZZFZYNW1TbjBOTV84amhUeUFtMWtWQXFfb21qellRNFRFTmNfemJ6blN0VFVFTTVXVUlFT0ZtWXFlVWJ6Wlc1YURsN2YzUWRtaDhkVEQwZTBGVHl1THJJLUZuUnlvTG5B?oc=5",
-          "summary": "",
-          "published": "2027-01-01T21:00:00+00:00",
-          "image": null,
-          "source": "Vero Notícias",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
           "title": "Inteligência artificial transforma as vendas",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHVDamhtWmduMEd6b0x0d2hFWHg2d1dIeW5tdWEyWEFlb3JuVVpadENKczh5MDMwSi1EYjRoU1M4TUhDWm1YX0dmM2hucDNFMUFkS0ZUd1NhckZFTi1lZEd6MjRoWUd6OGI2RlRPUHJ2cFJMOXUxMmdYODh2WjdCM2hZTjc2d2xLNHdjM1lyOXdWckk?oc=5",
           "summary": "",
           "published": "2027-01-01T20:55:29+00:00",
           "image": null,
-          "source": "www.band.com.br",
+          "source": "Band",
+          "feed": "Google Notícias · inteligência artificial",
+          "lang": "pt"
+        },
+        {
+          "title": "Jovens de 18 a 24 anos são principais vítimas de golpes com IA",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc2pYN09XeVZxTHlmSUQtWllJYVdMNmlDcTdZVkY3U0xvNTRzT0pPMVBLYk5zSVQyRWRXWGVEbFdOWEE5dzRaZFYxN2hOV2NndmR2QnRhTV9IbmtUcGRSZW1RNXJ3cE1RRG9Ja1VVOFRUQmlMZlhyQjl5WU9qQVg5NE1ISnk2VDkzM3ZfMVBKMmxpRjR0eUdDamx2OGh4dDVDYnhrcDREVQ?oc=5",
+          "summary": "",
+          "published": "2027-01-01T20:36:25+00:00",
+          "image": null,
+          "source": "Portal do Marcos Santos",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -655,16 +695,6 @@
           "published": "2027-01-01T20:30:31+00:00",
           "image": null,
           "source": "Instagram",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Inteligência artificial: quais profissões serão mais afetadas em 2027?",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckNmd194c3VxcWtVVTFfd0UxWU5teWVnRlFGcUtXMmcwM1NEbDNSQnZoTVRfRXdoQU8wbm41dUd3TWVsZTVjdnhUbFRfSndza1BxaVNhbm9MSzNyaFA2c05HMmxScUFYbjhFX053VDhvcEMtcXktVVVpT0xCaElGcXlPYXhoTUJhdHJIeXI3WG8takNldmc4MEpWXzBiakpfR1BnT0pLdFZRQQ?oc=5",
-          "summary": "",
-          "published": "2027-01-01T19:30:00+00:00",
-          "image": null,
-          "source": "Gazeta do Paraná",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -689,32 +719,12 @@
           "lang": "pt"
         },
         {
-          "title": "Jovens de 18 a 24 anos são mais vítimas de golpes com IA do que idosos, diz pesquisa",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdTJFTnRjd3NLQkJkbWItVk1xOUIwWHY3ckowdlNpcHNCckd6anJoQnVCSXZRZEYzYkxJTHVId01kUlRTVkdHVWVTZ3lkZDlESTRqYjVzbFhfU0o2RUJnVjhWd3hTQ1FPUmNSeWRYN1lDV1k1MzJBOTEwT05ibloyZk5NNzF2dGpRSWRwYU9lLXB1NXRVUUx6RTNyUVlJVTMxRC1yUGJVRUJxSGV3VXRnMDR0VWRORExrdi05SGZqY2kyUFZ4RUtXMW9NdVpFOUo4YVQ5dlFwZHpqN0xFZ3lnaENTUS1ibmc?oc=5",
-          "summary": "",
-          "published": "2027-01-01T17:59:37+00:00",
-          "image": null,
-          "source": "CNN Brasil",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
           "title": "Inteligência artificial transforma o mercado de trabalho e exige atualização constante dos profissionais",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQjRVNU5tR3U1SnBJWTM0bnJjc2lpWXY3dDk1V04wYWU1THZxeS1SVUtSTGd2QjhjaHlCcjVYSUFtYzlzUlhkQW4yTW81elpUSjZpYWdEWlZvR1pRS3Nsa0U1bERTeWRMY3B5MDJwUmp3Z21LcHdwN19saTVMRmVqb01fbWN6QWZMcG83aVRINWxVZWVETDVwcVhjaklVbTZ0bF9Ncm5GWUw5S0JTNm5VdWkwcXBnY1VsT21BNDBOekk4NmVndEJtQ1ltbE0?oc=5",
           "summary": "",
           "published": "2027-01-01T17:56:05+00:00",
           "image": null,
           "source": "CBN Ribeirão",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Corrida para levar a inteligência artificial ao espaço ganha velocidade",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ3FFQXZjZnBGTE1CTjlGR0ROTkdYWlQ5bkdWOGZ1S1hHUlY1NEh3cWFwTWFqY18xbUtEdkp5dTdBRFFQc21aMVlOTG1CUDdGMlRfaHNKcEN4TTBlWXpkbmk1RFZUR19lQi1fc0d1ZENfTGw1cTNPM29CRHN0c3RkbnJwX1JYeTJLUVlZNzhZSzZVN2dzVmVRd3hWdVZPQVQtckQ5STBVU1RPT3JvS2d6VmVyRzVKUi1iT0tlWXM0YldoTkxyU3FiMC1faw?oc=5",
-          "summary": "",
-          "published": "2027-01-01T14:50:00+00:00",
-          "image": null,
-          "source": "Tribuna do Sertão",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         },
@@ -755,16 +765,6 @@
           "published": "2027-01-01T10:00:00+00:00",
           "image": null,
           "source": "Money Times",
-          "feed": "Google Notícias · inteligência artificial",
-          "lang": "pt"
-        },
-        {
-          "title": "Se a inteligência artificial sabia, a empresa sabia?",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPejNzQjg2a2xlcWlqS3d5SWYwd3hmNFhqZ0M5SXpIcm04NnQ2ZlZTNnM5aXVnYTB4WXR3eFR3X1UtOEItVTgzQ3pSMkMwLWtZdFhaQlhFOVFMdTJPenRmdjd1X2hjaWlnTnVqOGJqNW85b2FJNExpME5zUmdPX01WejRTM0o2Sk1Ha3lWQW5zaVl2Yktnd25iMnhEeGVjajJ2VUpqUURVLWRVUkNDYlhia3BR?oc=5",
-          "summary": "",
-          "published": "2027-01-01T09:32:45+00:00",
-          "image": null,
-          "source": "Estadão",
           "feed": "Google Notícias · inteligência artificial",
           "lang": "pt"
         }
@@ -986,7 +986,7 @@
       "url": "https://www.freecodecamp.org/news/rss/",
       "lang": "en",
       "ok": true,
-      "items": 3,
+      "items": 0,
       "error": null
     },
     {
